@@ -1,65 +1,57 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T05:50:00+01:00",
-  "headline": "A hét eleji amerikai határidős indexek emelkedéssel nyitottak (Nasdaq 100: +0,89%), miközben a befektetők az Nvidia-vezér Jensen Huang kongresszusi meghallgatását, a pénteki munkaerőpiaci jelentést és a decemberi Fed-kamatemelést várják; az OPEC+ változatlanul hagyta kitermelési céljait, Spanyolországban pedig a jobboldal szerzett többséget.",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T05:55:00+01:00",
+  "headline": "Az MI-részvények folytatódó felpattanása (Alphabet +7,4%, Nasdaq +1,45%) zárta a gyenge novembert a Wall Streeten, miközben a piac teljes mértékben árazza a Fed jövő heti 25 bázispontos kamatemelését; Európában a lassuló német infláció és Lagarde óvatos hangja mellett ma az euróövezeti inflációs gyorsbecslés a fókuszban.",
   "items": [
     {
-      "title": "Emelkedéssel indultak a hétre az amerikai határidős indexek, fókuszban az Nvidia",
-      "summary": "Vasárnap este az S&P 500 határidős 0,58%-kal 7350,50, a Nasdaq 100 határidős 0,89%-kal 26 997,75, a Dow határidős 0,3%-kal 50 957 pontra emelkedett, bár novemberben az S&P 500 eddig 3,7%-ot, a Nasdaq Composite 5,1%-ot esett. Jensen Huang, az Nvidia vezérigazgatója kedden zárt ülésen három képviselőházi bizottság, csütörtökön nyilvános szenátusi meghallgatáson felel az exportszabályok esetleges megsértésével kapcsolatos kérdésekre.",
+      "title": "Az MI-részvények húzták felfelé a Wall Streetet a hónap utolsó napján",
+      "summary": "Hétfőn az S&P 500 0,65%-kal 7344,73, a Nasdaq Composite 1,45%-kal 24 479,21, a Dow 0,10%-kal 50 823,73 ponton zárt; az Alphabet több mint 7%-ot, az Anthropic 16%-ot, a Philadelphiai félvezetőindex 2,7%-ot emelkedett, az Nvidia 1,4%-kal erősödött. A novemberi mérleg ennek ellenére negatív: az S&P 500 3,1%-ot, a Nasdaq 3,8%-ot esett a hónapban.",
       "impact": "pozitív",
       "tickers": [
-        "ES=F",
-        "NQ=F",
-        "YM=F",
-        "NVDA"
+        "^GSPC",
+        "^IXIC",
+        "GOOGL",
+        "NVDA",
+        "AVGO",
+        "MU"
       ],
       "source": "Reuters (Investing.com)",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
     },
     {
-      "title": "Az OPEC+ változatlanul hagyta kitermelési céljait, a 2027-es kvótákról később dönt",
-      "summary": "A vasárnapi ülésen az OPEC+ 2027 első negyedévére megtartotta jelenlegi kitermelési céljait, a jövő évi kvótákról pedig a kapacitásfelmérés vitatott eredményei miatt – Irak és Kazahsztán is túl alacsonynak tartja a rájuk vonatkozó becslést – csak a 2027. júniusi ülésen vagy korábban dönt. Alekszandr Novak orosz miniszterelnök-helyettes szerint a hormuzi forgalom zavarai miatt napi mintegy 4 millió hordó olaj és olajtermék továbbra sem jut el a piacra.",
-      "impact": "semleges",
-      "tickers": [
-        "BZ=F",
-        "CL=F"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
-    },
-    {
-      "title": "Csendes időszakba lépett a Fed, a piac decemberi kamatemelést áraz",
-      "summary": "A Fed döntéshozói a hétvégén beléptek a december 8–9-i ülés előtti kéthetes nyilatkozati tilalomba, a piac széles körben 25 bázispontos kamatemelést vár, mivel az infláció jóval a 2%-os cél felett van és egyre szélesebb körű. A hét kulcsadata a pénteki amerikai munkaerőpiaci (nonfarm payrolls) jelentés lesz.",
+      "title": "A piac teljes mértékben árazza a Fed jövő heti kamatemelését",
+      "summary": "A pénzpiaci adatok szerint a kereskedők teljesen biárazták a 25 bázispontos amerikai kamatemelést a jövő heti Fed-ülésre, miután a múlt heti adatok erős gazdasági növekedést és tartós inflációs nyomást jeleztek. A hét kulcsadata a pénteki novemberi munkaerőpiaci (nonfarm payrolls) jelentés, ma pedig az ISM feldolgozóipari index és a JOLTS állásajánlati adat érkezik.",
       "impact": "negatív",
       "tickers": [
         "^TNX",
         "DX-Y.NYB",
         "^GSPC"
       ],
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/"
+      "source": "Reuters (Investing.com)",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
     },
     {
-      "title": "Második hónapja szűkül a kínai feldolgozóipar",
-      "summary": "A hivatalos kínai feldolgozóipari beszerzésimenedzser-index (PMI) novemberben 49,4-re nőtt az októberi 49,3-ról, a várakozásnak megfelelően, de továbbra is az 50-es küszöb alatt maradt; a nem feldolgozóipari index 49,7-en stagnált, a kompozit index 50,0-ra emelkedett. Az adat után a CSI 300 index 0,7%-kal, a Shanghai Composite 0,3%-kal csökkent.",
+      "title": "Lassult a német infláció, Lagarde szerint az inflációs kockázatok felfelé mutatnak",
+      "summary": "Az előzetes adatok szerint a német éves infláció novemberben 2,6%-ra mérséklődött a 2,8%-ról, a maginfláció viszont 2,2%-ra emelkedett; a Stoxx 600 lényegében stagnálva, 643,92 ponton zárt, a DAX 0,27%-kal esett. Christine Lagarde EKB-elnök szerint továbbra is a megfontolt kamatpolitika indokolt, a ma érkező euróövezeti gyorsbecslés előtt az októberi infláció 4,0% volt.",
       "impact": "semleges",
       "tickers": [
-        "000300.SS",
-        "000001.SS"
-      ],
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/economic-indicators/china-factory-activity-contracts-for-second-month-as-composite-gauge-returns-to-50-5054809"
-    },
-    {
-      "title": "Jobboldali többség a spanyol előrehozott választáson",
-      "summary": "A vasárnapi spanyol választáson a Néppárt (PP) végzett az élen, és a Voxszal együtt abszolút többséget szerzett a 350 fős parlamentben, a Vox 52 mandátummal 19-cel többet szerzett, mint 2023-ban; Pedro Sánchez miniszterelnök elismerte vereségét. A piaci reakció a hétfői európai nyitáskor válik láthatóvá.",
-      "impact": "semleges",
-      "tickers": [
-        "^IBEX",
+        "^STOXX",
+        "^GDAXI",
         "EURUSD=X"
       ],
-      "source": "Reuters",
-      "url": "https://www.reuters.com/graphics/SPAIN-ELECTION/RESULTS/gkplygylbvb/"
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/economy/european-stocks-close-mixed-ahead-of-eurozone-inflation-data/4143225"
+    },
+    {
+      "title": "Enyhén drágult az olaj a hor}uzi hajóforgalmat érő támadások miatti",
+      "summary": "Kedd reggel a Brent határiás 0,24%-kal 90,66 dollárra, a WTI 0,15%-kal 82,52 dollárra emelkedett hordónként, miután a Hormuzi-szorosban folytatódtak a hajók elleni támadások; mindkét jegyzés havi veszteséggel zárta a novembert. A kínálati oldalt a közel rekordszintű amerikai kitermelés és a várt szaúdi árcsökkentés is nyomja, Irak pedig cáfolta, hogy ki akarna lépni az OPEC-ből.",
+      "impact": "semleges",
+      "tickers": [
+        "BZ=F",
+        "CL=F"
+      ],
+      "source": "Reuters (Moneycontrol)",
+      "url": "https://www.moneycontrol.com/world/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-article-14092296.html"
     }
   ]
 }
