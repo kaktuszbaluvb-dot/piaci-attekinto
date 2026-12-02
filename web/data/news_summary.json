@@ -1,57 +1,70 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01T05:55:00+01:00",
-  "headline": "Az MI-részvények folytatódó felpattanása (Alphabet +7,4%, Nasdaq +1,45%) zárta a gyenge novembert a Wall Streeten, miközben a piac teljes mértékben árazza a Fed jövő heti 25 bázispontos kamatemelését; Európában a lassuló német infláció és Lagarde óvatos hangja mellett ma az euróövezeti inflációs gyorsbecslés a fókuszban.",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T05:50:00+01:00",
+  "headline": "A chipszektor (PHLX chipindex +4,7%) vezetésével harmadik napja emelkedett a Wall Street, miközben az erős amerikai adatok nyomán a 10 éves hozam ismét 5% fölé ugrott, az olaj pedig közel 5%-ot drágult a hormuzi tankertámadások miatt; az euróövezeti infláció 3,7%-ra lassult, de az EKB decemberi kamatemelése továbbra is valószínű.",
   "items": [
     {
-      "title": "Az MI-részvények húzták felfelé a Wall Streetet a hónap utolsó napján",
-      "summary": "Hétfőn az S&P 500 0,65%-kal 7344,73, a Nasdaq Composite 1,45%-kal 24 479,21, a Dow 0,10%-kal 50 823,73 ponton zárt; az Alphabet több mint 7%-ot, az Anthropic 16%-ot, a Philadelphiai félvezetőindex 2,7%-ot emelkedett, az Nvidia 1,4%-kal erősödött. A novemberi mérleg ennek ellenére negatív: az S&P 500 3,1%-ot, a Nasdaq 3,8%-ot esett a hónapban.",
+      "title": "Az MI-részvények húzták harmadik napja felfelé a Wall Streetet",
+      "summary": "Kedden az S&P 500 0,81%-kal 7404,20, a Nasdaq Composite 1,31%-kal 24 800,05, a Dow 0,22%-kal 50 935,33 ponton zárt; a PHLX chipindex 4,7%-ot emelkedett. Az Nvidia 2,8%-kal erősödött, miután a Semafor arról írt, hogy Donald Trump felvetette, hogy az amerikai kormány részesedést szerezzen a chipgyártóban; a cégnek erről még nem tettek ajánlatot.",
       "impact": "pozitív",
       "tickers": [
         "^GSPC",
         "^IXIC",
-        "GOOGL",
+        "^DJI",
         "NVDA",
-        "AVGO",
-        "MU"
+        "^SOX"
       ],
-      "source": "Reuters (Investing.com)",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+      "source": "Reuters (MSN)",
+      "url": "https://www.msn.com/en-us/money/top-stocks/wall-st-ends-higher-as-bruised-ai-trade-steadies/ar-AA2iEUvK"
     },
     {
-      "title": "A piac teljes mértékben árazza a Fed jövő heti kamatemelését",
-      "summary": "A pénzpiaci adatok szerint a kereskedők teljesen biárazták a 25 bázispontos amerikai kamatemelést a jövő heti Fed-ülésre, miután a múlt heti adatok erős gazdasági növekedést és tartós inflációs nyomást jeleztek. A hét kulcsadata a pénteki novemberi munkaerőpiaci (nonfarm payrolls) jelentés, ma pedig az ISM feldolgozóipari index és a JOLTS állásajánlati adat érkezik.",
+      "title": "Erős amerikai adatok: 5% fölé ugrott a 10 éves hozam",
+      "summary": "Az ISM feldolgozóipari index novemberben 55,4 pont lett (várakozás: 55,0), a JOLTS szerint az állásajánlatok száma októberben 7,74 millióra nőtt, ami 2024 májusa óta a legmagasabb. A 10 éves amerikai államkötvény hozama több mint 13 bázisponttal, 5,06%-ra emelkedett, ami a Fed jövő heti kamatemelésére vonatkozó várakozásokat erősíti.",
       "impact": "negatív",
       "tickers": [
         "^TNX",
-        "DX-Y.NYB",
-        "^GSPC"
+        "DX-Y.NYB"
       ],
-      "source": "Reuters (Investing.com)",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
     },
     {
-      "title": "Lassult a német infláció, Lagarde szerint az inflációs kockázatok felfelé mutatnak",
-      "summary": "Az előzetes adatok szerint a német éves infláció novemberben 2,6%-ra mérséklődött a 2,8%-ról, a maginfláció viszont 2,2%-ra emelkedett; a Stoxx 600 lényegében stagnálva, 643,92 ponton zárt, a DAX 0,27%-kal esett. Christine Lagarde EKB-elnök szerint továbbra is a megfontolt kamatpolitika indokolt, a ma érkező euróövezeti gyorsbecslés előtt az októberi infláció 4,0% volt.",
+      "title": "Közel 5%-kal drágult az olaj a hormuzi tankertámadások miatt",
+      "summary": "A Brent 4,81%-kal 94,79 dolláron, a WTI 4,87%-kal 86,41 dolláron zárt, miután az iráni Forradalmi Gárda szerint három tanker aknára futott a Hormuzi-szorosból kifelé tartva. A drágulást a keresleti kilátások javulásának jelei is támogatták.",
+      "impact": "negatív",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "XLE"
+      ],
+      "source": "Reuters (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
+    },
+    {
+      "title": "Lassult az euróövezeti infláció, de az EKB-kamatemelés továbbra is valószínű",
+      "summary": "Az Eurostat gyorsbecslése szerint az éves infláció novemberben 3,7%-ra csökkent a 4,0%-ról, a maginfláció 2,4%-ra mérséklődött, főként az olcsóbb energia hatására. Az infláció továbbra is jóval a 2%-os cél felett van, így a december 17-i EKB-ülésen 25 bázispontos emelés várható; az európai tőzsdék emelkedtek, a DAX 0,73%-kal, az Euro Stoxx 50 0,74%-kal zárt feljebb.",
       "impact": "semleges",
       "tickers": [
-        "^STOXX",
+        "^STOXX50E",
         "^GDAXI",
         "EURUSD=X"
       ],
-      "source": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/economy/european-stocks-close-mixed-ahead-of-eurozone-inflation-data/4143225"
+      "source": "Reuters (Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/euro-zone-inflation-eases-but-december-rate-hike-still-likely-5057846"
     },
     {
-      "title": "Enyhén drágult az olaj a hor}uzi hajóforgalmat érő támadások miatti",
-      "summary": "Kedd reggel a Brent határiás 0,24%-kal 90,66 dollárra, a WTI 0,15%-kal 82,52 dollárra emelkedett hordónként, miután a Hormuzi-szorosban folytatódtak a hajók elleni támadások; mindkét jegyzés havi veszteséggel zárta a novembert. A kínálati oldalt a közel rekordszintű amerikai kitermelés és a várt szaúdi árcsökkentés is nyomja, Irak pedig cáfolta, hogy ki akarna lépni az OPEC-ből.",
+      "title": "Vegyes gyorsjelentések zárás után: GitLab szárnyal, Okta és MongoDB esik",
+      "summary": "A GitLab a várakozásokat felülmúló negyedéves eredmény és emelt éves előrejelzés után több mint 20%-ot emelkedett a zárás utáni kereskedésben, a NetApp is erősödött. Az Okta, a MongoDB és a Marvell viszont a vártnál jobb számok ellenére estek az elővárakozások és a kilátások miatti óvatosság nyomán.",
       "impact": "semleges",
       "tickers": [
-        "BZ=F",
-        "CL=F"
+        "GTLB",
+        "OKTA",
+        "MDB",
+        "MRVL",
+        "NTAP"
       ],
-      "source": "Reuters (Moneycontrol)",
-      "url": "https://www.moneycontrol.com/world/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-article-14092296.html"
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
     }
   ]
 }
