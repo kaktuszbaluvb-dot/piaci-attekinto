@@ -1,70 +1,56 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02T05:50:00+01:00",
-  "headline": "A chipszektor (PHLX chipindex +4,7%) vezetésével harmadik napja emelkedett a Wall Street, miközben az erős amerikai adatok nyomán a 10 éves hozam ismét 5% fölé ugrott, az olaj pedig közel 5%-ot drágult a hormuzi tankertámadások miatt; az euróövezeti infláció 3,7%-ra lassult, de az EKB decemberi kamatemelése továbbra is valószínű.",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T05:55:00+01:00",
+  "headline": "Vegyesen zárt a Wall Street, mert az Nvidia 3%-os esése megtörte a Nasdaq háromnapos emelkedését, miközben az európai tőzsdék kéthetes csúcsra emelkedtek; az ADP-adat nagyjából a várakozásoknak megfelelő lett, az olaj pedig a hormuzi tankertámadások miatt tovább drágult.",
   "items": [
     {
-      "title": "Az MI-részvények húzták harmadik napja felfelé a Wall Streetet",
-      "summary": "Kedden az S&P 500 0,81%-kal 7404,20, a Nasdaq Composite 1,31%-kal 24 800,05, a Dow 0,22%-kal 50 935,33 ponton zárt; a PHLX chipindex 4,7%-ot emelkedett. Az Nvidia 2,8%-kal erősödött, miután a Semafor arról írt, hogy Donald Trump felvetette, hogy az amerikai kormány részesedést szerezzen a chipgyártóban; a cégnek erről még nem tettek ajánlatot.",
-      "impact": "pozitív",
+      "title": "Az Nvidia esése megtörte a Nasdaq háromnapos emelkedését",
+      "summary": "Szerdán a Dow 0,63%-kal 51 257,32, az S&P 500 0,04%-os eséssel 7401,26, a Nasdaq Composite 0,45%-os eséssel 24 689,01 ponton zárt. Az Nvidia 3%-ot esett Jensen Huang vezérigazgató csütörtöki szenátusi bankbizottsági meghallgatása előtt, míg az egészségügyi szektor 1,7%-kal emelkedett, az Amgen 3,4%-kal erősödött a Wells Fargo felminősítése után.",
+      "impact": "semleges",
       "tickers": [
         "^GSPC",
         "^IXIC",
         "^DJI",
         "NVDA",
-        "^SOX"
+        "AMGN"
       ],
-      "source": "Reuters (MSN)",
-      "url": "https://www.msn.com/en-us/money/top-stocks/wall-st-ends-higher-as-bruised-ai-trade-steadies/ar-AA2iEUvK"
+      "source": "Reuters (UOL)",
+      "url": "https://economia.uol.com.br/noticias/reuters/2026/12/02/wall-street-encerra-o-dia-sem-direcao-unica-nvidia-pesa-sobre-nasdaq.htm"
     },
     {
-      "title": "Erős amerikai adatok: 5% fölé ugrott a 10 éves hozam",
-      "summary": "Az ISM feldolgozóipari index novemberben 55,4 pont lett (várakozás: 55,0), a JOLTS szerint az állásajánlatok száma októberben 7,74 millióra nőtt, ami 2024 májusa óta a legmagasabb. A 10 éves amerikai államkötvény hozama több mint 13 bázisponttal, 5,06%-ra emelkedett, ami a Fed jövő heti kamatemelésére vonatkozó várakozásokat erősíti.",
-      "impact": "negatív",
+      "title": "ADP: 76 ezer új magánszektorbeli munkahely novemberben",
+      "summary": "Az ADP szerint a magánszektorban novemberben 76 ezerrel nőtt a foglalkoztatottak száma (az októberi adatot 67 ezerre módosították lefelé), ami nagyjából megfelel a várakozásoknak; az alapbérek éves szinten 3,3%-kal nőttek. A pénteki hivatalos munkaerőpiaci jelentéstől 86 ezres bővülést és 4,1%-os munkanélküliségi rátát várnak, a 10 éves amerikai hozam 5,07%-on zárt.",
+      "impact": "semleges",
       "tickers": [
-        "^TNX",
-        "DX-Y.NYB"
+        "^TNX"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
     },
     {
-      "title": "Közel 5%-kal drágult az olaj a hormuzi tankertámadások miatt",
-      "summary": "A Brent 4,81%-kal 94,79 dolláron, a WTI 4,87%-kal 86,41 dolláron zárt, miután az iráni Forradalmi Gárda szerint három tanker aknára futott a Hormuzi-szorosból kifelé tartva. A drágulást a keresleti kilátások javulásának jelei is támogatták.",
+      "title": "Tovább drágult az olaj az újabb hormuzi tankertámadások miatt",
+      "summary": "A Brent 54 centtel 95,33 dolláron, a WTI 58 centtel 86,99 dolláron zárt, miután az iráni Forradalmi Gárda szerint újabb két tanker futott aknára a Hormuzi-szorosban. Irán vezérkari főnöke figyelmeztetett, hogy az iráni energetikai infrastruktúra elleni támadás esetén a régió energetikai létesítményeit vennék célba.",
       "impact": "negatív",
       "tickers": [
         "BZ=F",
         "CL=F",
         "XLE"
       ],
-      "source": "Reuters (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
     },
     {
-      "title": "Lassult az euróövezeti infláció, de az EKB-kamatemelés továbbra is valószínű",
-      "summary": "Az Eurostat gyorsbecslése szerint az éves infláció novemberben 3,7%-ra csökkent a 4,0%-ról, a maginfláció 2,4%-ra mérséklődött, főként az olcsóbb energia hatására. Az infláció továbbra is jóval a 2%-os cél felett van, így a december 17-i EKB-ülésen 25 bázispontos emelés várható; az európai tőzsdék emelkedtek, a DAX 0,73%-kal, az Euro Stoxx 50 0,74%-kal zárt feljebb.",
-      "impact": "semleges",
+      "title": "Kéthetes csúcsra emelkedtek az európai tőzsdék a védelmi szektor vezetésével",
+      "summary": "A STOXX 600 1,1%-kal 656,02 ponton zárt, a védelmi szektor közel 3%-ot emelkedett, miután a görög Theon 44%-ot ugrott a Safran irányítórészesedés-vásárlásáról szóló előrehaladott tárgyalások hírére. Az Airbus 6,4%-kal, az Argenx 16,7%-kal erősödött, a piacok a decemberi EKB- és Fed-kamatemelést várják.",
+      "impact": "pozitív",
       "tickers": [
-        "^STOXX50E",
-        "^GDAXI",
-        "EURUSD=X"
+        "^STOXX",
+        "SAF.PA",
+        "AIR.PA",
+        "ARGX"
       ],
       "source": "Reuters (Investing.com)",
-      "url": "https://www.investing.com/news/economy-news/euro-zone-inflation-eases-but-december-rate-hike-still-likely-5057846"
-    },
-    {
-      "title": "Vegyes gyorsjelentések zárás után: GitLab szárnyal, Okta és MongoDB esik",
-      "summary": "A GitLab a várakozásokat felülmúló negyedéves eredmény és emelt éves előrejelzés után több mint 20%-ot emelkedett a zárás utáni kereskedésben, a NetApp is erősödött. Az Okta, a MongoDB és a Marvell viszont a vártnál jobb számok ellenére estek az elővárakozások és a kilátások miatti óvatosság nyomán.",
-      "impact": "semleges",
-      "tickers": [
-        "GTLB",
-        "OKTA",
-        "MDB",
-        "MRVL",
-        "NTAP"
-      ],
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
+      "url": "https://www.investing.com/news/economy-news/european-shares-muted-after-rally-with-fed-outlook-in-focus-5060600"
     }
   ]
 }
