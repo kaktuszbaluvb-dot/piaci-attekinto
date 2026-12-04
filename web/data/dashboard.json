@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-04T07:11:30+01:00",
-    "generated_at_budapest": "2026. december 4., 07:11",
+    "generated_at": "2026-12-04T12:38:06+01:00",
+    "generated_at_budapest": "2026. december 4., 12:38",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-03",
     "price_period": "3y"
@@ -4783,10 +4783,10 @@
     "vix": {
       "status": "ok",
       "source": "Yahoo Finance (^VIX)",
-      "as_of": "2026-12-03",
-      "value": 18.46,
-      "change": 0.08,
-      "change_pct": 0.44,
+      "as_of": "2026-12-04",
+      "value": 20.12,
+      "change": 1.66,
+      "change_pct": 8.99,
       "history": [
         {
           "date": "2023-10-30",
@@ -7907,6 +7907,10 @@
         {
           "date": "2026-12-03",
           "value": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "value": 20.12
         }
       ]
     },
@@ -12591,6 +12595,10 @@
           "vix9d": 17.99,
           "vix": 18.46,
           "vix3m": 20.31
+        },
+        {
+          "date": "2026-12-04",
+          "vix": 20.12
         }
       ]
     },
@@ -38456,14 +38464,14 @@
       "unit": "",
       "group": "eu",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-03",
-      "price": 25812.68,
-      "change": 11.44,
-      "change_pct": 0.04,
-      "dma50": 25592.34,
-      "dma200": 25013.28,
-      "dist50_pct": 0.86,
-      "dist200_pct": 3.2,
+      "as_of": "2026-12-04",
+      "price": 25912.84,
+      "change": 100.16,
+      "change_pct": 0.39,
+      "dma50": 25602.42,
+      "dma200": 25017.91,
+      "dist50_pct": 1.21,
+      "dist200_pct": 3.58,
       "history": [
         {
           "date": "2023-10-30",
@@ -41612,6 +41620,10 @@
         {
           "date": "2026-12-03",
           "close": 25812.68
+        },
+        {
+          "date": "2026-12-04",
+          "close": 25912.84
         }
       ]
     },
@@ -55438,13 +55450,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-04",
-      "price": 105.1,
-      "change": 0.06,
-      "change_pct": 0.06,
+      "price": 105.22,
+      "change": 0.18,
+      "change_pct": 0.17,
       "dma50": 102.62,
-      "dma200": 100.33,
-      "dist50_pct": 2.42,
-      "dist200_pct": 4.75,
+      "dma200": 100.34,
+      "dist50_pct": 2.53,
+      "dist200_pct": 4.87,
       "history": [
         {
           "date": "2023-11-01",
@@ -58576,7 +58588,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 105.1
+          "close": 105.22
         }
       ]
     },
@@ -58590,13 +58602,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-04",
-      "price": 3667.7,
-      "change": -103.2,
-      "change_pct": -2.74,
-      "dma50": 3981.4,
-      "dma200": 4383.2,
-      "dist50_pct": -7.88,
-      "dist200_pct": -16.32,
+      "price": 3675.3,
+      "change": -95.6,
+      "change_pct": -2.54,
+      "dma50": 3981.55,
+      "dma200": 4383.24,
+      "dist50_pct": -7.69,
+      "dist200_pct": -16.15,
       "history": [
         {
           "date": "2023-11-01",
@@ -61732,7 +61744,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 3667.7
+          "close": 3675.3
         }
       ]
     },
@@ -61746,13 +61758,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-04",
-      "price": 83.88,
-      "change": -0.48,
-      "change_pct": -0.57,
-      "dma50": 91.43,
-      "dma200": 89.18,
-      "dist50_pct": -8.26,
-      "dist200_pct": -5.94,
+      "price": 82.56,
+      "change": -1.8,
+      "change_pct": -2.13,
+      "dma50": 91.4,
+      "dma200": 89.17,
+      "dist50_pct": -9.67,
+      "dist200_pct": -7.41,
       "history": [
         {
           "date": "2023-11-01",
@@ -64884,7 +64896,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 83.88
+          "close": 82.56
         }
       ]
     },
@@ -64898,13 +64910,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-04",
-      "price": 51628.0,
-      "change": -7240.0,
-      "change_pct": -12.3,
-      "dma50": 71310.0,
-      "dma200": 71178.0,
-      "dist50_pct": -27.6,
-      "dist200_pct": -27.47,
+      "price": 51096.0,
+      "change": -1664.0,
+      "change_pct": -3.15,
+      "dma50": 70712.0,
+      "dma200": 71055.0,
+      "dist50_pct": -27.74,
+      "dist200_pct": -28.09,
       "history": [
         {
           "date": "2024-06-18",
@@ -68500,11 +68512,11 @@
         },
         {
           "date": "2026-12-03",
-          "close": 53670.0
+          "close": 52761.0
         },
         {
           "date": "2026-12-04",
-          "close": 51628.0
+          "close": 51096.0
         }
       ]
     }
@@ -68822,7 +68834,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 29,
+        "items": 30,
         "error": null,
         "note": null
       },
@@ -68830,7 +68842,7 @@
         "id": "cnbc_earnings",
         "name": "CNBC",
         "status": "ok",
-        "items": 3,
+        "items": 2,
         "error": null,
         "note": null
       },
@@ -68870,7 +68882,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 66,
+        "items": 65,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
