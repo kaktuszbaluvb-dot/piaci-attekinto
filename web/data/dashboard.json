@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-05T05:37:27+01:00",
-    "generated_at_budapest": "2026. december 5., 05:37",
+    "generated_at": "2026-12-05T05:49:39+01:00",
+    "generated_at_budapest": "2026. december 5., 05:49",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-04",
     "price_period": "3y"
@@ -32242,8 +32242,8 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-04",
-      "price": 50760.8,
-      "change": -396.07,
+      "price": 50760.79,
+      "change": -396.08,
       "change_pct": -0.77,
       "dma50": 51491.6,
       "dma200": 50813.41,
@@ -35356,7 +35356,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 50760.8
+          "close": 50760.79
         }
       ]
     },
@@ -61791,13 +61791,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-04",
-      "price": 83.15,
-      "change": -1.21,
-      "change_pct": -1.43,
+      "price": 83.07,
+      "change": -1.29,
+      "change_pct": -1.53,
       "dma50": 91.41,
       "dma200": 89.17,
-      "dist50_pct": -9.04,
-      "dist200_pct": -6.76,
+      "dist50_pct": -9.13,
+      "dist200_pct": -6.84,
       "history": [
         {
           "date": "2023-11-01",
@@ -64929,7 +64929,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 83.15
+          "close": 83.07
         }
       ]
     },
@@ -64943,13 +64943,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-05",
-      "price": 44640.0,
-      "change": -8121.0,
-      "change_pct": -15.39,
-      "dma50": 70582.0,
-      "dma200": 71023.0,
-      "dist50_pct": -36.75,
-      "dist200_pct": -37.15,
+      "price": 44300.0,
+      "change": -8461.0,
+      "change_pct": -16.04,
+      "dma50": 70576.0,
+      "dma200": 71021.0,
+      "dist50_pct": -37.23,
+      "dist200_pct": -37.62,
       "history": [
         {
           "date": "2024-06-19",
@@ -68549,7 +68549,7 @@
         },
         {
           "date": "2026-12-05",
-          "close": 44640.0
+          "close": 44300.0
         }
       ]
     }
