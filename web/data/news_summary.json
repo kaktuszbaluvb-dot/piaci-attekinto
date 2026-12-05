@@ -1,75 +1,70 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04T05:50:00+01:00",
-  "headline": "Minimális elmozdulásokkal zárt a Wall Street: a Dow megszakította hétnapos emelkedését, a chipgyártók és a kiberbiztonsági részvények viszont felhúzták a Nasdaqot, miközben a heti munkanélküli-segélykérelmek 1969 óta nem látott mélypontra estek, az olaj pedig 2–3%-ot esett a pénteki munkaerőpiaci jelentés és a jövő heti Fed-döntés előtt.",
+  "updated_at": "2026-12-05T05:55:00+01:00",
+  "headline": "Az MI-részvények eladási hulláma lenyomta a Wall Streetet: a Nasdaq 2,37%-ot esett, miután az Nvidia elhalasztotta negyedéves jelentésének benyújtását, a WSJ pedig arról írt, hogy az OpenAI elmarad bevételi céljaitól, közben a novemberi munkaerőpiaci jelentés váratlan, 6 ezres létszámcsökkenést mutatott, a hozamok és az olajár pedig estek.",
   "items": [
     {
-      "title": "Vegyes zárás: a Dow hétnapos emelkedése megszakadt, a chipgyártók támogatták a Nasdaqot",
-      "summary": "Csütörtökön az S&P 500 0,06%-kal 7405,97, a Nasdaq Composite 0,34%-kal 24 773,02 ponton zárt, míg a Dow 100,45 ponttal (0,2%) 51 156,87 pontra esett. Az Nvidia 0,8%-ot veszített Jensen Huang vezérigazgató szenátusi bankbizottsági meghallgatása alatt, a Micron közel 6%-ot, az AMD közel 7%-ot emelkedett, a Salesforce pedig közel 5%-ot esett a vártnál gyengébb negyedéves előrejelzése után.",
-      "impact": "semleges",
+      "title": "Technológiai eladási hullám: a Nasdaq 2,37%-ot, a Dow közel 400 pontot esett",
+      "summary": "Pénteken az S&P 500 1,47%-kal 7297,07, a Nasdaq Composite 2,37%-kal 24 186,78 ponton zárt, a Dow Jones 396,08 ponttal (0,77%) 50 760,79 pontra esett. Az esést a mesterséges intelligenciához kötődő részvények vezették, élükön az Nvidiával.",
+      "impact": "negatív",
       "tickers": [
         "^GSPC",
         "^IXIC",
         "^DJI",
-        "NVDA",
-        "MU",
-        "AMD",
-        "CRM"
+        "NVDA"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
     },
     {
-      "title": "Az NSA figyelmeztetése után szárnyaltak a kiberbiztonsági részvények, a bitcoin zuhant",
-      "summary": "Az amerikai Nemzetbiztonsági Ügynökség (NSA) arra figyelmeztette a vállalatokat, hogy azonnal frissítsék biztonsági rendszereiket a mesterséges intelligencia jelentette kockázatok miatt, miután az Anthropic szerint egy belső Claude-modell módot talált a titkosítás alapjául szolgáló matematikai problémák feltörésére. A Palo Alto Networks 14%-kal, a Cloudflare és a CrowdStrike 13-13%-kal emelkedett, a Meta közel 3%-ot, a Microsoft mintegy 2%-ot esett, a bitcoin pedig nagyjából 13%-ot zuhant.",
+      "title": "Az Nvidia elhalasztja 10-Q jelentését, belső kontrollhiányosságokat ismert el",
+      "summary": "Az Nvidia árfolyama 7,81%-ot esett, miután a vállalat bejelentette az amerikai tőzsdefelügyeletnek (SEC), hogy késve nyújtja be negyedéves 10-Q jelentését, és elismerte, hogy a felső vezetés hiányosságai miatt belső kontrolljai nem voltak hatékonyak. A cég közlése szerint ez nem okozott hibát a korábban közzétett eredményekben; a jelentést a meghosszabbított határidőn belül tervezi benyújtani, miközben belső vizsgálat folyik többek között Jensen Huang vezérigazgató ügyeiben és lehetséges exportellenőrzési szabálysértések miatt.",
       "impact": "negatív",
       "tickers": [
-        "PANW",
-        "NET",
-        "CRWD",
-        "HACK",
-        "META",
-        "MSFT",
-        "BTC-USD"
+        "NVDA",
+        "SMH"
       ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+      "source": "Reuters (Investing.com)",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
     },
     {
-      "title": "1969 óta nem volt ilyen alacsony a munkanélküli-segélykérelmek száma",
-      "summary": "A november 28-ával zárult héten az első igénylések száma 10 ezerrel, szezonálisan kiigazítva 181 ezerre csökkent, ami 1969 májusa óta a legalacsonyabb szint; a négyhetes átlag 194 ezer lett. A határidős piac több mint 91%-os valószínűséggel 25 bázispontos kamatemelést áraz a Fed december 9-i döntésére, a 10 éves amerikai hozam 5,075%-on változatlanul zárt.",
+      "title": "Az OpenAI elmarad bevételi céljaitól – zuhantak a chipgyártók és a neocloud-cégek",
+      "summary": "A Wall Street Journal értesülése szerint az OpenAI annualizált bevétele november végén körülbelül 50 milliárd dollár volt, közel 20%-kal a negyedik negyedéves belső cél alatt. A hírre a CoreWeave 12,23%-ot, a Nebius 11,49%-ot, az ARM 10,15%-ot, az AMD 8,01%-ot, a Broadcom 7,82%-ot, az Intel 7,22%-ot esett.",
+      "impact": "negatív",
+      "tickers": [
+        "CRWV",
+        "NBIS",
+        "ARM",
+        "AMD",
+        "AVGO",
+        "INTC"
+      ],
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+      "title": "Váratlanul csökkent a foglalkoztatás novemberben, estek a hozamok",
+      "summary": "Az amerikai mezőgazdaságon kívüli foglalkoztatottak száma novemberben 6 ezerrel csökkent a várt 86 ezres növekedés helyett, a munkanélküliségi ráta 4,0% lett. A 10 éves amerikai államkötvény-hozam 6 bázisponttal 5,016%-ra, a 2 éves 4,804%-ra süllyedt, a piac ugyanakkor továbbra is 94% feletti valószínűséggel áraz 25 bázispontos Fed-kamatemelést a december 9-i ülésre.",
       "impact": "semleges",
       "tickers": [
         "^TNX",
-        "SPY"
-      ],
-      "source": "AP",
-      "url": "https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb"
-    },
-    {
-      "title": "Esett az olaj a rekordszintű amerikai kitermelés és a készletépülés miatt",
-      "summary": "A Brent 2,5%-kal 92,94 dolláron, a WTI 3%-kal 84,36 dolláron zárt, miután az EIA szerint nőttek az amerikai nyersolajkészletek és a kitermelés hatodik hete rekordszinten van. A Hormuzi-szoros környéki tankertámadások ugyanakkor továbbra is alsó korlátot jelentenek az árak számára.",
-      "impact": "pozitív",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE"
+        "SPY",
+        "TLT"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html"
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
     },
     {
-      "title": "Hatodik napja emelkedik a STOXX 600, a védelmi és a technológiai szektor vezetésével",
-      "summary": "A STOXX 600 enyhe emelkedéssel 656,67 ponton zárt, ami augusztus óta a leghosszabb emelkedő sorozata; a védelmi szektor 2,1%-kal, a technológiai szektor 1,7%-kal nőtt, az STMicroelectronics 5,5%-ot emelkedett a PICadvanced felvásárlásáról szóló megállapodás után. A bankok és a pénzügyi szolgáltatók 1,4-1,4%-ot estek, a piac az EKB jövő heti, 25 bázispontos kamatemelést várja.",
+      "title": "Tovább esett az olajár a gyenge munkaerőpiaci adat és a növekvő készletek miatt",
+      "summary": "A Brent 1,31 dollárral (1,4%) 91,63 dolláron, a WTI 1,21 dollárral (1,43%) 83,15 dolláron zárt hordónként, a csütörtöki 2,5–3%-os esés után. Heti szinten a Brent mintegy 4%-ot veszített, a WTI 0,2%-kal emelkedett.",
       "impact": "semleges",
       "tickers": [
-        "^STOXX",
-        "STM",
-        "ALO.PA",
-        "DTG.DE"
+        "CL=F",
+        "BZ=F",
+        "USO"
       ],
-      "source": "Reuters (Investing.com)",
-      "url": "https://www.investing.com/news/economy-news/european-shares-gain-on-industrials-tech-boost-ahead-of-huang-testimony-economic-data-5063612"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html"
     }
   ]
 }
