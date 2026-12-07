@@ -1,70 +1,68 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-05T05:55:00+01:00",
-  "headline": "Az MI-részvények eladási hulláma lenyomta a Wall Streetet: a Nasdaq 2,37%-ot esett, miután az Nvidia elhalasztotta negyedéves jelentésének benyújtását, a WSJ pedig arról írt, hogy az OpenAI elmarad bevételi céljaitól, közben a novemberi munkaerőpiaci jelentés váratlan, 6 ezres létszámcsökkenést mutatott, a hozamok és az olajár pedig estek.",
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T05:49:45+01:00",
+  "headline": "A hétvégén az Nvidia körüli vizsgálatok és a szerdai Fed-döntés várakozása határozta meg a hangulatot: az amerikai határidős indexek gyengültek, a piac 25 bázispontos kamatemelést áraz, az EKB is újabb emelés felé tart, az olajár pedig a Szaúd-arábiai árcsökkentés és a Perzsa-öbölbeli tankertámadások között 91–92 dollár körül mozog.",
   "items": [
     {
-      "title": "Technológiai eladási hullám: a Nasdaq 2,37%-ot, a Dow közel 400 pontot esett",
-      "summary": "Pénteken az S&P 500 1,47%-kal 7297,07, a Nasdaq Composite 2,37%-kal 24 186,78 ponton zárt, a Dow Jones 396,08 ponttal (0,77%) 50 760,79 pontra esett. Az esést a mesterséges intelligenciához kötődő részvények vezették, élükön az Nvidiával.",
+      "title": "Esésben a határidős indexek a Fed-döntés előtt, elindult a 23 órás tőzsdei kereskedés",
+      "summary": "Vasárnap késő este az S&P 500 határidős indexe 0,23%-kal, a Nasdaq 100-é 0,36%-kal, a Dow Jonesé 0,32%-kal állt lejjebb, miután pénteken a Nasdaq 2,37%-ot, az S&P 500 1,47%-ot esett. Az amerikai tőzsdéken ezzel a héttel elindult a hétköznapi 23 órás (23/5) kereskedés.",
       "impact": "negatív",
       "tickers": [
+        "ES=F",
+        "NQ=F",
+        "YM=F",
         "^GSPC",
-        "^IXIC",
-        "^DJI",
-        "NVDA"
+        "^IXIC"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
     },
     {
-      "title": "Az Nvidia elhalasztja 10-Q jelentését, belső kontrollhiányosságokat ismert el",
-      "summary": "Az Nvidia árfolyama 7,81%-ot esett, miután a vállalat bejelentette az amerikai tőzsdefelügyeletnek (SEC), hogy késve nyújtja be negyedéves 10-Q jelentését, és elismerte, hogy a felső vezetés hiányosságai miatt belső kontrolljai nem voltak hatékonyak. A cég közlése szerint ez nem okozott hibát a korábban közzétett eredményekben; a jelentést a meghosszabbított határidőn belül tervezi benyújtani, miközben belső vizsgálat folyik többek között Jensen Huang vezérigazgató ügyeiben és lehetséges exportellenőrzési szabálysértések miatt.",
-      "impact": "negatív",
+      "title": "Nvidia: az igazságügy-miniszter szerint nincs bizonyíték bűncselekményre, de a vizsgálat folytatódik",
+      "summary": "Todd Blanche amerikai igazságügy-miniszter vasárnap azt mondta, nincs információja arról, hogy az Nvidia vagy Jensen Huang bűncselekményt követett volna el, ugyanakkor a cég exportgyakorlatát érintő vizsgálat tovább folyik. Az Nvidiának szerdáig kell benyújtania késő 10-Q jelentését, Huang csütörtökön a képviselőház hírszerzési bizottsága előtt tesz zárt ülésen tanúvallomást; az árfolyam a hétfő hajnali kereskedésben 138 dollár körül ingadozott.",
+      "impact": "semleges",
       "tickers": [
         "NVDA",
         "SMH"
       ],
-      "source": "Reuters (Investing.com)",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
+      "source": "CNBC / Reuters",
+      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
     },
     {
-      "title": "Az OpenAI elmarad bevételi céljaitól – zuhantak a chipgyártók és a neocloud-cégek",
-      "summary": "A Wall Street Journal értesülése szerint az OpenAI annualizált bevétele november végén körülbelül 50 milliárd dollár volt, közel 20%-kal a negyedik negyedéves belső cél alatt. A hírre a CoreWeave 12,23%-ot, a Nebius 11,49%-ot, az ARM 10,15%-ot, az AMD 8,01%-ot, a Broadcom 7,82%-ot, az Intel 7,22%-ot esett.",
+      "title": "Szerdán Fed-döntés: a piac teljes mértékben 25 bázispontos kamatemelést áraz",
+      "summary": "A határidős piacok 100%-os valószínűséggel 25 bázispontos emelést áraznak a szerdai Fed-ülésre, ami 4,00–4,25%-ra emelné az irányadó kamatot; a befektetők a 2027-es kamatpályát mutató „dot plot”-ra és Kevin Warsh elnök sajtótájékoztatójára figyelnek. A 10 éves amerikai állampapír hozama 5,016%-on áll, csütörtökön érkezik a novemberi inflációs (CPI) adat.",
       "impact": "negatív",
       "tickers": [
-        "CRWV",
-        "NBIS",
-        "ARM",
-        "AMD",
-        "AVGO",
-        "INTC"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-    },
-    {
-      "title": "Váratlanul csökkent a foglalkoztatás novemberben, estek a hozamok",
-      "summary": "Az amerikai mezőgazdaságon kívüli foglalkoztatottak száma novemberben 6 ezerrel csökkent a várt 86 ezres növekedés helyett, a munkanélküliségi ráta 4,0% lett. A 10 éves amerikai államkötvény-hozam 6 bázisponttal 5,016%-ra, a 2 éves 4,804%-ra süllyedt, a piac ugyanakkor továbbra is 94% feletti valószínűséggel áraz 25 bázispontos Fed-kamatemelést a december 9-i ülésre.",
-      "impact": "semleges",
-      "tickers": [
         "^TNX",
+        "TLT",
         "SPY",
-        "TLT"
+        "QQQ"
       ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+      "source": "Reuters",
+      "url": "https://www.streetinsider.com/Reuters/Asia+shares+edge+down%2C+with+wary+eye+on+Nvidia/27441152.html"
     },
     {
-      "title": "Tovább esett az olajár a gyenge munkaerőpiaci adat és a növekvő készletek miatt",
-      "summary": "A Brent 1,31 dollárral (1,4%) 91,63 dolláron, a WTI 1,21 dollárral (1,43%) 83,15 dolláron zárt hordónként, a csütörtöki 2,5–3%-os esés után. Heti szinten a Brent mintegy 4%-ot veszített, a WTI 0,2%-kal emelkedett.",
+      "title": "Moulin: az EKB-nak valószínűleg decemberben is emelnie kell a kamatot",
+      "summary": "Emmanuel Moulin, a francia jegybank elnöke vasárnap közölte, hogy az EKB-nak valószínűleg ebben a hónapban újra emelnie kell a kamatot, de a lépés „mérsékelt” lesz. Az euróövezeti infláció 3,7%-on áll, jóval a 2%-os cél felett; korábban Joachim Nagel Bundesbank-elnök is a kamatemelés szükségessége mellett érvelt.",
+      "impact": "negatív",
+      "tickers": [
+        "^STOXX50E",
+        "EURUSD=X"
+      ],
+      "source": "Reuters (Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763"
+    },
+    {
+      "title": "Olaj: évtizedes mélypontra vágta ázsiai árait a Saudi Aramco, folytatódnak a tankertámadások",
+      "summary": "A Saudi Aramco szombaton évtizedek óta nem látott szintre csökkentette januári ázsiai olajárait, a Marisks tengerészeti hírszerző szolgálat szerint pedig 48 óra alatt hat tankertámadás történhetett az Egyesült Arab Emírségek keleti partjainál. A Brent hétfő hajnalban 91,60 dolláron, a WTI 83,10 dolláron állt, miután pénteken mindkettő mintegy 1,4%-ot esett.",
       "impact": "semleges",
       "tickers": [
-        "CL=F",
         "BZ=F",
-        "USO"
+        "CL=F",
+        "XLE"
       ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html"
+      "source": "CNBC / Reuters",
+      "url": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html"
     }
   ]
 }
