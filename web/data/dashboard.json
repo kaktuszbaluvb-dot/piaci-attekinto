@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-08T05:47:56+01:00",
-    "generated_at_budapest": "2026. december 8., 05:47",
+    "generated_at": "2026-12-08T09:27:32+01:00",
+    "generated_at_budapest": "2026. december 8., 09:27",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-07",
     "price_period": "3y"
@@ -1458,7 +1458,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.4,
-        "spx50": 34.9,
+        "spx50": 35.1,
         "ndx200": 62.5,
         "ndx50": 42.3
       },
@@ -12631,14 +12631,14 @@
     "fear_greed": {
       "status": "ok",
       "source": "CNN Fear & Greed",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "score": 32.0,
       "rating": "fear",
       "rating_hu": "félelem",
-      "previous_close": 39.8,
-      "previous_week": 30.0,
+      "previous_close": 32.0,
+      "previous_week": 32.5,
       "previous_month": 24.4,
-      "previous_year": 38.1,
+      "previous_year": 40.8,
       "history": [
         {
           "date": "2023-11-01",
@@ -16522,6 +16522,11 @@
         },
         {
           "date": "2026-12-07",
+          "score": 32.0,
+          "rating": "fear"
+        },
+        {
+          "date": "2026-12-08",
           "score": 32.0,
           "rating": "fear"
         }
@@ -32280,8 +32285,8 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-07",
-      "price": 50420.6,
-      "change": -340.19,
+      "price": 50420.61,
+      "change": -340.18,
       "change_pct": -0.67,
       "dma50": 51463.44,
       "dma200": 50817.39,
@@ -35398,7 +35403,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 50420.6
+          "close": 50420.61
         }
       ]
     },
@@ -38543,14 +38548,14 @@
       "unit": "",
       "group": "eu",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-07",
-      "price": 25799.36,
-      "change": -117.69,
-      "change_pct": -0.45,
-      "dma50": 25611.0,
-      "dma200": 25021.05,
-      "dist50_pct": 0.74,
-      "dist200_pct": 3.11,
+      "as_of": "2026-12-08",
+      "price": 25914.81,
+      "change": 115.45,
+      "change_pct": 0.45,
+      "dma50": 25621.31,
+      "dma200": 25024.18,
+      "dist50_pct": 1.15,
+      "dist200_pct": 3.56,
       "history": [
         {
           "date": "2023-10-30",
@@ -41707,6 +41712,10 @@
         {
           "date": "2026-12-07",
           "close": 25799.36
+        },
+        {
+          "date": "2026-12-08",
+          "close": 25914.81
         }
       ]
     },
@@ -41719,19 +41728,15 @@
       "unit": "HUF",
       "group": "eu",
       "source": "Budapesti Értéktőzsde",
-      "as_of": "2026-12-04",
-      "price": 140525.6,
-      "change": 100.97,
-      "change_pct": 0.07,
-      "dma50": 143305.76,
-      "dma200": 138903.48,
-      "dist50_pct": -1.94,
-      "dist200_pct": 1.17,
+      "as_of": "2026-12-07",
+      "price": 141952.03,
+      "change": 1426.43,
+      "change_pct": 1.02,
+      "dma50": 143119.36,
+      "dma200": 138979.87,
+      "dist50_pct": -0.82,
+      "dist200_pct": 2.14,
       "history": [
-        {
-          "date": "2023-04-26",
-          "close": 43367.52
-        },
         {
           "date": "2023-04-27",
           "close": 44671.82
@@ -45327,6 +45332,10 @@
         {
           "date": "2026-12-04",
           "close": 140525.6
+        },
+        {
+          "date": "2026-12-07",
+          "close": 141952.03
         }
       ]
     }
@@ -55548,14 +55557,14 @@
       "unit": "index",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-07",
-      "price": 104.73,
-      "change": -0.17,
-      "change_pct": -0.16,
-      "dma50": 102.69,
-      "dma200": 100.37,
-      "dist50_pct": 1.99,
-      "dist200_pct": 4.35,
+      "as_of": "2026-12-08",
+      "price": 104.69,
+      "change": 0.05,
+      "change_pct": 0.05,
+      "dma50": 102.76,
+      "dma200": 100.4,
+      "dist50_pct": 1.88,
+      "dist200_pct": 4.27,
       "history": [
         {
           "date": "2023-11-01",
@@ -58695,7 +58704,11 @@
         },
         {
           "date": "2026-12-07",
-          "close": 104.73
+          "close": 104.64
+        },
+        {
+          "date": "2026-12-08",
+          "close": 104.69
         }
       ]
     },
@@ -58708,14 +58721,14 @@
       "unit": "USD/uncia",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-07",
-      "price": 3803.4,
-      "change": 20.1,
-      "change_pct": 0.53,
-      "dma50": 3973.35,
-      "dma200": 4377.39,
-      "dist50_pct": -4.28,
-      "dist200_pct": -13.11,
+      "as_of": "2026-12-08",
+      "price": 3805.4,
+      "change": 20.6,
+      "change_pct": 0.54,
+      "dma50": 3965.72,
+      "dma200": 4370.2,
+      "dist50_pct": -4.04,
+      "dist200_pct": -12.92,
       "history": [
         {
           "date": "2023-11-01",
@@ -61859,7 +61872,11 @@
         },
         {
           "date": "2026-12-07",
-          "close": 3803.4
+          "close": 3784.8
+        },
+        {
+          "date": "2026-12-08",
+          "close": 3805.4
         }
       ]
     },
@@ -61872,14 +61889,14 @@
       "unit": "USD/hordó",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-07",
-      "price": 81.27,
-      "change": -1.88,
-      "change_pct": -2.26,
-      "dma50": 91.19,
-      "dma200": 89.25,
-      "dist50_pct": -10.88,
-      "dist200_pct": -8.94,
+      "as_of": "2026-12-08",
+      "price": 82.09,
+      "change": 0.5,
+      "change_pct": 0.61,
+      "dma50": 90.99,
+      "dma200": 89.33,
+      "dist50_pct": -9.78,
+      "dist200_pct": -8.1,
       "history": [
         {
           "date": "2023-11-01",
@@ -65019,7 +65036,11 @@
         },
         {
           "date": "2026-12-07",
-          "close": 81.27
+          "close": 81.59
+        },
+        {
+          "date": "2026-12-08",
+          "close": 82.09
         }
       ]
     },
@@ -65033,13 +65054,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-08",
-      "price": 47165.0,
-      "change": 756.0,
-      "change_pct": 1.63,
-      "dma50": 68431.0,
-      "dma200": 70550.0,
-      "dist50_pct": -31.08,
-      "dist200_pct": -33.15,
+      "price": 47446.0,
+      "change": 42.0,
+      "change_pct": 0.09,
+      "dma50": 67747.0,
+      "dma200": 70411.0,
+      "dist50_pct": -29.97,
+      "dist200_pct": -32.62,
       "history": [
         {
           "date": "2024-06-22",
@@ -68635,11 +68656,11 @@
         },
         {
           "date": "2026-12-07",
-          "close": 47372.0
+          "close": 47403.0
         },
         {
           "date": "2026-12-08",
-          "close": 47165.0
+          "close": 47446.0
         }
       ]
     }
@@ -68893,11 +68914,11 @@
           "name": "DoorDash",
           "change_pct": 5.37,
           "headline": {
-            "title": "DoorDash linked to breach involving 274 million email addresses, service says",
-            "source": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/07/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says.html",
-            "published_at": "2026-12-07T21:20:26+01:00",
-            "published_budapest": "2026. december 7., 21:20"
+            "title": "Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2RRcEZRTXFnbndFbUt1Qjg0a2dsdDNiTUJHZzhLMmwyd2FhenU4MjZMbDg0WkhkT3RlNjQtdUlKSi0yLXFPY3puMmE4LU03ZTBhNm84OUlTV3VCeXJzXzk2dTlteVIzSmRhQzBQUDY5RGVMT0RLMU83X21RNHF3N3QwQlJYUHVtOFJOVTBQNTVQbWdxbTY2c2kyWVEzc3l2NUI3QlRyY2sza0ZzQUg3T1VKajB2UQ?oc=5",
+            "published_at": "2026-12-07T17:21:45+01:00",
+            "published_budapest": "2026. december 7., 17:21"
           }
         },
         {
@@ -68928,8 +68949,8 @@
             "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-            "published_at": "2026-12-07T23:39:54+01:00",
-            "published_budapest": "2026. december 7., 23:39"
+            "published_at": "2026-12-07T02:12:00+01:00",
+            "published_budapest": "2026. december 7., 02:12"
           }
         },
         {
@@ -69005,7 +69026,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 96,
+        "items": 95,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
