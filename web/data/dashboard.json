@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-09T05:43:44+01:00",
-    "generated_at_budapest": "2026. december 9., 05:43",
+    "generated_at": "2026-12-09T08:49:04+01:00",
+    "generated_at_budapest": "2026. december 9., 08:49",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-08",
     "price_period": "3y"
@@ -101,11 +101,11 @@
       {
         "id": "sentiment",
         "available": true,
-        "score": 45.4,
+        "score": 45.3,
         "reason": null,
-        "detail": "Fear & Greed 30,7: alap 30 + 0,5 × az index → 45,4.",
+        "detail": "Fear & Greed 30,6: alap 30 + 0,5 × az index → 45,3.",
         "inputs": {
-          "fear_greed": 30.7
+          "fear_greed": 30.6
         },
         "label": "Hangulat",
         "weight": 10,
@@ -653,7 +653,7 @@
         "breadth": 60.6,
         "volatility": 54.5,
         "credit": null,
-        "sentiment": 45.4
+        "sentiment": 45.3
       }
     ]
   },
@@ -1458,7 +1458,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.4,
-        "spx50": 34.9,
+        "spx50": 35.1,
         "ndx200": 62.5,
         "ndx50": 42.3
       },
@@ -12648,14 +12648,14 @@
     "fear_greed": {
       "status": "ok",
       "source": "CNN Fear & Greed",
-      "as_of": "2026-12-08",
-      "score": 30.7,
+      "as_of": "2026-12-09",
+      "score": 30.6,
       "rating": "fear",
       "rating_hu": "félelem",
-      "previous_close": 32.0,
-      "previous_week": 32.5,
-      "previous_month": 24.4,
-      "previous_year": 40.8,
+      "previous_close": 30.7,
+      "previous_week": 43.2,
+      "previous_month": 31.5,
+      "previous_year": 40.9,
       "history": [
         {
           "date": "2023-11-01",
@@ -16544,7 +16544,12 @@
         },
         {
           "date": "2026-12-08",
-          "score": 30.7,
+          "score": 30.6,
+          "rating": "fear"
+        },
+        {
+          "date": "2026-12-09",
+          "score": 30.6,
           "rating": "fear"
         }
       ]
@@ -41769,19 +41774,15 @@
       "unit": "HUF",
       "group": "eu",
       "source": "Budapesti Értéktőzsde",
-      "as_of": "2026-12-07",
-      "price": 141952.03,
-      "change": 1426.43,
-      "change_pct": 1.02,
-      "dma50": 143119.36,
-      "dma200": 138979.87,
-      "dist50_pct": -0.82,
-      "dist200_pct": 2.14,
+      "as_of": "2026-12-08",
+      "price": 142618.78,
+      "change": 666.75,
+      "change_pct": 0.47,
+      "dma50": 142988.63,
+      "dma200": 139064.29,
+      "dist50_pct": -0.26,
+      "dist200_pct": 2.56,
       "history": [
-        {
-          "date": "2023-04-27",
-          "close": 44671.82
-        },
         {
           "date": "2023-04-28",
           "close": 44822.21
@@ -45377,6 +45378,10 @@
         {
           "date": "2026-12-07",
           "close": 141952.03
+        },
+        {
+          "date": "2026-12-08",
+          "close": 142618.78
         }
       ]
     }
@@ -55606,14 +55611,14 @@
       "unit": "index",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-08",
-      "price": 104.74,
-      "change": 0.1,
-      "change_pct": 0.09,
-      "dma50": 102.76,
-      "dma200": 100.4,
-      "dist50_pct": 1.93,
-      "dist200_pct": 4.32,
+      "as_of": "2026-12-09",
+      "price": 104.82,
+      "change": 0.08,
+      "change_pct": 0.07,
+      "dma50": 102.83,
+      "dma200": 100.44,
+      "dist50_pct": 1.94,
+      "dist200_pct": 4.36,
       "history": [
         {
           "date": "2023-11-01",
@@ -58758,6 +58763,10 @@
         {
           "date": "2026-12-08",
           "close": 104.74
+        },
+        {
+          "date": "2026-12-09",
+          "close": 104.82
         }
       ]
     },
@@ -58770,14 +58779,14 @@
       "unit": "USD/uncia",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-08",
-      "price": 3808.8,
-      "change": 24.0,
-      "change_pct": 0.63,
-      "dma50": 3965.79,
-      "dma200": 4370.21,
-      "dist50_pct": -3.96,
-      "dist200_pct": -12.85,
+      "as_of": "2026-12-09",
+      "price": 3789.2,
+      "change": -7.9,
+      "change_pct": -0.21,
+      "dma50": 3957.75,
+      "dma200": 4363.22,
+      "dist50_pct": -4.26,
+      "dist200_pct": -13.16,
       "history": [
         {
           "date": "2023-11-01",
@@ -61925,7 +61934,11 @@
         },
         {
           "date": "2026-12-08",
-          "close": 3808.8
+          "close": 3797.1
+        },
+        {
+          "date": "2026-12-09",
+          "close": 3789.2
         }
       ]
     },
@@ -61938,14 +61951,14 @@
       "unit": "USD/hordó",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-08",
-      "price": 82.37,
-      "change": 0.78,
-      "change_pct": 0.96,
-      "dma50": 90.99,
-      "dma200": 89.33,
-      "dist50_pct": -9.48,
-      "dist200_pct": -7.79,
+      "as_of": "2026-12-09",
+      "price": 82.62,
+      "change": 0.33,
+      "change_pct": 0.4,
+      "dma50": 90.86,
+      "dma200": 89.41,
+      "dist50_pct": -9.07,
+      "dist200_pct": -7.6,
       "history": [
         {
           "date": "2023-11-01",
@@ -65089,7 +65102,11 @@
         },
         {
           "date": "2026-12-08",
-          "close": 82.37
+          "close": 82.29
+        },
+        {
+          "date": "2026-12-09",
+          "close": 82.62
         }
       ]
     },
@@ -65103,13 +65120,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-09",
-      "price": 47444.0,
-      "change": 40.0,
-      "change_pct": 0.08,
-      "dma50": 67747.0,
-      "dma200": 70411.0,
-      "dist50_pct": -29.97,
-      "dist200_pct": -32.62,
+      "price": 48197.0,
+      "change": 899.0,
+      "change_pct": 1.9,
+      "dma50": 67049.0,
+      "dma200": 70268.0,
+      "dist50_pct": -28.12,
+      "dist200_pct": -31.41,
       "history": [
         {
           "date": "2024-06-23",
@@ -68705,11 +68722,11 @@
         },
         {
           "date": "2026-12-08",
-          "close": 46259.0
+          "close": 47298.0
         },
         {
           "date": "2026-12-09",
-          "close": 47444.0
+          "close": 48197.0
         }
       ]
     }
@@ -68940,7 +68957,7 @@
   },
   "news": {
     "status": "ok",
-    "source": "Yahoo Finance záróár, S&P 500 és Nasdaq-100; hivatkozás: CNBC, MarketWatch, Bloomberg, Reuters",
+    "source": "Yahoo Finance záróár, S&P 500 és Nasdaq-100; hivatkozás: CNBC, Bloomberg, Reuters",
     "as_of": "2026-12-08",
     "movers": {
       "as_of": "2026-12-08",
@@ -69038,10 +69055,9 @@
       {
         "id": "marketwatch",
         "name": "MarketWatch",
-        "status": "ok",
-        "items": 10,
-        "error": null,
-        "note": null
+        "status": "unavailable",
+        "items": 0,
+        "error": "400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories/"
       },
       {
         "id": "bloomberg_markets",
@@ -69063,7 +69079,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 72,
+        "items": 62,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
