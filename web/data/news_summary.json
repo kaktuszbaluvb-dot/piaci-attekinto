@@ -1,39 +1,29 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T05:52:00+01:00",
-  "headline": "Hétfőn az MI-részvények és a Tesla esése az indexeket november vége óta nem látott szintre húzta, miközben a piac a szerdai, teljesen beárazott 25 bázispontos Fed-kamatemelésre készül; Európában a Vestas zuhanása, az olajpiacon a kínálati többlet várakozása dominált.",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T05:50:00+01:00",
+  "headline": "Kedden a technológiai részvények visszapattanása emelkedésbe vitte a Wall Streetet, miközben a piac a szerdai, szinte teljesen beárazott 25 bázispontos Fed-kamatemelésre és a csütörtöki inflációs adatra vár; Európában a Thyssenkrupp és az autóipar esése húzta le az indexet.",
   "items": [
     {
-      "title": "Esett a Wall Street: november vége óta a legalacsonyabb szinten zártak az indexek, a Tesla 10%-ot zuhant",
-      "summary": "Hétfőn az S&P 500 1,02%-kal 7222,54 pontra, a Nasdaq Composite 1,49%-kal 23 826,04 pontra, a Dow Jones 0,67%-kal 50 420,61 pontra esett, a VIX 23,96-ra emelkedett. A Tesla 10,4%-ot veszített, miután a SpaceX-szel nem tudtak megállapodni egy lehetséges egyesülés feltételeiről, köztük az értékelésről; a SpaceX 2,9%-kal esett.",
-      "impact": "negatív",
+      "title": "Technológiai visszapattanás: emelkedéssel zártak az amerikai indexek",
+      "summary": "A Dow Jones 0,63%-kal 50 738,80 pontra, az S&P 500 0,48%-kal 7257,08 pontra, a Nasdaq Composite 0,84%-kal 24 026,11 pontra emelkedett; az S&P 500 technológiai szektorindexe 1,4%-ot erősödött, a Microsoft 4%-ot, a Cisco 5,8%-ot, a Fortinet 9,6%-ot emelkedett. Az Nvidia 0,8%-os eséssel zsinórban ötödik napja gyengült, a PHLX félvezetőindex 0,7%-ot esett.",
+      "impact": "pozitív",
       "tickers": [
         "^GSPC",
         "^IXIC",
         "^DJI",
-        "TSLA",
+        "MSFT",
+        "CSCO",
+        "FTNT",
+        "NVDA",
         "SPY",
         "QQQ"
       ],
       "source": "Reuters",
-      "url": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-focus-5073098"
     },
     {
-      "title": "Az Nvidia újabb 5,7%-os esése lehúzta a chipszektort",
-      "summary": "Az Nvidia 130,87 dolláron zárt (−5,7%), miután pénteken elhalasztotta 10-Q jelentését és a belső kontrollok lényeges gyengeségét ismerte el; a PHLX félvezetőindex közel 4%-ot esett. Jensen Huang december 10-én zárt ülésen jelenik meg a képviselőház hírszerzési bizottsága előtt, a kommunikációs szolgáltatások szektorát viszont a közel 4%-kal emelkedő Meta tartotta pluszban.",
-      "impact": "negatív",
-      "tickers": [
-        "NVDA",
-        "SMH",
-        "SOXX",
-        "META"
-      ],
-      "source": "Reuters",
-      "url": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
-    },
-    {
-      "title": "Szerdán Fed-döntés: stabil hozamok a teljesen beárazott kamatemelés előtt",
-      "summary": "A 10 éves amerikai állampapír hozama 5,01%-on, a 2 évesé 4,79%-on zárt hétfőn; az LSEG adatai szerint a piac 25 bázispontos emelést vár a szerdai ülésen. A befektetők a 2027-es kamatpályát mutató „dot plot”-ra és Kevin Warsh Fed-elnök sajtótájékoztatójára figyelnek.",
+      "title": "Szerdán Fed-döntés: enyhén emelkedő hozamok a várt kamatemelés előtt",
+      "summary": "A 10 éves amerikai állampapír hozama 5,026%-ra, a 2 évesé 4,832%-ra emelkedett; a CME FedWatch szerint a piac nagyjából 95%-os eséllyel vár 25 bázispontos emelést a szerdai ülés végén. A befektetők a 2027-es kamatpályát mutató „dot plot”-ra, Kevin Warsh Fed-elnök sajtótájékoztatójára és a csütörtökön érkező novemberi fogyasztói árindexre figyelnek.",
       "impact": "semleges",
       "tickers": [
         "^TNX",
@@ -41,35 +31,46 @@
         "SPY",
         "QQQ"
       ],
-      "source": "CNBC / Reuters",
-      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
     },
     {
-      "title": "Európa enyhén gyengült, a Vestas 18,5%-ot zuhant",
-      "summary": "A STOXX 600 0,25%-kal 654,96 ponton zárt két hét emelkedés után; a Vestas 2017 óta a legnagyobb napi esését szenvedte el egy Hollandse Kust West szélparki lapátbaleset miatt, a RENK 6,4%-ot esett a JPMorgan leminősítése után. Az euróövezet GDP-je a harmadik negyedévben 0,4%-kal nőtt, az EKB-tól a hónap során újabb kamatemelést várnak.",
+      "title": "Európa harmadik napja gyengült, a Thyssenkrupp 11%-ot zuhant",
+      "summary": "A STOXX 600 0,3%-kal 653,23 ponton zárt; a Thyssenkrupp negatív pénzáramlási előrejelzése miatt 11%-ot esett, a Stellantis 5,6%-os eséssel rekordmélységre került, a Renault 2,2%-ot veszített, miután a BofA „underperform” besorolásra rontotta. Közben a német ipari termelés októberben a vártnál jobban csökkent.",
       "impact": "negatív",
       "tickers": [
         "^STOXX",
-        "VWS.CO",
-        "R3NK.DE",
-        "IFX.DE",
-        "STMPA.PA"
+        "TKA.DE",
+        "STLA",
+        "RNO.PA"
       ],
       "source": "Reuters",
-      "url": "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140"
+      "url": "https://www.devdiscourse.com/article/international/4018507-european-shares-end-lower-as-caution-sets-in-ahead-of-fed-decision-thyssenkrupp-falls"
     },
     {
-      "title": "Közel 2%-ot esett az olajár a várható kínálati többlet miatt",
-      "summary": "A Brent 1,9%-kal 89,89 dollárra, a WTI 1,88%-kal 81,59 dollárra esett hétfőn, a Brent november 23. óta nem zárt ilyen alacsonyan. A Nemzetközi Energiaügynökség kínálati többletet vár ebben a negyedévben, bár a Hormuzi-szorosban és az Egyesült Arab Emírségek partjainál folytatódtak a tankertámadások; az OPEC+ Alekszandr Novak szerint 2027-ben is megtartja a jelenlegi kvótákat.",
+      "title": "Közel-keleti kínálati aggodalmak: emelkedett az olaj ára",
+      "summary": "A Brent 86 centtel (1,0%) 90,75 dollárra, a WTI 70 centtel (0,9%) 82,29 dollárra emelkedett, miután hétfőn mindkettő november 23. óta a legalacsonyabb szinten zárt. Az emelkedést a jemeni húszik egy szaúdi gázlétesítmény elleni dróntámadása és az iráni olajat szállító hajózási hálózat elleni új amerikai szankciók támasztották alá.",
       "impact": "semleges",
       "tickers": [
         "BZ=F",
         "CL=F",
-        "XLE",
-        "USO"
+        "USO",
+        "XLE"
       ],
       "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/oil-settles-down-almost-2-mixed-supply-outlook"
+      "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-middle-east-supply-concerns-offset-demand-fears"
+    },
+    {
+      "title": "Zárás utáni gyorsjelentések: a Synopsys 7%-ot emelkedett, a lululemon 7%-ot esett",
+      "summary": "A Synopsys rekord negyedéves (2,612 milliárd dollár) és éves (9,774 milliárd dollár) árbevételt jelentett mintegy 14 milliárd dolláros rendelésállománnyal; az AeroVironment a várakozásokat jóval meghaladó eredmény és megemelt éves előrejelzés után 12%-ot ugrott. A lululemon harmadik negyedéves árbevétele 9%-kal 2,3 milliárd dollárra csökkent, és a cég bejelentette kivonulását a cipőpiacról.",
+      "impact": "semleges",
+      "tickers": [
+        "SNPS",
+        "AVAV",
+        "LULU"
+      ],
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-snps-smci-avav-navn-nrix-lulu-432SI-5074726"
     }
   ]
 }
