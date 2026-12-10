@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-09T20:13:48+01:00",
-    "generated_at_budapest": "2026. december 9., 20:13",
+    "generated_at": "2026-12-10T05:44:08+01:00",
+    "generated_at_budapest": "2026. december 10., 05:44",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-09",
     "price_period": "3y"
@@ -11,13 +11,13 @@
     "status": "ok",
     "source": "Saját számítás: Nasdaq Composite, szélesség, VIX, bóvli felár, CNN Fear & Greed",
     "as_of": "2026-12-09",
-    "score": 33,
-    "score_exact": 33.0,
+    "score": 36,
+    "score_exact": 35.5,
     "gate": {
       "applied": true,
       "cap": 39,
       "floor": null,
-      "raw_score": 33
+      "raw_score": 36
     },
     "verdict": "Nem érdemes kereskedni",
     "tone": "bad",
@@ -48,40 +48,40 @@
       {
         "id": "breadth",
         "available": true,
-        "score": 54.8,
+        "score": 60.6,
         "reason": null,
-        "detail": "Átlag 50,6% → 54,8 pont (15% → 0, 80% → 100). S&P 500 50 napos 54,4% · S&P 500 200 napos 56,8% · Nasdaq-100 50 napos 42,6% · Nasdaq-100 200 napos 48,5%.",
+        "detail": "Átlag 54,4% → 60,6 pont (15% → 0, 80% → 100). S&P 500 50 napos 58,8% · S&P 500 200 napos 58,8% · Nasdaq-100 50 napos 48,5% · Nasdaq-100 200 napos 51,5%.",
         "inputs": {
-          "average": 50.6,
+          "average": 54.4,
           "missing_series": [],
-          "spx50": 54.4,
-          "spx200": 56.8,
-          "ndx50": 42.6,
-          "ndx200": 48.5
+          "spx50": 58.8,
+          "spx200": 58.8,
+          "ndx50": 48.5,
+          "ndx200": 51.5
         },
         "label": "Piaci szélesség",
         "weight": 25,
-        "tone": "warn",
+        "tone": "good",
         "effective_weight": 27.8,
         "stale": false
       },
       {
         "id": "volatility",
         "available": true,
-        "score": 57.7,
+        "score": 61.8,
         "reason": null,
-        "detail": "VIX 21,35 → szint 57,7 (≤15 → 100, ≥30 → 0). VIX3M 22,40: nincs invertálás, nincs levonás.",
+        "detail": "VIX 20,73 → szint 61,8 (≤15 → 100, ≥30 → 0). VIX3M 22,08: nincs invertálás, nincs levonás.",
         "inputs": {
-          "vix": 21.35,
-          "vix3m": 22.4,
-          "level_score": 57.7,
+          "vix": 20.73,
+          "vix3m": 22.08,
+          "level_score": 61.8,
           "penalty": 0.0,
           "inverted": false,
           "term_missing": false
         },
         "label": "Volatilitás",
         "weight": 20,
-        "tone": "warn",
+        "tone": "good",
         "effective_weight": 22.2,
         "stale": false
       },
@@ -101,11 +101,11 @@
       {
         "id": "sentiment",
         "available": true,
-        "score": 44.5,
+        "score": 44.4,
         "reason": null,
-        "detail": "Fear & Greed 28,9: alap 30 + 0,5 × az index → 44,5.",
+        "detail": "Fear & Greed 28,8: alap 30 + 0,5 × az index → 44,4.",
         "inputs": {
-          "fear_greed": 28.9
+          "fear_greed": 28.8
         },
         "label": "Hangulat",
         "weight": 10,
@@ -648,12 +648,12 @@
       },
       {
         "date": "2026-12-09",
-        "score": 33,
+        "score": 36,
         "nasdaq": 0.0,
-        "breadth": 54.8,
-        "volatility": 57.7,
+        "breadth": 60.6,
+        "volatility": 61.8,
         "credit": null,
-        "sentiment": 44.5
+        "sentiment": 44.4
       }
     ]
   },
@@ -663,15 +663,15 @@
     "as_of": "2026-12-09",
     "name": "Nasdaq Composite",
     "ticker": "^IXIC",
-    "close": 23847.69,
+    "close": 24063.38,
     "averages": [
       {
         "id": "ema9",
         "label": "9 napos EMA",
         "kind": "EMA",
         "period": 9,
-        "value": 24147.73,
-        "distance_pct": -1.24,
+        "value": 24190.87,
+        "distance_pct": -0.53,
         "state": "below"
       },
       {
@@ -679,8 +679,8 @@
         "label": "20 napos EMA",
         "kind": "EMA",
         "period": 20,
-        "value": 24405.33,
-        "distance_pct": -2.28,
+        "value": 24425.87,
+        "distance_pct": -1.48,
         "state": "below"
       },
       {
@@ -688,8 +688,8 @@
         "label": "50 napos SMA",
         "kind": "SMA",
         "period": 50,
-        "value": 25516.45,
-        "distance_pct": -6.54,
+        "value": 25520.77,
+        "distance_pct": -5.71,
         "state": "below"
       },
       {
@@ -697,8 +697,8 @@
         "label": "200 napos SMA",
         "kind": "SMA",
         "period": 200,
-        "value": 25238.42,
-        "distance_pct": -5.51,
+        "value": 25239.5,
+        "distance_pct": -4.66,
         "state": "below"
       }
     ],
@@ -726,10 +726,10 @@
       "ndx": 101
     },
     "current": {
-      "spx200": 56.8,
-      "spx50": 54.4,
-      "ndx200": 48.5,
-      "ndx50": 42.6,
+      "spx200": 58.8,
+      "spx50": 58.8,
+      "ndx200": 51.5,
+      "ndx50": 48.5,
       "spx_n": 500,
       "ndx_n": 99
     },
@@ -1458,7 +1458,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.4,
-        "spx50": 34.9,
+        "spx50": 35.1,
         "ndx200": 62.5,
         "ndx50": 42.3
       },
@@ -4796,10 +4796,10 @@
       },
       {
         "date": "2026-12-09",
-        "spx200": 56.8,
-        "spx50": 54.4,
-        "ndx200": 48.5,
-        "ndx50": 42.6
+        "spx200": 58.8,
+        "spx50": 58.8,
+        "ndx200": 51.5,
+        "ndx50": 48.5
       }
     ],
     "lists": {
@@ -4812,9 +4812,9 @@
       "status": "ok",
       "source": "Yahoo Finance (^VIX)",
       "as_of": "2026-12-09",
-      "value": 21.35,
-      "change": -0.48,
-      "change_pct": -2.2,
+      "value": 20.73,
+      "change": -1.1,
+      "change_pct": -5.04,
       "history": [
         {
           "date": "2023-10-30",
@@ -7950,7 +7950,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 21.35
+          "value": 20.73
         }
       ]
     },
@@ -7958,10 +7958,10 @@
       "status": "ok",
       "source": "Yahoo Finance (^VIX9D, ^VIX, ^VIX3M)",
       "as_of": "2026-12-09",
-      "vix9d": 23.26,
-      "vix": 21.35,
-      "vix3m": 22.4,
-      "ratio": 0.953,
+      "vix9d": 21.69,
+      "vix": 20.73,
+      "vix3m": 22.08,
+      "ratio": 0.939,
       "structure": "contango",
       "history": [
         {
@@ -12656,9 +12656,9 @@
         },
         {
           "date": "2026-12-09",
-          "vix9d": 23.26,
-          "vix": 21.35,
-          "vix3m": 22.4
+          "vix9d": 21.69,
+          "vix": 20.73,
+          "vix3m": 22.08
         }
       ]
     },
@@ -12666,7 +12666,7 @@
       "status": "ok",
       "source": "CNN Fear & Greed",
       "as_of": "2026-12-09",
-      "score": 28.9,
+      "score": 28.8,
       "rating": "fear",
       "rating_hu": "félelem",
       "previous_close": 30.7,
@@ -16566,7 +16566,7 @@
         },
         {
           "date": "2026-12-09",
-          "score": 28.9,
+          "score": 28.8,
           "rating": "fear"
         }
       ]
@@ -16655,7 +16655,7 @@
       "status": "ok",
       "source": "CNN Fear & Greed put/call komponens (CBOE részvényopció, 5 napos átlag)",
       "as_of": "2026-12-09",
-      "value": 0.828,
+      "value": 0.838,
       "history": [
         {
           "date": "2023-11-01",
@@ -19767,7 +19767,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": 0.828
+          "value": 0.838
         }
       ]
     },
@@ -22936,13 +22936,13 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-09",
-      "price": 7197.87,
-      "change": -59.21,
-      "change_pct": -0.82,
-      "dma50": 7532.58,
-      "dma200": 7372.46,
-      "dist50_pct": -4.44,
-      "dist200_pct": -2.37,
+      "price": 7258.07,
+      "change": 0.99,
+      "change_pct": 0.01,
+      "dma50": 7533.78,
+      "dma200": 7372.76,
+      "dist50_pct": -3.66,
+      "dist200_pct": -1.56,
       "history": [
         {
           "date": "2023-10-31",
@@ -26062,7 +26062,7 @@
         },
         {
           "date": "2026-12-09",
-          "close": 7197.87
+          "close": 7258.07
         }
       ]
     },
@@ -26076,13 +26076,13 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-09",
-      "price": 26590.96,
-      "change": -100.42,
-      "change_pct": -0.38,
-      "dma50": 28473.14,
-      "dma200": 28187.02,
-      "dist50_pct": -6.61,
-      "dist200_pct": -5.66,
+      "price": 26852.44,
+      "change": 161.06,
+      "change_pct": 0.6,
+      "dma50": 28478.37,
+      "dma200": 28188.33,
+      "dist50_pct": -5.71,
+      "dist200_pct": -4.74,
       "history": [
         {
           "date": "2023-10-31",
@@ -29202,7 +29202,7 @@
         },
         {
           "date": "2026-12-09",
-          "close": 26590.96
+          "close": 26852.44
         }
       ]
     },
@@ -29216,13 +29216,13 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-09",
-      "price": 23847.69,
-      "change": -178.42,
-      "change_pct": -0.74,
-      "dma50": 25516.45,
-      "dma200": 25238.42,
-      "dist50_pct": -6.54,
-      "dist200_pct": -5.51,
+      "price": 24063.38,
+      "change": 37.27,
+      "change_pct": 0.16,
+      "dma50": 25520.77,
+      "dma200": 25239.5,
+      "dist50_pct": -5.71,
+      "dist200_pct": -4.66,
       "history": [
         {
           "date": "2023-10-31",
@@ -32342,7 +32342,7 @@
         },
         {
           "date": "2026-12-09",
-          "close": 23847.69
+          "close": 24063.38
         }
       ]
     },
@@ -32356,13 +32356,13 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-09",
-      "price": 50311.34,
-      "change": -427.46,
-      "change_pct": -0.84,
-      "dma50": 51427.82,
-      "dma200": 50832.74,
-      "dist50_pct": -2.17,
-      "dist200_pct": -1.03,
+      "price": 50735.17,
+      "change": -3.63,
+      "change_pct": -0.01,
+      "dma50": 51436.3,
+      "dma200": 50834.86,
+      "dist50_pct": -1.36,
+      "dist200_pct": -0.2,
       "history": [
         {
           "date": "2023-10-31",
@@ -35482,7 +35482,7 @@
         },
         {
           "date": "2026-12-09",
-          "close": 50311.34
+          "close": 50735.17
         }
       ]
     },
@@ -35496,13 +35496,13 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-09",
-      "price": 2725.81,
-      "change": 9.32,
-      "change_pct": 0.34,
-      "dma50": 2770.67,
-      "dma200": 2818.05,
-      "dist50_pct": -1.62,
-      "dist200_pct": -3.27,
+      "price": 2734.85,
+      "change": 18.36,
+      "change_pct": 0.68,
+      "dma50": 2770.85,
+      "dma200": 2818.09,
+      "dist50_pct": -1.3,
+      "dist200_pct": -2.95,
       "history": [
         {
           "date": "2023-10-31",
@@ -38622,7 +38622,7 @@
         },
         {
           "date": "2026-12-09",
-          "close": 2725.81
+          "close": 2734.85
         }
       ]
     },
@@ -45434,20 +45434,20 @@
   "yields": {
     "status": "ok",
     "source": "U.S. Treasury napi hozamgörbe (FRED helyett); a 10 év−2 év különbség saját számítás",
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "current": {
-      "m3": 4.37,
-      "y2": 4.83,
-      "y10": 5.01,
-      "y30": 5.38,
-      "spread": 0.18
+      "m3": 4.38,
+      "y2": 4.78,
+      "y10": 4.92,
+      "y30": 5.31,
+      "spread": 0.14
     },
     "as_of_by_tenor": {
-      "m3": "2026-12-08",
-      "y2": "2026-12-08",
-      "y10": "2026-12-08",
-      "y30": "2026-12-08",
-      "spread": "2026-12-08"
+      "m3": "2026-12-09",
+      "y2": "2026-12-09",
+      "y10": "2026-12-09",
+      "y30": "2026-12-09",
+      "spread": "2026-12-09"
     },
     "history": [
       {
@@ -55641,6 +55641,14 @@
         "y10": 5.01,
         "y30": 5.38,
         "spread": 0.18
+      },
+      {
+        "date": "2026-12-09",
+        "m3": 4.38,
+        "y2": 4.78,
+        "y10": 4.92,
+        "y30": 5.31,
+        "spread": 0.14
       }
     ],
     "fallback": "treasury",
@@ -55657,13 +55665,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-09",
-      "price": 105.01,
-      "change": 0.27,
-      "change_pct": 0.25,
+      "price": 104.71,
+      "change": -0.03,
+      "change_pct": -0.03,
       "dma50": 102.83,
       "dma200": 100.44,
-      "dist50_pct": 2.12,
-      "dist200_pct": 4.55,
+      "dist50_pct": 1.83,
+      "dist200_pct": 4.25,
       "history": [
         {
           "date": "2023-11-01",
@@ -58811,7 +58819,7 @@
         },
         {
           "date": "2026-12-09",
-          "close": 105.01
+          "close": 104.71
         }
       ]
     },
@@ -58825,13 +58833,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-09",
-      "price": 3779.9,
-      "change": -17.2,
-      "change_pct": -0.45,
-      "dma50": 3957.56,
-      "dma200": 4363.17,
-      "dist50_pct": -4.49,
-      "dist200_pct": -13.37,
+      "price": 3809.0,
+      "change": 11.9,
+      "change_pct": 0.31,
+      "dma50": 3958.14,
+      "dma200": 4363.32,
+      "dist50_pct": -3.77,
+      "dist200_pct": -12.7,
       "history": [
         {
           "date": "2023-11-01",
@@ -61983,7 +61991,7 @@
         },
         {
           "date": "2026-12-09",
-          "close": 3779.9
+          "close": 3809.0
         }
       ]
     },
@@ -61997,13 +62005,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-09",
-      "price": 82.32,
-      "change": 0.03,
-      "change_pct": 0.04,
-      "dma50": 90.85,
+      "price": 82.01,
+      "change": -0.28,
+      "change_pct": -0.34,
+      "dma50": 90.84,
       "dma200": 89.41,
-      "dist50_pct": -9.39,
-      "dist200_pct": -7.93,
+      "dist50_pct": -9.73,
+      "dist200_pct": -8.28,
       "history": [
         {
           "date": "2023-11-01",
@@ -65151,7 +65159,7 @@
         },
         {
           "date": "2026-12-09",
-          "close": 82.32
+          "close": 82.01
         }
       ]
     },
@@ -65164,19 +65172,15 @@
       "unit": "USD",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-09",
-      "price": 49708.0,
-      "change": 2411.0,
-      "change_pct": 5.1,
-      "dma50": 67080.0,
-      "dma200": 70276.0,
-      "dist50_pct": -25.9,
-      "dist200_pct": -29.27,
+      "as_of": "2026-12-10",
+      "price": 48953.0,
+      "change": 1655.0,
+      "change_pct": 3.5,
+      "dma50": 67065.0,
+      "dma200": 70272.0,
+      "dist50_pct": -27.01,
+      "dist200_pct": -30.34,
       "history": [
-        {
-          "date": "2024-06-23",
-          "close": 63181.0
-        },
         {
           "date": "2024-06-24",
           "close": 60277.0
@@ -68772,6 +68776,10 @@
         {
           "date": "2026-12-09",
           "close": 49708.0
+        },
+        {
+          "date": "2026-12-10",
+          "close": 48953.0
         }
       ]
     }
@@ -68786,10 +68794,10 @@
       "ticker": "SPY",
       "name": "S&P 500 ETF",
       "as_of": "2026-12-09",
-      "price": 718.54,
-      "week_pct": -2.75,
-      "month_pct": -4.54,
-      "ytd_pct": 6.19
+      "price": 724.75,
+      "week_pct": -1.91,
+      "month_pct": -3.71,
+      "ytd_pct": 7.11
     },
     "sectors": [
       {
@@ -68798,13 +68806,13 @@
         "name": "Ingatlan",
         "name_en": "Real Estate",
         "as_of": "2026-12-09",
-        "price": 43.74,
-        "week_pct": -0.1,
-        "month_pct": -2.0,
-        "ytd_pct": 11.03,
-        "week_vs_spy": 2.65,
-        "month_vs_spy": 2.54,
-        "ytd_vs_spy": 4.84,
+        "price": 44.2,
+        "week_pct": 0.94,
+        "month_pct": -0.99,
+        "ytd_pct": 12.18,
+        "week_vs_spy": 2.85,
+        "month_vs_spy": 2.72,
+        "ytd_vs_spy": 5.07,
         "role": "leader"
       },
       {
@@ -68813,28 +68821,13 @@
         "name": "Kommunikáció",
         "name_en": "Communication Services",
         "as_of": "2026-12-09",
-        "price": 110.42,
-        "week_pct": -0.14,
-        "month_pct": 2.85,
-        "ytd_pct": -5.35,
+        "price": 111.34,
+        "week_pct": 0.7,
+        "month_pct": 3.71,
+        "ytd_pct": -4.56,
         "week_vs_spy": 2.61,
-        "month_vs_spy": 7.39,
-        "ytd_vs_spy": -11.54,
-        "role": "leader"
-      },
-      {
-        "id": "xlv",
-        "ticker": "XLV",
-        "name": "Egészségügy",
-        "name_en": "Health Care",
-        "as_of": "2026-12-09",
-        "price": 183.3,
-        "week_pct": -0.29,
-        "month_pct": -2.67,
-        "ytd_pct": 19.88,
-        "week_vs_spy": 2.46,
-        "month_vs_spy": 1.87,
-        "ytd_vs_spy": 13.69,
+        "month_vs_spy": 7.42,
+        "ytd_vs_spy": -11.67,
         "role": "leader"
       },
       {
@@ -68843,13 +68836,28 @@
         "name": "Alapanyag",
         "name_en": "Materials",
         "as_of": "2026-12-09",
-        "price": 50.95,
-        "week_pct": -1.18,
-        "month_pct": -3.76,
-        "ytd_pct": 13.79,
-        "week_vs_spy": 1.57,
-        "month_vs_spy": 0.78,
-        "ytd_vs_spy": 7.6,
+        "price": 51.78,
+        "week_pct": 0.43,
+        "month_pct": -2.19,
+        "ytd_pct": 15.64,
+        "week_vs_spy": 2.34,
+        "month_vs_spy": 1.52,
+        "ytd_vs_spy": 8.53,
+        "role": "leader"
+      },
+      {
+        "id": "xlv",
+        "ticker": "XLV",
+        "name": "Egészségügy",
+        "name_en": "Health Care",
+        "as_of": "2026-12-09",
+        "price": 183.81,
+        "week_pct": -0.02,
+        "month_pct": -2.4,
+        "ytd_pct": 20.21,
+        "week_vs_spy": 1.89,
+        "month_vs_spy": 1.31,
+        "ytd_vs_spy": 13.1,
         "role": null
       },
       {
@@ -68858,13 +68866,13 @@
         "name": "Alapvető fogyasztás",
         "name_en": "Consumer Staples",
         "as_of": "2026-12-09",
-        "price": 90.56,
-        "week_pct": -1.22,
-        "month_pct": -0.37,
-        "ytd_pct": 18.82,
-        "week_vs_spy": 1.53,
-        "month_vs_spy": 4.17,
-        "ytd_vs_spy": 12.63,
+        "price": 91.39,
+        "week_pct": -0.31,
+        "month_pct": 0.55,
+        "ytd_pct": 19.92,
+        "week_vs_spy": 1.6,
+        "month_vs_spy": 4.26,
+        "ytd_vs_spy": 12.81,
         "role": null
       },
       {
@@ -68873,28 +68881,13 @@
         "name": "Energia",
         "name_en": "Energy",
         "as_of": "2026-12-09",
-        "price": 62.56,
-        "week_pct": -1.69,
-        "month_pct": 1.01,
-        "ytd_pct": 42.71,
-        "week_vs_spy": 1.06,
-        "month_vs_spy": 5.55,
-        "ytd_vs_spy": 36.52,
-        "role": null
-      },
-      {
-        "id": "xlf",
-        "ticker": "XLF",
-        "name": "Pénzügy",
-        "name_en": "Financials",
-        "as_of": "2026-12-09",
-        "price": 55.92,
-        "week_pct": -2.25,
-        "month_pct": -3.56,
-        "ytd_pct": 3.36,
-        "week_vs_spy": 0.5,
-        "month_vs_spy": 0.98,
-        "ytd_vs_spy": -2.83,
+        "price": 62.82,
+        "week_pct": -1.29,
+        "month_pct": 1.42,
+        "ytd_pct": 43.29,
+        "week_vs_spy": 0.62,
+        "month_vs_spy": 5.13,
+        "ytd_vs_spy": 36.18,
         "role": null
       },
       {
@@ -68903,13 +68896,13 @@
         "name": "Ipar",
         "name_en": "Industrials",
         "as_of": "2026-12-09",
-        "price": 166.87,
-        "week_pct": -2.35,
-        "month_pct": -1.2,
-        "ytd_pct": 8.43,
-        "week_vs_spy": 0.4,
-        "month_vs_spy": 3.34,
-        "ytd_vs_spy": 2.24,
+        "price": 168.58,
+        "week_pct": -1.35,
+        "month_pct": -0.18,
+        "ytd_pct": 9.54,
+        "week_vs_spy": 0.56,
+        "month_vs_spy": 3.53,
+        "ytd_vs_spy": 2.43,
         "role": null
       },
       {
@@ -68918,13 +68911,28 @@
         "name": "Közmű",
         "name_en": "Utilities",
         "as_of": "2026-12-09",
-        "price": 43.33,
-        "week_pct": -2.62,
-        "month_pct": -1.04,
-        "ytd_pct": 3.63,
-        "week_vs_spy": 0.13,
-        "month_vs_spy": 3.5,
+        "price": 43.72,
+        "week_pct": -1.75,
+        "month_pct": -0.16,
+        "ytd_pct": 4.55,
+        "week_vs_spy": 0.16,
+        "month_vs_spy": 3.55,
         "ytd_vs_spy": -2.56,
+        "role": null
+      },
+      {
+        "id": "xlf",
+        "ticker": "XLF",
+        "name": "Pénzügy",
+        "name_en": "Financials",
+        "as_of": "2026-12-09",
+        "price": 56.2,
+        "week_pct": -1.77,
+        "month_pct": -3.09,
+        "ytd_pct": 3.87,
+        "week_vs_spy": 0.14,
+        "month_vs_spy": 0.62,
+        "ytd_vs_spy": -3.24,
         "role": "laggard"
       },
       {
@@ -68933,13 +68941,13 @@
         "name": "Technológia",
         "name_en": "Technology",
         "as_of": "2026-12-09",
-        "price": 159.0,
-        "week_pct": -3.09,
-        "month_pct": -6.95,
-        "ytd_pct": 10.84,
-        "week_vs_spy": -0.34,
-        "month_vs_spy": -2.41,
-        "ytd_vs_spy": 4.65,
+        "price": 160.87,
+        "week_pct": -1.95,
+        "month_pct": -5.86,
+        "ytd_pct": 12.14,
+        "week_vs_spy": -0.04,
+        "month_vs_spy": -2.15,
+        "ytd_vs_spy": 5.03,
         "role": "laggard"
       },
       {
@@ -68948,13 +68956,13 @@
         "name": "Ciklikus fogyasztás",
         "name_en": "Consumer Discretionary",
         "as_of": "2026-12-09",
-        "price": 115.95,
-        "week_pct": -4.46,
-        "month_pct": -4.18,
-        "ytd_pct": -2.29,
-        "week_vs_spy": -1.71,
-        "month_vs_spy": 0.36,
-        "ytd_vs_spy": -8.48,
+        "price": 116.71,
+        "week_pct": -3.83,
+        "month_pct": -3.55,
+        "ytd_pct": -1.65,
+        "week_vs_spy": -1.92,
+        "month_vs_spy": 0.16,
+        "ytd_vs_spy": -8.76,
         "role": "laggard"
       }
     ],
@@ -68963,46 +68971,46 @@
         "id": "xlre",
         "ticker": "XLRE",
         "name": "Ingatlan",
-        "week_pct": -0.1
+        "week_pct": 0.94
       },
       {
         "id": "xlc",
         "ticker": "XLC",
         "name": "Kommunikáció",
-        "week_pct": -0.14
+        "week_pct": 0.7
       },
       {
-        "id": "xlv",
-        "ticker": "XLV",
-        "name": "Egészségügy",
-        "week_pct": -0.29
+        "id": "xlb",
+        "ticker": "XLB",
+        "name": "Alapanyag",
+        "week_pct": 0.43
       }
     ],
     "laggards": [
       {
-        "id": "xlu",
-        "ticker": "XLU",
-        "name": "Közmű",
-        "week_pct": -2.62
+        "id": "xlf",
+        "ticker": "XLF",
+        "name": "Pénzügy",
+        "week_pct": -1.77
       },
       {
         "id": "xlk",
         "ticker": "XLK",
         "name": "Technológia",
-        "week_pct": -3.09
+        "week_pct": -1.95
       },
       {
         "id": "xly",
         "ticker": "XLY",
         "name": "Ciklikus fogyasztás",
-        "week_pct": -4.46
+        "week_pct": -3.83
       }
     ],
     "note": "Az 1 hét az utolsó 5 kereskedési nap hozama, az 1 hónap 21 kereskedési nap. A YTD az idei év első kereskedési napja előtti záróártól mért hozam. A SPY-hez képesti szám a szektor hozama mínusz az S&P 500 ETF hozama ugyanazon az időtávon."
   },
   "news": {
     "status": "ok",
-    "source": "Yahoo Finance záróár, S&P 500 és Nasdaq-100; hivatkozás: CNBC, Bloomberg, Reuters",
+    "source": "Yahoo Finance záróár, S&P 500 és Nasdaq-100; hivatkozás: CNBC, MarketWatch, Bloomberg, Reuters",
     "as_of": "2026-12-09",
     "movers": {
       "as_of": "2026-12-09",
@@ -69011,31 +69019,37 @@
         {
           "ticker": "MU",
           "name": "Micron Technology",
-          "change_pct": 9.69,
-          "headline": null
-        },
-        {
-          "ticker": "COIN",
-          "name": "Coinbase",
-          "change_pct": 7.69,
-          "headline": null
-        },
-        {
-          "ticker": "MSTR",
-          "name": "MicroStrategy",
-          "change_pct": 6.94,
+          "change_pct": 11.11,
           "headline": null
         },
         {
           "ticker": "SNPS",
           "name": "Synopsys",
-          "change_pct": 5.96,
+          "change_pct": 8.94,
           "headline": null
         },
         {
-          "ticker": "CMG",
-          "name": "Chipotle Mexican Grill",
-          "change_pct": 5.33,
+          "ticker": "MSTR",
+          "name": "MicroStrategy",
+          "change_pct": 8.85,
+          "headline": null
+        },
+        {
+          "ticker": "COIN",
+          "name": "Coinbase",
+          "change_pct": 8.84,
+          "headline": {
+            "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+            "published_at": "2026-12-10T00:24:00+01:00",
+            "published_budapest": "2026. december 10., 00:24"
+          }
+        },
+        {
+          "ticker": "NBIS",
+          "name": "Nebius Group",
+          "change_pct": 8.19,
           "headline": null
         }
       ],
@@ -69043,37 +69057,37 @@
         {
           "ticker": "OKTA",
           "name": "Okta, Inc.",
-          "change_pct": -6.22,
-          "headline": null
-        },
-        {
-          "ticker": "ADBE",
-          "name": "Adobe Inc.",
-          "change_pct": -5.2,
+          "change_pct": -6.67,
           "headline": null
         },
         {
           "ticker": "NTRS",
           "name": "Northern Trust",
-          "change_pct": -5.12,
+          "change_pct": -6.49,
           "headline": null
         },
         {
-          "ticker": "LUV",
-          "name": "Southwest Airlines",
-          "change_pct": -4.56,
+          "ticker": "ADBE",
+          "name": "Adobe Inc.",
+          "change_pct": -5.66,
           "headline": {
-            "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-            "source": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
-            "published_at": "2026-12-09T18:22:45+01:00",
-            "published_budapest": "2026. december 9., 18:22"
+            "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+            "source": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+            "published_at": "2026-12-10T02:03:00+01:00",
+            "published_budapest": "2026. december 10., 02:03"
           }
         },
         {
-          "ticker": "MSFT",
-          "name": "Microsoft",
-          "change_pct": -4.48,
+          "ticker": "FTNT",
+          "name": "Fortinet",
+          "change_pct": -4.74,
+          "headline": null
+        },
+        {
+          "ticker": "CRM",
+          "name": "Salesforce",
+          "change_pct": -4.7,
           "headline": null
         }
       ]
@@ -69083,7 +69097,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 29,
+        "items": 30,
         "error": null,
         "note": null
       },
@@ -69091,7 +69105,7 @@
         "id": "cnbc_earnings",
         "name": "CNBC",
         "status": "ok",
-        "items": 3,
+        "items": 2,
         "error": null,
         "note": null
       },
@@ -69106,9 +69120,10 @@
       {
         "id": "marketwatch",
         "name": "MarketWatch",
-        "status": "unavailable",
-        "items": 0,
-        "error": "400 Client Error: Bad Request for url: https://feeds.marketwatch.com/marketwatch/topstories/"
+        "status": "ok",
+        "items": 10,
+        "error": null,
+        "note": null
       },
       {
         "id": "bloomberg_markets",
@@ -69130,7 +69145,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 0,
+        "items": 78,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
