@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10T05:50:00+01:00",
-  "headline": "A Fed egyhangúlag 25 bázisponttal 4,00–4,25%-ra emelte az irányadó kamatot, és 2027-re további emeléseket jelzett; a Wall Street lényegében változatlanul zárt, a hozamok csökkentek, ma a novemberi amerikai inflációs adat (CPI) a fő esemény.",
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T05:55:00+01:00",
+  "headline": "A makacs novemberi amerikai infláció (3,7%) és az MI-szektor finanszírozási gondjai miatt közel 3%-ot esett a Wall Street, a dollárindex kb. 1%-ot erősödött, Európában is esés volt; a határidős indexek tovább gyengülnek.",
   "items": [
     {
-      "title": "A Fed 4,00–4,25%-ra emelte a kamatot, 2027-re további emeléseket jelez",
-      "summary": "Az FOMC 12–0 arányban 25 bázispontos kamatemelésről döntött, ez az idei második emelés. Az új előrejelzések szerint 2027-ben legalább további fél százalékpontos emelés jöhet, a 18 döntéshozóból 8 egy harmadik negyedpontos lépést is vár; Kevin Warsh Fed-elnök szerint a negyedik negyedéves növekedés erősnek tűnik.",
+      "title": "Amerikai CPI: havi 0,1%-os csökkenés, de éves szinten továbbra is 3,7%-os infláció",
+      "summary": "A fogyasztói árindex novemberben 0,1%-kal csökkent, az éves ráta 3,7%; a maginfláció havi 0,2%-kal, éves szinten 2,9%-kal nőtt – minden adat megfelelt a várakozásoknak. Az energiaárak 4,6%-kal estek, a piacok a CME FedWatch szerint kb. 80% esélyt adnak egy újabb januári Fed-kamatemelésnek.",
       "impact": "negatív",
       "tickers": [
         "^TNX",
@@ -13,62 +13,59 @@
         "QQQ",
         "TLT"
       ],
-      "source": "Reuters",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
     },
     {
-      "title": "Változatlanul zárt a Wall Street, csökkentek a hozamok; az Nvidia 2,3%-ot emelkedett",
-      "summary": "A Dow Jones 0,01%-kal 50 735,17 pontra esett, az S&P 500 0,01%-kal 7258,07, a Nasdaq Composite 0,16%-kal 24 063,38 pontra emelkedett; a 10 éves amerikai hozam 4,931%-ra csökkent, a 2–10 éves hozamgörbe két éve nem látott mértékben laposodott. Az Nvidia 2,3%-os emelkedéssel zárt, majd zárás után további kb. 1%-ot erősödött, miután benyújtotta késve érkezett negyedéves jelentését.",
-      "impact": "semleges",
+      "title": "Közel 3%-os esés a Wall Streeten, erősödött a dollár, esett az arany",
+      "summary": "A Dow Jones 3,13%-kal 49 148,59, az S&P 500 2,91%-kal 7046,57, a Nasdaq Composite 3,03%-kal 23 334,34 pontra esett – ez utóbbi november 20. óta a legnagyobb napi esése. A dollárindex kb. 1%-ot erősödött (2025 júliusa óta a legnagyobb emelkedés), az arany 1,4%-kal 3722,20 dollárra esett, a 10 éves amerikai hozam 4,928%-on állt.",
+      "impact": "negatív",
       "tickers": [
         "^GSPC",
         "^IXIC",
         "^DJI",
-        "^TNX",
-        "NVDA",
+        "DX-Y.NYB",
+        "GC=F",
         "SPY",
         "QQQ"
       ],
-      "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-after-hours"
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-4af39941"
     },
     {
-      "title": "Broadcom: erős AI-chip kereslet, a várakozásoknál jobb előrejelzés; az Adobe esik",
-      "summary": "A Broadcom negyedéves bevétele 97%-kal 35,4 milliárd dollárra nőtt (várakozás: 34,9 milliárd), az első negyedévre kb. 38,7 milliárd dolláros bevételt vár a 36,98 milliárdos konszenzussal szemben; a részvény zárás után 2,85%-ot emelkedett. Az Adobe árfolyama zárás után esett, mert a 2027-es üzleti évre adott 27,9–28,1 milliárd dolláros bevételi előrejelzése nagyjából 1 milliárd dollárral elmarad a várakozásoktól.",
-      "impact": "semleges",
+      "title": "Nyomás alatt az MI-részvények: az Nvidia kb. 5%-ot esett, az Nscale leállított egy projektet",
+      "summary": "Az Nvidia árfolyama csütörtökön kb. 5%-kal esett, miközben Jensen Huang vezérigazgató 10 napon belül harmadszor jelent meg a Kongresszus előtt az MI-chipek Kínába jutása ügyében. Az Nvidia által támogatott brit Nscale finanszírozási gondok miatt leállította nyugat-virginiai zászlóshajó-projektjének építését; a határidős Nasdaq 100 este 0,52%-kal gyengült.",
+      "impact": "negatív",
       "tickers": [
-        "AVGO",
-        "ADBE",
-        "QQQ"
+        "NVDA",
+        "QQQ",
+        "SMH"
       ],
       "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469"
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820"
     },
     {
-      "title": "Európa megtörte a háromnapos esést",
-      "summary": "A STOXX 600 0,43%-kal 656,02 pontra emelkedett; a német DAX 0,84%-kal 25 975,26, a francia CAC 40 0,79%-kal 8375,78, a londoni FTSE 100 0,24%-kal 10 978,17 ponton zárt.",
-      "impact": "pozitív",
+      "title": "Európa: 1,25%-os esés a STOXX 600-ban",
+      "summary": "A STOXX Europe 600 1,25%-kal 647,81 pontra esett, ez november 20. óta a legnagyobb napi esés, az index 2,46%-kal van a november 13-i rekordja alatt. Az EKB december 17-i döntésén a Reuters felmérésében minden közgazdász 25 bázispontos emelést vár 2,75%-ra.",
+      "impact": "negatív",
       "tickers": [
         "^STOXX",
-        "^GDAXI",
-        "^FCHI",
-        "^FTSE"
+        "EZU"
       ],
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/data-news/european-stocks-break-three-day-dropping-streak-944ec398-734a9a1cacad"
+      "source": "Dow Jones / Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612107685/stoxx-europe-600-index-ends-125-lower-at-64781-data-talk"
     },
     {
-      "title": "Nagy amerikai készletnövekedés: több mint két hetes mélypontra esett a Brent",
-      "summary": "A Brent 1,05 dollárral (1,16%) 89,70 dollárra, a WTI 28 centtel (0,34%) 82,01 dollárra csökkent, miután az EIA szerint az amerikai kőolajkészletek 2,4 millió hordóval nőttek (várakozás: 1,3 millió), a benzin- és párlatkészletek is a vártnál jobban emelkedtek. A Hormuzi-szorosban történt hajózás elleni támadások ugyanakkor támaszt adtak az árnak.",
+      "title": "Olaj: a tankerek elleni támadások ellensúlyozták a túlkínálati félelmeket",
+      "summary": "A Brent 0,5%-kal 90,18 dollárra emelkedett, a WTI 0,12%-kal 81,91 dollárra esett, miután a Közel-Keleten fokozódtak a tankerek elleni támadások, egyes hajók elkerülik az emirátusi Fudzsejra kikötőt. A piacon ugyanakkor továbbra is a jövő évi túlkínálat várakozása nehezedik az árakra.",
       "impact": "semleges",
       "tickers": [
-        "CL=F",
         "BZ=F",
-        "USO",
+        "CL=F",
         "XLE"
       ],
       "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/oil-settles-1-lower-hefty-us-crude-stock-build"
+      "url": "https://live.euronext.com/en/financial-news/oil-settles-higher-tanker-attacks-outweigh-oversupply-concerns"
     }
   ]
 }
