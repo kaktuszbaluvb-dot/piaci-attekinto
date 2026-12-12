@@ -1,71 +1,76 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11T05:55:00+01:00",
-  "headline": "A makacs novemberi amerikai infláció (3,7%) és az MI-szektor finanszírozási gondjai miatt közel 3%-ot esett a Wall Street, a dollárindex kb. 1%-ot erősödött, Európában is esés volt; a határidős indexek tovább gyengülnek.",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T05:55:00+01:00",
+  "headline": "Pénteken a félvezetők visszapattanásával a Nasdaq 1,09%-ot emelkedett, de a héten mindhárom amerikai index esett; az olaj 6%-ot zuhant az iráni konfliktus enyhülésének reményére, a Fed-tisztviselők pedig újabb kamatemeléseket helyeztek kilátásba.",
   "items": [
     {
-      "title": "Amerikai CPI: havi 0,1%-os csökkenés, de éves szinten továbbra is 3,7%-os infláció",
-      "summary": "A fogyasztói árindex novemberben 0,1%-kal csökkent, az éves ráta 3,7%; a maginfláció havi 0,2%-kal, éves szinten 2,9%-kal nőtt – minden adat megfelelt a várakozásoknak. Az energiaárak 4,6%-kal estek, a piacok a CME FedWatch szerint kb. 80% esélyt adnak egy újabb januári Fed-kamatemelésnek.",
-      "impact": "negatív",
-      "tickers": [
-        "^TNX",
-        "SPY",
-        "QQQ",
-        "TLT"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-    },
-    {
-      "title": "Közel 3%-os esés a Wall Streeten, erősödött a dollár, esett az arany",
-      "summary": "A Dow Jones 3,13%-kal 49 148,59, az S&P 500 2,91%-kal 7046,57, a Nasdaq Composite 3,03%-kal 23 334,34 pontra esett – ez utóbbi november 20. óta a legnagyobb napi esése. A dollárindex kb. 1%-ot erősödött (2025 júliusa óta a legnagyobb emelkedés), az arany 1,4%-kal 3722,20 dollárra esett, a 10 éves amerikai hozam 4,928%-on állt.",
-      "impact": "negatív",
+      "title": "Vegyes zárás a Wall Streeten, heti esés mindhárom indexben",
+      "summary": "A Dow Jones 0,31%-kal 48 993,88, az S&P 500 0,28%-kal 7066,17, a Nasdaq Composite 1,09%-kal 23 587,96 pontra változott pénteken. A héten az S&P 500 kb. 3,2%-ot, a Nasdaq 2,5%-ot, a Dow 3,5%-ot esett, főként az MI-befektetések megtérülésével kapcsolatos aggodalmak miatt.",
+      "impact": "semleges",
       "tickers": [
         "^GSPC",
         "^IXIC",
         "^DJI",
-        "DX-Y.NYB",
-        "GC=F",
         "SPY",
-        "QQQ"
-      ],
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-4af39941"
-    },
-    {
-      "title": "Nyomás alatt az MI-részvények: az Nvidia kb. 5%-ot esett, az Nscale leállított egy projektet",
-      "summary": "Az Nvidia árfolyama csütörtökön kb. 5%-kal esett, miközben Jensen Huang vezérigazgató 10 napon belül harmadszor jelent meg a Kongresszus előtt az MI-chipek Kínába jutása ügyében. Az Nvidia által támogatott brit Nscale finanszírozási gondok miatt leállította nyugat-virginiai zászlóshajó-projektjének építését; a határidős Nasdaq 100 este 0,52%-kal gyengült.",
-      "impact": "negatív",
-      "tickers": [
-        "NVDA",
         "QQQ",
-        "SMH"
+        "DIA"
       ],
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820"
+      "source": "Reuters",
+      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops"
     },
     {
-      "title": "Európa: 1,25%-os esés a STOXX 600-ban",
-      "summary": "A STOXX Europe 600 1,25%-kal 647,81 pontra esett, ez november 20. óta a legnagyobb napi esés, az index 2,46%-kal van a november 13-i rekordja alatt. Az EKB december 17-i döntésén a Reuters felmérésében minden közgazdász 25 bázispontos emelést vár 2,75%-ra.",
+      "title": "Visszapattantak a chipek, tovább estek a neocloud- és bankrészvények",
+      "summary": "A félvezetőindex 4,2%-ot emelkedett a csütörtöki 4,7%-os esés után, az Nvidia 1,4%-kal nőtt, de a héten több mint 8%-ot veszített; az IRANDA2%-ot, a CoreWeave 7%-ot, a Nebius 6,6%-ot esett. Az S&P 500 bankindexe 0,8%-kal gyengült, így 20,6%-kal van augusztus közepi rekordja alatt, ami medvepiacot jelent.",
+      "impact": "semleges",
+      "tickers": [
+        "SMH",
+        "NVDA",
+        "IREN",
+        "CRWV",
+        "NBIS",
+        "KBE"
+      ],
+      "source": "Reuters",
+      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops"
+    },
+    {
+      "title": "Fed: Cook és Waller kormányzók további kamatemeléseket vetítettek előre",
+      "summary": "A Fed e héten 25 bázisponttal emelt, pénteken pedig Lisa Cook és Christopher Waller kormányzók 2027-es további emelések lehetőségéről beszéltek; a CME FedWatch szerint a piac 80,4% esélyt ad egy januári emelésnek (előző nap 75,8%). A 10 éves amerikai hozam ennek ellenére 4,8 bázisponttal 4,881%-ra csökkent, a dollárindex 0,19%-kal 105,49-re gyengült, az arany 1,31%-kal 3729,54 dollárra drágult.",
       "impact": "negatív",
       "tickers": [
-        "^STOXX",
-        "EZU"
+        "^TNX",
+        "TLT",
+        "DX-Y.NYB",
+        "GC=F"
       ],
-      "source": "Dow Jones / Morningstar",
-      "url": "https://www.morningstar.com/news/dow-jones/202612107685/stoxx-europe-600-index-ends-125-lower-at-64781-data-talk"
+      "source": "Reuters",
+      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops"
     },
     {
-      "title": "Olaj: a tankerek elleni támadások ellensúlyozták a túlkínálati félelmeket",
-      "summary": "A Brent 0,5%-kal 90,18 dollárra emelkedett, a WTI 0,12%-kal 81,91 dollárra esett, miután a Közel-Keleten fokozódtak a tankerek elleni támadások, egyes hajók elkerülik az emirátusi Fudzsejra kikötőt. A piacon ugyanakkor továbbra is a jövő évi túlkínálat várakozása nehezedik az árakra.",
-      "impact": "semleges",
+      "title": "6%-os olajárzuhanás az iráni háború enyhülésének reményére",
+      "summary": "A Brent 6%-kal 84,77, a WTI 5,75%-kal 77,20 dollárra esett, augusztus óta a legalacsonyabb szintre, miután az amerikai képviselőház szűken megszavazott egy (nem kötelező erejű) határozatot az Irán elleni katonai fellépés korlátozásáról, Izraelben pedig Gadi Eisenkot váltotta Benjámin Netanjahut a miniszterelnöki poszton. Az elemzők szerint a piac a béke lehetőségét árazza, nem magát a békét.",
+      "impact": "negatív",
       "tickers": [
         "BZ=F",
         "CL=F",
-        "XLE"
+        "XLE",
+        "USO"
       ],
       "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/oil-settles-higher-tanker-attacks-outweigh-oversupply-concerns"
+      "url": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+    },
+    {
+      "title": "Európa: kéthetes mélypont a STOXX 600-ban az energia- és bankszektor miatt",
+      "summary": "A STOXX 600 0,64%-kal 643,67 ponton zárt, a héten 2%-ot esett; az energiaszektor 4,3%-ot, a bankindex 2,1%-ot veszített, míg a Lufthansa 7,3%-kal, a Ryanair 4,5%-kal emelkedett az olcsóbb üzemanyag reményében. A jövő heti EKB-ülésen 25 bázispontos kamatemelést várnak.",
+      "impact": "negatív",
+      "tickers": [
+        "^STOXX",
+        "EZU",
+        "LHA.DE",
+        "RYA.IR"
+      ],
+      "source": "Reuters",
+      "url": "https://live.euronext.com/en/financial-news/europes-stoxx-600-ends-two-week-low-energy-and-banks-weigh-rate-outlook-focus"
     }
   ]
 }
