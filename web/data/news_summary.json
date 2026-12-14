@@ -1,76 +1,71 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12T05:55:00+01:00",
-  "headline": "Pénteken a félvezetők visszapattanásával a Nasdaq 1,09%-ot emelkedett, de a héten mindhárom amerikai index esett; az olaj 6%-ot zuhant az iráni konfliktus enyhülésének reményére, a Fed-tisztviselők pedig újabb kamatemeléseket helyeztek kilátásba.",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T05:50:00+01:00",
+  "headline": "A hétvége után emelkedéssel nyitottak az amerikai határidős indexek és az ázsiai tőzsdék a múlt heti MI-vezérelt eladási hullám után, miközben a héten az EKB, a Bank of Japan és a Bank of England kamatemelése, valamint az Oracle és a Micron gyorsjelentése lesz a fő téma.",
   "items": [
     {
-      "title": "Vegyes zárás a Wall Streeten, heti esés mindhárom indexben",
-      "summary": "A Dow Jones 0,31%-kal 48 993,88, az S&P 500 0,28%-kal 7066,17, a Nasdaq Composite 1,09%-kal 23 587,96 pontra változott pénteken. A héten az S&P 500 kb. 3,2%-ot, a Nasdaq 2,5%-ot, a Dow 3,5%-ot esett, főként az MI-befektetések megtérülésével kapcsolatos aggodalmak miatt.",
-      "impact": "semleges",
+      "title": "Emelkedő határidős indexek és ázsiai ralli a vesztes hét után",
+      "summary": "Vasárnap este a Dow-határidős 181 ponttal (0,4%), az S&P 500-határidős 0,4%-kal, a Nasdaq-100-határidős 0,3%-kal emelkedett, miután a múlt héten a Dow 3,5%-ot, az S&P 500 3,2%-ot, a Nasdaq 2,5%-ot esett. Hétfő reggel a Nikkei 225 több mint 2%-kal, a Kospi 1,79%-kal nőtt; a Bank of Japan Tankan-felmérése szerint a nagy gyártók hangulata 1991 óta a legjobb.",
+      "impact": "pozitív",
       "tickers": [
-        "^GSPC",
-        "^IXIC",
-        "^DJI",
+        "ES=F",
+        "NQ=F",
+        "YM=F",
         "SPY",
         "QQQ",
-        "DIA"
+        "^N225"
       ],
-      "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
     },
     {
-      "title": "Visszapattantak a chipek, tovább estek a neocloud- és bankrészvények",
-      "summary": "A félvezetőindex 4,2%-ot emelkedett a csütörtöki 4,7%-os esés után, az Nvidia 1,4%-kal nőtt, de a héten több mint 8%-ot veszített; az IRANDA2%-ot, a CoreWeave 7%-ot, a Nebius 6,6%-ot esett. Az S&P 500 bankindexe 0,8%-kal gyengült, így 20,6%-kal van augusztus közepi rekordja alatt, ami medvepiacot jelent.",
+      "title": "Irán szerint öt tanker aknára futott a Hormuzi-szorosban, az USA cáfolja",
+      "summary": "Az iráni Forradalmi Gárda haditengerészete vasárnap azt állította, hogy öt olajszállító tanker aknára futott és kigyulladt, az amerikai Központi Parancsnokság (CENTCOM) szerint azonban egyetlen hajó sem sérült a nemzetközileg elismert hajózási útvonalakon. A húszik szombaton öt szaúdi célpont, köztük Dzsidda kikötője és a Kelet–Nyugati olajvezeték egy szivattyúállomása elleni támadást jelentettek be.",
       "impact": "semleges",
       "tickers": [
-        "SMH",
-        "NVDA",
-        "IREN",
-        "CRWV",
-        "NBIS",
-        "KBE"
+        "BZ=F",
+        "CL=F",
+        "USO",
+        "XLE"
       ],
-      "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
     },
     {
-      "title": "Fed: Cook és Waller kormányzók további kamatemeléseket vetítettek előre",
-      "summary": "A Fed e héten 25 bázisponttal emelt, pénteken pedig Lisa Cook és Christopher Waller kormányzók 2027-es további emelések lehetőségéről beszéltek; a CME FedWatch szerint a piac 80,4% esélyt ad egy januári emelésnek (előző nap 75,8%). A 10 éves amerikai hozam ennek ellenére 4,8 bázisponttal 4,881%-ra csökkent, a dollárindex 0,19%-kal 105,49-re gyengült, az arany 1,31%-kal 3729,54 dollárra drágult.",
+      "title": "Az olaj visszapattant a négyhavi mélypontról",
+      "summary": "Hétfő reggel (03:59 GMT) a Brent 1,07%-kal 85,68 dollárra, a WTI 0,92%-kal 77,91 dollárra drágult, miután pénteken mindkettő augusztus óta nem látott szintre esett és heti szinten több mint 7%-ot veszített. A Nemzetközi Energiaügynökség (IEA) pénteken több mint harmadával csökkentette a 2027-re várt globális olajtöbblet előrejelzését.",
+      "impact": "semleges",
+      "tickers": [
+        "BZ=F",
+        "CL=F",
+        "USO"
+      ],
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
+    },
+    {
+      "title": "Vietnám nullára csökkenti az amerikai ipari termékek vámjait",
+      "summary": "Jamieson Greer amerikai kereskedelmi főtárgyaló vasárnap közölte, hogy Vietnám minden amerikai ipari termékre eltörli a vámot és szinte minden mezőgazdasági terméknél is megszünteti, a megállapodást hétfőn írja alá Donald Trump és To Lam a G20-csúcson. Az USA által a vietnami árukra kivetendő vámtétel még nem ismert; a kormányzat korábban megállapodás esetén legfeljebb 20%-ot, annak hiányában 35%-ot jelzett.",
+      "impact": "pozitív",
+      "tickers": [
+        "VNM"
+      ],
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018"
+    },
+    {
+      "title": "Kamatemelési hét: EKB, Bank of Japan és Bank of England, előtérben az Oracle és a Micron",
+      "summary": "Az elemzők az EKB, a Bank of Japan és a Bank of England 25 bázispontos kamatemelését várják ezen a héten, a 10 éves amerikai hozam 4,903%-on áll a múlt heti 14 bázispontos esés után. A techszektor hangulatát az Oracle hétfő esti és a Micron csütörtöki gyorsjelentése teszteli; az Nvidia októberi csúcsa óta közel felét elvesztette értékének.",
       "impact": "negatív",
       "tickers": [
         "^TNX",
         "TLT",
-        "DX-Y.NYB",
-        "GC=F"
+        "ORCL",
+        "MU",
+        "NVDA"
       ],
       "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops"
-    },
-    {
-      "title": "6%-os olajárzuhanás az iráni háború enyhülésének reményére",
-      "summary": "A Brent 6%-kal 84,77, a WTI 5,75%-kal 77,20 dollárra esett, augusztus óta a legalacsonyabb szintre, miután az amerikai képviselőház szűken megszavazott egy (nem kötelező erejű) határozatot az Irán elleni katonai fellépés korlátozásáról, Izraelben pedig Gadi Eisenkot váltotta Benjámin Netanjahut a miniszterelnöki poszton. Az elemzők szerint a piac a béke lehetőségét árazza, nem magát a békét.",
-      "impact": "negatív",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "XLE",
-        "USO"
-      ],
-      "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
-    },
-    {
-      "title": "Európa: kéthetes mélypont a STOXX 600-ban az energia- és bankszektor miatt",
-      "summary": "A STOXX 600 0,64%-kal 643,67 ponton zárt, a héten 2%-ot esett; az energiaszektor 4,3%-ot, a bankindex 2,1%-ot veszített, míg a Lufthansa 7,3%-kal, a Ryanair 4,5%-kal emelkedett az olcsóbb üzemanyag reményében. A jövő heti EKB-ülésen 25 bázispontos kamatemelést várnak.",
-      "impact": "negatív",
-      "tickers": [
-        "^STOXX",
-        "EZU",
-        "LHA.DE",
-        "RYA.IR"
-      ],
-      "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/europes-stoxx-600-ends-two-week-low-energy-and-banks-weigh-rate-outlook-focus"
+      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159"
     }
   ]
 }
