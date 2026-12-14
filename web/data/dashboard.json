@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-12T13:25:06+01:00",
-    "generated_at_budapest": "2026. december 12., 13:25",
+    "generated_at": "2026-12-14T05:46:14+01:00",
+    "generated_at_budapest": "2026. december 14., 05:46",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-11",
     "price_period": "3y"
@@ -1458,7 +1458,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.4,
-        "spx50": 35.1,
+        "spx50": 34.9,
         "ndx200": 62.5,
         "ndx50": 42.3
       },
@@ -55787,14 +55787,14 @@
       "unit": "index",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-11",
-      "price": 105.51,
-      "change": -0.16,
-      "change_pct": -0.15,
-      "dma50": 102.98,
-      "dma200": 100.52,
-      "dist50_pct": 2.46,
-      "dist200_pct": 4.97,
+      "as_of": "2026-12-13",
+      "price": 105.45,
+      "change": -0.06,
+      "change_pct": -0.05,
+      "dma50": 103.05,
+      "dma200": 100.55,
+      "dist50_pct": 2.33,
+      "dist200_pct": 4.87,
       "history": [
         {
           "date": "2023-11-01",
@@ -58951,6 +58951,10 @@
         {
           "date": "2026-12-11",
           "close": 105.51
+        },
+        {
+          "date": "2026-12-13",
+          "close": 105.45
         }
       ]
     },
@@ -58963,14 +58967,14 @@
       "unit": "USD/uncia",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-11",
-      "price": 3743.7,
-      "change": -2.1,
-      "change_pct": -0.06,
-      "dma50": 3940.01,
-      "dma200": 4348.63,
-      "dist50_pct": -4.98,
-      "dist200_pct": -13.91,
+      "as_of": "2026-12-13",
+      "price": 3726.6,
+      "change": -17.1,
+      "change_pct": -0.46,
+      "dma50": 3931.29,
+      "dma200": 4341.02,
+      "dist50_pct": -5.21,
+      "dist200_pct": -14.15,
       "history": [
         {
           "date": "2023-11-01",
@@ -62131,6 +62135,10 @@
         {
           "date": "2026-12-11",
           "close": 3743.7
+        },
+        {
+          "date": "2026-12-13",
+          "close": 3726.6
         }
       ]
     },
@@ -62143,14 +62151,14 @@
       "unit": "USD/hordó",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-11",
-      "price": 77.2,
-      "change": -4.71,
-      "change_pct": -5.75,
-      "dma50": 90.36,
-      "dma200": 89.55,
-      "dist50_pct": -14.57,
-      "dist200_pct": -13.8,
+      "as_of": "2026-12-13",
+      "price": 77.91,
+      "change": 0.71,
+      "change_pct": 0.92,
+      "dma50": 90.1,
+      "dma200": 89.61,
+      "dist50_pct": -13.53,
+      "dist200_pct": -13.06,
       "history": [
         {
           "date": "2023-11-01",
@@ -65307,6 +65315,10 @@
         {
           "date": "2026-12-11",
           "close": 77.2
+        },
+        {
+          "date": "2026-12-13",
+          "close": 77.91
         }
       ]
     },
@@ -65319,19 +65331,15 @@
       "unit": "USD",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-12",
-      "price": 47656.0,
-      "change": 726.0,
-      "change_pct": 1.55,
-      "dma50": 64995.0,
-      "dma200": 69836.0,
-      "dist50_pct": -26.68,
-      "dist200_pct": -31.76,
+      "as_of": "2026-12-14",
+      "price": 47181.0,
+      "change": -421.0,
+      "change_pct": -0.88,
+      "dma50": 64322.0,
+      "dma200": 69700.0,
+      "dist50_pct": -26.65,
+      "dist200_pct": -32.31,
       "history": [
-        {
-          "date": "2024-06-26",
-          "close": 60811.0
-        },
         {
           "date": "2024-06-27",
           "close": 61605.0
@@ -68926,7 +68934,11 @@
         },
         {
           "date": "2026-12-12",
-          "close": 47656.0
+          "close": 47602.0
+        },
+        {
+          "date": "2026-12-14",
+          "close": 47181.0
         }
       ]
     }
@@ -69179,13 +69191,7 @@
           "ticker": "AVGO",
           "name": "Broadcom",
           "change_pct": 8.72,
-          "headline": {
-            "title": "Stocks making the biggest moves Friday: Broadcom, United Airlines, CoreWeave, Principal Financial & more",
-            "source": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
-            "published_at": "2026-12-11T19:22:46+01:00",
-            "published_budapest": "2026. december 11., 19:22"
-          }
+          "headline": null
         },
         {
           "ticker": "COHR",
@@ -69238,7 +69244,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 29,
+        "items": 26,
         "error": null,
         "note": null
       },
@@ -69246,7 +69252,7 @@
         "id": "cnbc_earnings",
         "name": "CNBC",
         "status": "ok",
-        "items": 1,
+        "items": 0,
         "error": null,
         "note": null
       },
@@ -69270,7 +69276,7 @@
         "id": "bloomberg_markets",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 19,
+        "items": 20,
         "error": null,
         "note": null
       },
@@ -69278,7 +69284,7 @@
         "id": "bloomberg_econ",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 13,
+        "items": 11,
         "error": null,
         "note": null
       },
@@ -69286,7 +69292,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 57,
+        "items": 61,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
