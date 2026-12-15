@@ -8,6 +8,11 @@ on:
     # 05:30 UTC télen 06:30, nyáron 07:30 Budapest.
     - cron: "30 5 * * 1-5"
   workflow_dispatch:
+    inputs:
+      fred_diagnosztika:
+        description: "FRED útvonalak diagnosztikája a frissítés előtt (a kulcs nem kerül a naplóba)"
+        type: boolean
+        default: false
   # A kézi napi összefoglaló commitja újra közzéteszi az oldalt.
   # A GITHUB_TOKEN-es adatcommit nem indít új futást, és a paths szűrő
   # sem engedi, ha a commit nem ezt a fájlt érinti.
@@ -45,10 +50,20 @@ jobs:
       - name: Függőségek
         run: pip install -r requirements.txt
 
+      - name: FRED diagnosztika
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.fred_diagnosztika == 'true'
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python scripts/fetch_data.py --fred-diagnosztika
+
       - name: Adatok lekérése
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.fred_diagnosztika != 'true'
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python scripts/fetch_data.py
 
       - name: Adatok mentése a repóba
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.fred_diagnosztika != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -71,6 +86,7 @@ jobs:
           fi
 
       - name: Gyorsítótár-törés
+        if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || github.event.inputs.fred_diagnosztika != 'true')
         run: |
           VERSION="${GITHUB_SHA:0:7}"
           if [ -z "$VERSION" ]; then
@@ -80,12 +96,14 @@ jobs:
           python3 scripts/stamp_assets.py
 
       - name: Oldal csomagolása
+        if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || github.event.inputs.fred_diagnosztika != 'true')
         uses: actions/upload-pages-artifact@v3
         with:
           path: web
 
   kozzetetel:
     needs: frissites
+    if: needs.frissites.result == 'success' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || github.event.inputs.fred_diagnosztika != 'true')
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -1,14 +1,14 @@
 # Piaci áttekintő
 
-Egyoldalas, statikus műszerfal részvénykereskedőknek. A célja, hogy egy pillantással látsszon, mennyire kedvező a környezet a trendkövető, emelkedésre játszó swing kereskedéshez. Az oldal magyar nyelvű, világos és sötét témával, és GitHub Pagesre telepíthető. Nincs szerver, nincs előfizetés, nincs API-kulcs.
+Egyoldalas, statikus műszerfal részvénykereskedőknek. A célja, hogy egy pillantással látsszon, mennyire kedvező a környezet a trendkövető, emelkedésre játszó swing kereskedéshez. Az oldal magyar nyelvű, világos és sötét témával, és GitHub Pagesre telepíthető. Nincs szerver és nincs előfizetés. A böngésző nem használ API-kulcsot. A FRED-adatokhoz a munkafolyamat a `FRED_API_KEY` repótitkot használhatja; ha a titok hiányzik, a nyilvános CSV a tartalék.
 
-Az oldal tetején a kereskedési pontszám áll, alatta a Nasdaq trendszűrő és a fő indexek, majd a piaci szélesség, a volatilitás és a hangulat, a kamatok és a hitelkockázat, a szektorok, végül a napi hírek.
+Az oldal tetején a kereskedési pontszám áll, közvetlenül alatta a napi hírek (összefoglaló és a legnagyobb elmozdulások), majd a Nasdaq trendszűrő és a fő indexek, a piaci szélesség, a volatilitás és a hangulat, a kamatok és a hitelkockázat, a szektorok, végül a vélemény, ha van friss szöveg.
 
 Az oldalon szereplő adatok tájékoztató jellegűek, nem minősülnek befektetési tanácsnak. Az adatok késleltetettek, harmadik féltől származnak, és hibát tartalmazhatnak. Kereskedés előtt az elsődleges forrás a mérvadó.
 
 ## Mit jelent az egyes mutató
 
-**Kereskedési pontszám.** 0-tól 100-ig tartó szám. Azt méri, mennyire kedvező a környezet a trendkövető long swinghez. Nem fordított jelzés: az extrém félelem rontja, nem javítja. Öt részpont súlyozott átlaga. Minden rész önmagában is 0–100. Ha egy résznek nincs adata, a súlya a megmaradó részekre oszlik, és a felület kiírja, melyik hiányzik.
+**Kereskedési pontszám.** 0-tól 100-ig tartó szám. Azt méri, mennyire kedvező a környezet a trendkövető long swinghez. Nem fordított jelzés: az extrém félelem rontja, nem javítja. Öt részpont súlyozott átlaga. Minden rész önmagában is 0–100. Ha egy résznek nincs adata, a súlya a megmaradó részekre oszlik, és a felület kiírja, melyik hiányzik. Ha egy rész elavult adat miatt marad ki, a felület ezt külön kiírja, az utolsó ismert nappal.
 
 | Rész | Súly | Számítás |
 | --- | --- | --- |
@@ -87,6 +87,35 @@ Ha az `items` tömb üres, vagy a `date` három napnál régebbi (Európa/Budape
 | `items[].tickers` | Érintett tickerek, lehet üres tömb. |
 | `items[].source` | A forrás neve. |
 | `items[].url` | A forrásra mutató `http` vagy `https` cím. |
+| `opinion` | Nem kötelező. Ha hiányzik, üres, vagy a frissessége lejárt, a Vélemény szekció nem jelenik meg. |
+
+### Vélemény (`opinion` a `news_summary.json` fájlban)
+
+Ugyanaz a külső folyamat írhatja, mint a napi összefoglalót. A `scripts/fetch_data.py` ezt a mezőt sem olvassa felül. A szekció a lap végén van, a többi rész után. A navigációban a Vélemény link csak akkor látszik, ha a kártya megjelenik.
+
+A frissesség ugyanaz, mint az összefoglalóé: az `updated_at` (vagy ha az nincs, a `date`) naptári napja Európa/Budapest szerint legfeljebb három napos lehet. Régebbi, hiányzó vagy üres szövegnél a szekció rejtve marad. A felület minden szöveget escapel. A figyelőlista jegyei nagybetűvel kezdődnek, és csak betűt, számot, pontot, kötőjelet vagy egyenlőségjelet tartalmazhatnak, legfeljebb 13 karakteren. Az érvénytelen jegy kimarad. Legfeljebb öt jegy jelenik meg.
+
+```json
+{
+  "opinion": {
+    "text": "Öt mondat körüli magyar vélemény a heti swingről.",
+    "watchlist": [
+      {"ticker": "NVDA", "note": "Rövid magyar megjegyzés."}
+    ],
+    "updated_at": "2026-12-15T05:50:00+01:00"
+  }
+}
+```
+
+| Mező | Jelentés |
+| --- | --- |
+| `opinion.text` | Rövid magyar szöveg, körülbelül öt mondat. Üresen a szekció nem jelenik meg. |
+| `opinion.watchlist` | 3–5 jegy a szokásos írásban. Lehet üres tömb: akkor csak a szöveg látszik. |
+| `opinion.watchlist[].ticker` | Jegy, például `NVDA`. Érvénytelen alak nem jelenik meg. |
+| `opinion.watchlist[].note` | Egy rövid magyar mondat a jegyhez. |
+| `opinion.updated_at` | Az írás ideje, ISO-8601, eltolással. Ebből számoljuk a három napos frissességet. |
+
+A kártya alján mindig ez a sor áll: „Az asszisztens véleménye az oldal adatai és a hírek alapján. Nem minősül befektetési tanácsnak.”
 
 **Dollárindex, arany, WTI olaj, bitcoin.** A részvényeken kívüli, gyakran együtt figyelt piacok.
 
@@ -104,15 +133,15 @@ A felület rendszer-betűt használ, a számok táblázatosak. A világos és a 
 | Szélesség | Saját számítás. Az összetevők osztalékkal és felosztással igazított napi záróárából (Yahoo Finance, `yfinance`) készül a 50 és 200 napos átlag, majd a felett záró papírok aránya. |
 | Indexek, VIX, VIX9D, VIX3M, dollárindex, arany, olaj, bitcoin, szektor ETF-ek, SPY | Yahoo Finance, kulcs nélkül. |
 | BUX | A Budapesti Értéktőzsde ingyenes historikus letöltése. |
-| Állampapír hozamok és a 10 év−2 év spread | FRED nyilvános CSV: `DGS3MO`, `DGS2`, `DGS10`, `DGS30`, `T10Y2Y`. Kulcs nem kell. Ha a FRED nem válaszol, az amerikai pénzügyminisztérium napi hozamgörbéje a tartalék; a 10 év−2 év különbséget ilyenkor a két hozam különbségeként számoljuk. |
-| Bóvli kötvényfelár | FRED, `BAMLH0A0HYM2` (ICE BofA US High Yield OAS). |
+| Állampapír hozamok és a 10 év−2 év spread | FRED: először a hivatalos API (`api.stlouisfed.org/fred/series/observations`, `file_type=json`, sorozatok: `DGS3MO`, `DGS2`, `DGS10`, `DGS30`, `T10Y2Y`), a `FRED_API_KEY` környezeti változóból. Ha a titok hiányzik vagy az API nem válaszol, a nyilvános CSV (`fred.stlouisfed.org`) a tartalék. Ha az sem, az amerikai pénzügyminisztérium napi hozamgörbéje; a 10 év−2 év különbséget ilyenkor a két hozam különbségeként számoljuk. |
+| Bóvli kötvényfelár | Ugyanaz a FRED-út, sorozat: `BAMLH0A0HYM2` (ICE BofA US High Yield OAS). Ennek nincs Treasury-megfelelője: ha mindkét FRED-út elbukik, az utolsó ismert érték marad. |
 | Fear & Greed és put/call | A CNN nyilvános Fear & Greed végpontja. |
 | AAII | Az [AAII Sentiment Survey](https://www.aaii.com/sentimentsurvey) nyilvánosan kiírt heti eredményei. |
 | Napi összefoglaló | Kézi `web/data/news_summary.json`. A lekérés nem írja felül. |
-| Napi elmozdulás | A már letöltött S&P 500 és Nasdaq-100 záróárak. Ha egy cím említi a papírt, a hivatkozás CNBC, MarketWatch, Bloomberg vagy Reuters RSS-ből jön. Az AP saját RSS-e kulcs nélkül nem elérhető. |
+| Napi elmozdulás | A már letöltött S&P 500 és Nasdaq-100 záróárak. Ha egy cím említi a papírt, a hivatkozás CNBC, MarketWatch, Bloomberg vagy Reuters RSS-ből jön. A CNBC elsődleges címe a `www.cnbc.com` eszköz-RSS, a `search.cnbc.com` csak tartalék: a keresőcím a Actions-gépről néha nem hírfolyamot ad. Az AP saját RSS-e kulcs nélkül nem elérhető. A CNBC hiánya a napi elmozdulást nem állítja meg, csak a papír melletti hivatkozásból maradhat ki. |
 | Kereskedési pontszám és Nasdaq trendszűrő | Származtatott. A `scripts/fetch_data.py` a már letöltött adatokból számolja. |
 
-A FRED élhálózata a böngészős és a hosszú egyedi azonosítójú kéréseket válasz nélkül hagyja (a kapcsolat megnyílik, a törzs nem érkezik meg). A lekérés ezért rövid, nem böngészős azonosítót küld, és néhányszor újrapróbálja. Ez volt az oka, hogy a hozamok és a bóvli felár korábban „utolsó ismert adat” jelzéssel maradtak.
+A `fred.stlouisfed.org` CSV a GitHub Actions gépről gyakran megnyílik, de a törzs nem érkezik meg, ezért a hosszú újrapróbálás csak késleltette a futást, és a régi bóvli felár maradt bent. A lekérés ezért először a hivatalos FRED API-t hívja, rövid időkorláttal, egy próbálkozással útonként. A kulcs a `FRED_API_KEY` repótitok, a munkafolyamat környezeti változóként adja át. A kulcs nem kerül a repóba és nem a naplóba. Ha a titok hiányzik, a napló ezt kiírja, és a CSV a tartalék. Ha egy forrás így is elbukik, a futás zöld marad, de a napló `FIGYELMEZTETÉS` sorral jelzi, és elavult adatnál a kereskedési pontszám kiírja, melyik rész maradt ki.
 
 A CBOE régi, nyilvános put/call CSV-je 2019 októbere óta nem frissül, a teljes történet pedig fizetős. Ezért a put/call a CNN által közölt 5 napos átlag. Az AAII 1987-ig visszanyúló teljes táblája csak tagnak tölthető le; az oldal a nyilvános heteket gyűjti.
 
@@ -127,9 +156,12 @@ A munkafolyamat fájljának a `main` ágon kell lennie, különben az ütemezés
    Settings → Actions → General → Workflow permissions → **Read and write permissions**.
 3. **Kapcsold be a GitHub Pagest.**  
    Settings → Pages → Build and deployment → Source: **GitHub Actions**.
-4. **Indítsd el kézzel az első futást.**  
-   Actions → **Adatfrissítés és közzététel** → Run workflow → Branch: `main` → Run workflow.
-5. Az oldal címe: <https://piac.trademe.hu/>  
+4. **Add hozzá a FRED kulcsot.**  
+   Settings → Secrets and variables → Actions → New repository secret → név: `FRED_API_KEY`. Ingyenes kulcs kérhető a [FRED-től](https://fred.stlouisfed.org/docs/api/api_key.html). A kulcs értéke nem kerül a repóba. Kulcs nélkül a frissítés a nyilvános CSV-re és a hozamoknál a Treasury tartalékra áll.
+5. **Indítsd el kézzel az első futást.**  
+   Actions → **Adatfrissítés és közzététel** → Run workflow → Branch: `main` → Run workflow.  
+   A „FRED útvonalak diagnosztikája” négyzet csak a két FRED-utat próbálja, és kiírja, melyik válaszolt. Nem frissít adatot, nem commitol, és nem teszi közzé az oldalt. A kulcs ekkor sem kerül a naplóba. A négyzet nélkül a szokásos frissítés fut. Közzététel csak a `main` ágról történik.
+6. Az oldal címe: <https://piac.trademe.hu/>  
    A korábbi cím, <https://kaktuszbaluvb-dot.github.io/piaci-attekinto/>, a saját domainre irányít át. A `web/CNAME` fájl a szándékot rögzíti; a domaint a Pages beállításaiban kell megadni.
 
 A közzététel a css, js és vendor fájlok címéhez egy rövid commit-azonosítót ír (`?v=`), és a JSON-t a böngésző nem tárolja. Így egy új felület nem keveredik a régi, gyorsítótárazott stílussal.

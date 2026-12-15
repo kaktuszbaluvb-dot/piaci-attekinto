@@ -178,10 +178,12 @@ a:hover { color: var(--accent); }
   text-decoration: none;
   font-size: 13px;
   font-weight: 500;
-  padding: 6px 8px;
+  padding: 6px 7px;
   border-radius: 8px;
   white-space: nowrap;
 }
+
+.nav a[hidden] { display: none; }
 
 .nav a:hover,
 .nav a:focus-visible { color: var(--accent); background: var(--chip); }
@@ -1018,6 +1020,45 @@ section { margin-bottom: 56px; scroll-margin-top: 76px; }
   text-decoration: none;
 }
 .summary-source:hover { color: var(--text); }
+
+.opinion-card .opinion-text {
+  font-size: 16px;
+  line-height: 1.55;
+  max-width: 72ch;
+}
+
+.opinion-card .opinion-text + .opinion-text { margin-top: 10px; }
+
+.watchlist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.watchlist li {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 8px 12px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+.watch-ticker { font-size: 14px; font-weight: 650; }
+
+.watch-note {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.opinion-disclaimer {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  max-width: 68ch;
+}
 
 .headline-list { display: flex; flex-direction: column; }
 
