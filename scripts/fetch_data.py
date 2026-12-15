@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Piaci áttekintő adatlekérés.
 
-Ingyenes, kulcs nélküli forrásokból tölti le az árakat, a hangulatot, a szektorokat
-és a napi híreket, kiszámolja a piaci szélességet, a kereskedési pontszámot és a
-Nasdaq trendszűrőt, majd a web/data/dashboard.json fájlba ír.
+Ingyenes forrásokból tölti le az árakat, a hangulatot, a szektorokat és a napi
+híreket, kiszámolja a piaci szélességet, a kereskedési pontszámot és a Nasdaq
+trendszűrőt, majd a web/data/dashboard.json fájlba ír.
+A FRED sorozatokhoz először a hivatalos API-t hívja (FRED_API_KEY), és ha az
+nem elérhető, a nyilvános CSV a tartalék. A kulcs nem kerül a naplóba.
 Ha egy forrás elbukik, a korábbi jó értéket megtartja és stale jelzéssel látja el.
-Egy forrás hibája nem állítja meg a többit.
+Egy forrás hibája nem állítja meg a többit, de a napló figyelmeztet.
 """
 
 from __future__ import annotations
@@ -15,7 +17,9 @@ import io
 import json
 import logging
 import math
+import os
 import re
+import sys
 import time
 import traceback
 import warnings
@@ -56,11 +60,13 @@ SPX_WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 NDX_WIKI = "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
 CNN_URL = "https://production.dataviz.cnn.io/index/fearandgreed/graphdata/2023-11-01"
 AAII_URL = "https://www.aaii.com/sentimentsurvey"
-FRED_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd=2016-01-01"
-# A FRED élhálózata a böngészős és a hosszú egyedi User-Agentet válasz nélkül hagyja
-# (a kapcsolat megnyílik, a törzs nem érkezik meg, ezért read timeout). Egy rövid,
-# nem böngészős azonosítóval a nyilvános CSV azonnal megjön, API-kulcs nélkül.
-FRED_HEADERS = {"User-Agent": "FREDGraph/1.0", "Accept": "text/csv,text/plain,*/*"}
+# A fred.stlouisfed.org CSV a GitHub Actions gépről gyakran megnyílik, de a törzs
+# nem érkezik meg (read timeout). Az api.stlouisfed.org JSON végpontja válaszol.
+# Először az API, kulcs nélkül vagy hiba esetén egy rövid CSV-próba. Nincs 3×40 s újrapróbálás.
+FRED_API_URL = "https://api.stlouisfed.org/fred/series/observations"
+FRED_CSV_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd=2016-01-01"
+FRED_TIMEOUT = (5, 8)
+FRED_HEADERS = {"User-Agent": "FREDGraph/1.0", "Accept": "application/json,text/csv,text/plain,*/*"}
 TREASURY_URL = (
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
     "daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve"
@@ -130,22 +136,24 @@ HEADLINE_LIMIT = 5
 MOVER_LIMIT = 5
 # Az S&P 500 és a Nasdaq-100 eleve nagy kapitalizációjú kosár. Külön piaci
 # értékletöltés nincs: a Yahoo záróárában nincs méret, a két index pedig kiszűri a törpéket.
+def cnbc_feed(feed_id: str, slug: str) -> dict:
+    # A search.cnbc.com cím a Actions-gépről néha HTML-t ad („nem hírfolyam”).
+    # A www.cnbc.com eszköz-RSS az elsődleges, a search cím a tartalék.
+    return {
+        "id": slug,
+        "name": "CNBC",
+        "url": f"https://www.cnbc.com/id/{feed_id}/device/rss/rss.html",
+        "fallback_url": (
+            "https://search.cnbc.com/rs/search/combinedcms/view.xml"
+            f"?partnerId=wrss01&id={feed_id}"
+        ),
+    }
+
+
 NEWS_FEEDS = [
-    {
-        "id": "cnbc_top",
-        "name": "CNBC",
-        "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
-    },
-    {
-        "id": "cnbc_earnings",
-        "name": "CNBC",
-        "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839135",
-    },
-    {
-        "id": "cnbc_economy",
-        "name": "CNBC",
-        "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
-    },
+    cnbc_feed("100003114", "cnbc_top"),
+    cnbc_feed("15839135", "cnbc_earnings"),
+    cnbc_feed("20910258", "cnbc_economy"),
     {
         "id": "marketwatch",
         "name": "MarketWatch",
@@ -255,7 +263,44 @@ SCORE_METHOD = (
 
 
 def log(message: str) -> None:
-    print(message, flush=True)
+    print(redact_secrets(message), flush=True)
+
+
+WARNINGS: list[str] = []
+_logged_missing_fred_key = False
+
+
+def warn(message: str) -> None:
+    text = redact_secrets(message).strip()
+    WARNINGS.append(text)
+    log(f"FIGYELMEZTETÉS: {text}")
+
+
+def fred_api_key() -> str:
+    return os.environ.get("FRED_API_KEY", "").strip()
+
+
+def redact_secrets(text: str) -> str:
+    raw = str(text)
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    if key:
+        raw = raw.replace(key, "***")
+    return re.sub(r"(api_key=)[^&\s\"']+", r"\1***", raw, flags=re.IGNORECASE)
+
+
+def short_exc(exc: BaseException) -> str:
+    return redact_secrets(str(exc).strip().splitlines()[-1])[:300]
+
+
+def note_missing_fred_key() -> None:
+    global _logged_missing_fred_key
+    if _logged_missing_fred_key:
+        return
+    _logged_missing_fred_key = True
+    log(
+        "FRED_API_KEY nincs beállítva. A hivatalos API kimarad, a nyilvános CSV a tartalék. "
+        "A kulcs a repó FRED_API_KEY titkából jön, és nem kerül a naplóba."
+    )
 
 
 def http_session() -> requests.Session:
@@ -802,33 +847,165 @@ def fetch_aaii(session: requests.Session) -> dict:
     }
 
 
+def series_from_fred_frame(dates, values) -> pd.Series:
+    frame = pd.DataFrame({"date": list(dates), "value": list(values)})
+    frame["value"] = pd.to_numeric(frame["value"], errors="coerce")
+    frame = frame.dropna(subset=["value"])
+    if frame.empty:
+        raise RuntimeError("üres FRED sorozat")
+    frame["date"] = pd.to_datetime(frame["date"], errors="coerce")
+    frame = frame.dropna(subset=["date"])
+    if frame.empty:
+        raise RuntimeError("nincs dátum a FRED sorozatban")
+    series = frame.set_index("date")["value"].sort_index()
+    series = series[~series.index.duplicated(keep="last")]
+    return series
+
+
+def series_from_fred_observations(observations) -> pd.Series:
+    if not isinstance(observations, list) or not observations:
+        raise RuntimeError("a FRED API nem adott megfigyelést")
+    dates = []
+    values = []
+    for row in observations:
+        if not isinstance(row, dict):
+            continue
+        raw = row.get("value")
+        dates.append(row.get("date"))
+        values.append(None if raw in (None, "", ".") else raw)
+    return series_from_fred_frame(dates, values)
+
+
+def series_from_fred_csv(text: str) -> pd.Series:
+    cleaned = str(text).lstrip("\ufeff")
+    head = cleaned[:160].lower()
+    if "<html" in head or ("date" not in head and "observation_date" not in head):
+        raise RuntimeError("a válasz nem CSV")
+    frame = pd.read_csv(io.StringIO(cleaned))
+    if frame.shape[1] < 2:
+        raise RuntimeError("a FRED CSV túl keskeny")
+    frame.columns = ["date", "value", *list(frame.columns[2:])]
+    return series_from_fred_frame(frame["date"], frame["value"])
+
+
+def fred_error_text(response: requests.Response) -> str:
+    message = f"HTTP {response.status_code}"
+    try:
+        payload = response.json()
+    except Exception:
+        payload = None
+    if isinstance(payload, dict):
+        extra = payload.get("error_message") or payload.get("message")
+        if extra:
+            message = f"{message}: {extra}"
+    return redact_secrets(message)[:300]
+
+
+def fetch_fred_api(session: requests.Session, series_id: str, api_key: str) -> pd.Series:
+    response = session.get(
+        FRED_API_URL,
+        params={
+            "series_id": series_id,
+            "api_key": api_key,
+            "file_type": "json",
+            "observation_start": "2016-01-01",
+            "sort_order": "asc",
+        },
+        headers={"User-Agent": "FREDGraph/1.0", "Accept": "application/json"},
+        timeout=FRED_TIMEOUT,
+    )
+    if response.status_code != 200:
+        raise RuntimeError(fred_error_text(response))
+    try:
+        payload = response.json()
+    except Exception as exc:
+        raise RuntimeError("a FRED API nem JSON választ adott") from exc
+    if not isinstance(payload, dict):
+        raise RuntimeError("a FRED API válasza nem objektum")
+    return series_from_fred_observations(payload.get("observations"))
+
+
+def fetch_fred_csv(session: requests.Session, series_id: str) -> pd.Series:
+    response = session.get(
+        FRED_CSV_URL.format(series_id=series_id),
+        headers={"User-Agent": "FREDGraph/1.0", "Accept": "text/csv,text/plain,*/*"},
+        timeout=FRED_TIMEOUT,
+    )
+    if response.status_code != 200:
+        raise RuntimeError(f"HTTP {response.status_code}")
+    return series_from_fred_csv(response.text)
+
+
 def fetch_fred_series(session: requests.Session, series_id: str) -> pd.Series:
-    url = FRED_URL.format(series_id=series_id)
-    last_error: Exception | None = None
-    for attempt in range(3):
+    """Először a hivatalos API, utána egy rövid CSV-próba. Egy út, rövid időkorlát."""
+    key = fred_api_key()
+    errors = []
+    if not key:
+        note_missing_fred_key()
+    else:
         try:
-            response = session.get(url, headers=FRED_HEADERS, timeout=(10, 40))
-            response.raise_for_status()
-            text = response.text.lstrip("\ufeff")
-            head = text[:120].lower()
-            if "<html" in head or ("date" not in head and "observation_date" not in head):
-                raise RuntimeError(f"{series_id} nem CSV választ adott")
-            frame = pd.read_csv(io.StringIO(text))
-            if frame.shape[1] < 2:
-                raise RuntimeError(f"{series_id} CSV túl keskeny")
-            frame.columns = ["date", "value", *list(frame.columns[2:])]
-            frame = frame[["date", "value"]]
-            frame["value"] = pd.to_numeric(frame["value"], errors="coerce")
-            frame = frame.dropna(subset=["value"])
-            if frame.empty:
-                raise RuntimeError(f"{series_id} üres")
-            frame["date"] = pd.to_datetime(frame["date"])
-            return frame.set_index("date")["value"].sort_index()
+            series = fetch_fred_api(session, series_id, key)
+            series.attrs["fred_route"] = "api"
+            return series
         except Exception as exc:
-            last_error = exc
-            log(f"  FRED {series_id} próba {attempt + 1} sikertelen: {exc}")
-            time.sleep(1.2 * (attempt + 1))
-    raise RuntimeError(str(last_error))
+            message = short_exc(exc)
+            errors.append(f"API: {message}")
+            warn(f"FRED {series_id} API sikertelen, CSV tartalék: {message}")
+    try:
+        series = fetch_fred_csv(session, series_id)
+        series.attrs["fred_route"] = "csv"
+        return series
+    except Exception as exc:
+        message = short_exc(exc)
+        errors.append(f"CSV: {message}")
+        warn(f"FRED {series_id} CSV sikertelen: {message}")
+    raise RuntimeError("; ".join(errors) or "FRED nem elérhető")
+
+
+def fred_route_label(routes: set[str]) -> str:
+    if routes == {"api"}:
+        return "FRED API"
+    if routes == {"csv"}:
+        return "FRED nyilvános CSV"
+    if routes:
+        return "FRED (API, ahol kellett CSV tartalék)"
+    return "FRED"
+
+
+def fred_diagnose(session: requests.Session) -> int:
+    """Kiírja, melyik FRED-út válaszol. A kulcs értéke nem kerül a naplóba."""
+    key = fred_api_key()
+    log("FRED diagnosztika. A kulcs értéke nem kerül a naplóba.")
+    if key:
+        log("FRED_API_KEY: beállítva.")
+    else:
+        log("FRED_API_KEY: nincs beállítva, az API kimarad.")
+    for series_id in ("BAMLH0A0HYM2", "DGS3MO"):
+        log(f"Sorozat {series_id}")
+        if key:
+            started = time.time()
+            try:
+                series = fetch_fred_api(session, series_id, key)
+                last = series.iloc[-1]
+                log(
+                    f"  API válaszolt ({time.time() - started:.1f} s), {len(series)} pont, "
+                    f"utolsó {date_str(series.index[-1])}, érték {rnd(last, 2)}"
+                )
+            except Exception as exc:
+                log(f"  API nem válaszolt ({time.time() - started:.1f} s): {short_exc(exc)}")
+        else:
+            log("  API: kihagyva, nincs kulcs")
+        started = time.time()
+        try:
+            series = fetch_fred_csv(session, series_id)
+            last = series.iloc[-1]
+            log(
+                f"  CSV válaszolt ({time.time() - started:.1f} s), {len(series)} pont, "
+                f"utolsó {date_str(series.index[-1])}, érték {rnd(last, 2)}"
+            )
+        except Exception as exc:
+            log(f"  CSV nem válaszolt ({time.time() - started:.1f} s): {short_exc(exc)}")
+    return 0
 
 
 def _treasury_column_map(frame: pd.DataFrame) -> dict[str, str]:
@@ -924,7 +1101,11 @@ def build_yields(session: requests.Session) -> dict:
     series = {}
     for key, series_id, _label in YIELD_SERIES:
         series[key] = fetch_fred_series(session, series_id)
-        log(f"  FRED {series_id}: {len(series[key])} pont, utolsó {date_str(series[key].index[-1])}")
+        route = series[key].attrs.get("fred_route") or "?"
+        log(
+            f"  FRED {series_id}: {route}, {len(series[key])} pont, "
+            f"utolsó {date_str(series[key].index[-1])}"
+        )
     joined = pd.DataFrame(series).sort_index().dropna(how="all")
     cutoff = joined.index.max() - pd.Timedelta(days=365 * 5)
     joined = joined.loc[joined.index >= cutoff]
@@ -945,28 +1126,33 @@ def build_yields(session: requests.Session) -> dict:
         filled = [(row["date"], row.get(key)) for row in history if row.get(key) is not None]
         current[key] = filled[-1][1] if filled else None
         as_of[key] = filled[-1][0] if filled else None
+    routes = {item.attrs.get("fred_route") for item in series.values() if item.attrs.get("fred_route")}
     yields = {
         "status": "ok",
-        "source": "FRED: DGS3MO, DGS2, DGS10, DGS30, T10Y2Y",
+        "source": f"{fred_route_label(routes)}: DGS3MO, DGS2, DGS10, DGS30, T10Y2Y",
         "as_of": as_of.get("y10") or history[-1]["date"],
         "current": current,
         "as_of_by_tenor": as_of,
         "history": history,
+        "fred_route": "api" if routes == {"api"} else "csv" if routes == {"csv"} else "mixed",
     }
     return yields
 
 
 def build_hy_spread(session: requests.Session) -> dict:
     hy = fetch_fred_series(session, "BAMLH0A0HYM2")
-    log(f"  FRED BAMLH0A0HYM2: {len(hy)} pont")
+    route = hy.attrs.get("fred_route") or "?"
+    log(f"  FRED BAMLH0A0HYM2: {route}, {len(hy)} pont, utolsó {date_str(hy.index[-1])}")
     hy_cut = hy.loc[hy.index >= hy.index.max() - pd.Timedelta(days=365 * 5)]
     hy_history = [{"date": date_str(idx), "value": rnd(value, 2)} for idx, value in hy_cut.items()]
+    origin = "FRED API" if route == "api" else "FRED nyilvános CSV" if route == "csv" else "FRED"
     return {
         "status": "ok",
-        "source": "FRED, ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2)",
+        "source": f"{origin}, ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2)",
         "as_of": hy_history[-1]["date"],
         "value": hy_history[-1]["value"],
         "history": hy_history,
+        "fred_route": route,
     }
 
 
@@ -1299,6 +1485,12 @@ def pack_part(part: dict) -> dict:
     part.setdefault("inputs", {})
     part.setdefault("reason", None)
     part.setdefault("detail", part.get("reason") or "")
+    if part.get("available"):
+        part.setdefault("dropped", None)
+        part.setdefault("stale_as_of", None)
+    else:
+        part.setdefault("dropped", "missing")
+        part.setdefault("stale_as_of", None)
     return part
 
 
@@ -1343,9 +1535,19 @@ def breadth_part(snap: dict) -> dict:
     if not present:
         if too_old:
             reason = "A szélesség utolsó adata túl régi."
+            dropped = "stale"
         else:
             reason = "Nincs használható szélesség (S&P 500 és Nasdaq-100, 50 és 200 napos arány)."
-        return {"id": "breadth", "available": False, "score": None, "reason": reason, "detail": reason, "inputs": {}}
+            dropped = "missing"
+        return {
+            "id": "breadth",
+            "available": False,
+            "score": None,
+            "reason": reason,
+            "detail": reason,
+            "inputs": {},
+            "dropped": dropped,
+        }
     average = publish(sum(present.values()) / len(present), 1)
     score = publish(lerp_score(average, 15, 80, 0, 100), 1)
     bits = [f"{label} {hu_num(present[key], 1)}%" for key, label in BREADTH_FIELDS if key in present]
@@ -1365,7 +1567,16 @@ def breadth_part(snap: dict) -> dict:
 def volatility_part(snap: dict) -> dict:
     if snap.get("vix_too_old"):
         reason = "A VIX utolsó adata túl régi."
-        return {"id": "volatility", "available": False, "score": None, "reason": reason, "detail": reason, "inputs": {}}
+        return {
+            "id": "volatility",
+            "available": False,
+            "score": None,
+            "reason": reason,
+            "detail": reason,
+            "inputs": {},
+            "dropped": "stale",
+            "stale_as_of": snap.get("vix_as_of"),
+        }
     if snap.get("vix") is None:
         reason = "Nincs VIX érték."
         return {"id": "volatility", "available": False, "score": None, "reason": reason, "detail": reason, "inputs": {}}
@@ -1409,11 +1620,31 @@ def volatility_part(snap: dict) -> dict:
 
 def credit_part(snap: dict) -> dict:
     if snap.get("hy_too_old"):
+        day = snap.get("hy_as_of")
         reason = "A bóvli felár utolsó adata túl régi."
-        return {"id": "credit", "available": False, "score": None, "reason": reason, "detail": reason, "inputs": {}}
+        if day:
+            reason = f"A bóvli felár utolsó adata túl régi ({day})."
+        return {
+            "id": "credit",
+            "available": False,
+            "score": None,
+            "reason": reason,
+            "detail": reason,
+            "inputs": {},
+            "dropped": "stale",
+            "stale_as_of": day,
+        }
     if snap.get("hy") is None:
         reason = "Nincs bóvli felár (BAMLH0A0HYM2)."
-        return {"id": "credit", "available": False, "score": None, "reason": reason, "detail": reason, "inputs": {}}
+        return {
+            "id": "credit",
+            "available": False,
+            "score": None,
+            "reason": reason,
+            "detail": reason,
+            "inputs": {},
+            "dropped": "missing",
+        }
     level = publish(snap["hy"], 2)
     level_score = publish(lerp_score(level, 3, 8, 100, 0), 1)
     change = None if snap.get("hy_change") is None else publish(snap["hy_change"], 2)
@@ -1448,7 +1679,16 @@ def credit_part(snap: dict) -> dict:
 def sentiment_part(snap: dict) -> dict:
     if snap.get("fg_too_old"):
         reason = "A Fear & Greed utolsó adata túl régi."
-        return {"id": "sentiment", "available": False, "score": None, "reason": reason, "detail": reason, "inputs": {}}
+        return {
+            "id": "sentiment",
+            "available": False,
+            "score": None,
+            "reason": reason,
+            "detail": reason,
+            "inputs": {},
+            "dropped": "stale",
+            "stale_as_of": snap.get("fg_as_of"),
+        }
     raw = snap.get("fg")
     if raw is None:
         reason = "Nincs CNN Fear & Greed érték."
@@ -1743,19 +1983,22 @@ def build_market_regime(indices: list, breadth: dict, sentiment: dict) -> tuple[
             value, _day, too_old = asof_point(breadth_series[key], stamp)
             snap[key] = value
             snap[f"{key}_too_old"] = too_old and value is None
-        vix, _day, vix_old = asof_point(vix_series, stamp)
-        vix3m, _day, vix3m_old = asof_point(vix3m_series, stamp)
+        vix, vix_day, vix_old = asof_point(vix_series, stamp)
+        vix3m, _vix3m_day, vix3m_old = asof_point(vix3m_series, stamp)
         snap["vix"] = vix
+        snap["vix_as_of"] = vix_day
         snap["vix_too_old"] = vix_old and vix is None
         snap["vix3m"] = None if vix3m_old else vix3m
         snap["vix3m_too_old"] = bool(vix3m_old)
-        level, _day, hy_old = asof_point(hy_series, stamp)
-        change, _day, _change_old = asof_point(hy_change, stamp)
+        level, hy_day, hy_old = asof_point(hy_series, stamp)
+        change, _change_day, _change_old = asof_point(hy_change, stamp)
         snap["hy"] = level
+        snap["hy_as_of"] = hy_day
         snap["hy_too_old"] = hy_old and level is None
         snap["hy_change"] = None if hy_old else change
-        fg, _day, fg_old = asof_point(fg_series, stamp)
+        fg, fg_day, fg_old = asof_point(fg_series, stamp)
         snap["fg"] = fg
+        snap["fg_as_of"] = fg_day
         snap["fg_too_old"] = fg_old and fg is None
         return snap
 
@@ -1887,6 +2130,12 @@ def self_check() -> None:
     assert credit_part({"hy": 3, "hy_change": 0.5})["score"] == 60
     assert credit_part({"hy": 5.5, "hy_change": 0})["score"] == 50
     assert credit_part({"hy": 3, "hy_change": None})["score"] == 100
+    stale_credit = credit_part({"hy": None, "hy_too_old": True, "hy_as_of": "2026-10-29"})
+    assert stale_credit["available"] is False
+    assert stale_credit["dropped"] == "stale"
+    assert stale_credit["stale_as_of"] == "2026-10-29"
+    assert "2026-10-29" in stale_credit["reason"]
+    assert credit_part({"hy": None})["dropped"] == "missing"
     assert sentiment_points(0) == 50
     assert sentiment_points(10) == 35
     assert sentiment_points(23) == 41.5
@@ -2139,6 +2388,140 @@ def self_check() -> None:
     assert [row["ticker"] for row in moved["losers"]] == ["T00", "T01", "T02", "T03", "T04"]
     assert moved["gainers"][0]["headline"]["url"] == "https://example.com/t11"
     assert moved["gainers"][1]["headline"] is None
+
+    observations = [
+        {"date": "2026-12-10", "value": "3.70"},
+        {"date": "2026-12-11", "value": "."},
+        {"date": "2026-12-12", "value": "3.80"},
+    ]
+    parsed_api = series_from_fred_observations(observations)
+    assert list(parsed_api.index.strftime("%Y-%m-%d")) == ["2026-12-10", "2026-12-12"]
+    assert float(parsed_api.iloc[-1]) == 3.80
+    parsed_csv = series_from_fred_csv("date,BAMLH0A0HYM2\n2026-12-11,3.80\n2026-12-10,.\n")
+    assert float(parsed_csv.iloc[-1]) == 3.80
+    assert date_str(parsed_csv.index[-1]) == "2026-12-11"
+    try:
+        series_from_fred_csv("<html><body>nope</body></html>")
+    except RuntimeError as exc:
+        assert "nem CSV" in str(exc)
+    else:
+        raise AssertionError("a HTML választ el kellett utasítani")
+    assert feed_payload(b"  \n<?xml version='1.0'?><rss></rss>") is not None
+    assert feed_payload("<html><body>nem hírfolyam</body></html>".encode()) is None
+    html_prefix = b"<html>elotag</html>\n<?xml version='1.0'?><rss><channel></channel></rss>"
+    assert feed_payload(html_prefix).startswith(b"<?xml")
+
+    saved_key = os.environ.get("FRED_API_KEY")
+    secret = "test-secret-key-do-not-log"
+    try:
+        os.environ["FRED_API_KEY"] = secret
+        assert secret not in redact_secrets(f"hiba api_key={secret}&series_id=X")
+        assert "***" in redact_secrets(f"api_key={secret}")
+
+        class Response:
+            def __init__(self, status, payload=None, text=""):
+                self.status_code = status
+                self._payload = payload
+                self.text = text
+                self.content = text.encode()
+                self.headers = {"Content-Type": "application/json"}
+
+            def json(self):
+                if isinstance(self._payload, Exception):
+                    raise self._payload
+                return self._payload
+
+        class Session:
+            def __init__(self, mode):
+                self.mode = mode
+                self.urls = []
+
+            def get(self, url, **kwargs):
+                self.urls.append(url)
+                params = kwargs.get("params") or {}
+                if "api.stlouisfed.org" in url:
+                    assert params.get("file_type") == "json"
+                    assert params.get("api_key") == secret
+                    if self.mode == "api":
+                        return Response(
+                            200,
+                            {"observations": [{"date": "2026-12-11", "value": "3.80"}, {"date": "2026-12-10", "value": "."}]},
+                        )
+                    raise requests.Timeout(f"read timeout api_key={secret}")
+                if "fredgraph.csv" in url:
+                    if self.mode == "csv-fail":
+                        raise requests.ReadTimeout("read timed out")
+                    return Response(200, text="observation_date,BAMLH0A0HYM2\n2026-12-11,3.80\n")
+                raise AssertionError(url)
+
+        api_session = Session("api")
+        api_series = fetch_fred_series(api_session, "BAMLH0A0HYM2")
+        assert api_series.attrs["fred_route"] == "api"
+        assert float(api_series.iloc[-1]) == 3.80
+        assert all("fredgraph.csv" not in url for url in api_session.urls)
+        assert secret not in " ".join(WARNINGS)
+
+        WARNINGS.clear()
+        mixed = fetch_fred_series(Session("csv"), "BAMLH0A0HYM2")
+        assert mixed.attrs["fred_route"] == "csv"
+        assert float(mixed.iloc[-1]) == 3.80
+        assert WARNINGS and secret not in " ".join(WARNINGS)
+        assert "***" in " ".join(WARNINGS)
+
+        WARNINGS.clear()
+        try:
+            fetch_fred_series(Session("csv-fail"), "DGS3MO")
+        except RuntimeError as exc:
+            assert secret not in str(exc)
+            assert "API" in str(exc) and "CSV" in str(exc)
+        else:
+            raise AssertionError("mindkét FRED-útnak el kellett buknia")
+        assert secret not in " ".join(WARNINGS)
+
+        os.environ.pop("FRED_API_KEY", None)
+        global _logged_missing_fred_key
+        _logged_missing_fred_key = False
+        WARNINGS.clear()
+        csv_only = fetch_fred_series(Session("csv"), "DGS10")
+        assert csv_only.attrs["fred_route"] == "csv"
+        assert Session is not None
+    finally:
+        WARNINGS.clear()
+        _logged_missing_fred_key = False
+        if saved_key is None:
+            os.environ.pop("FRED_API_KEY", None)
+        else:
+            os.environ["FRED_API_KEY"] = saved_key
+
+    rss = """<?xml version="1.0"?><rss version="2.0"><channel><item>
+<title>Fed holds rates</title><link>https://example.com/fed</link>
+<pubDate>Mon, 15 Dec 2026 06:00:00 GMT</pubDate>
+</item></channel></rss>""".encode()
+
+    class FeedResponse:
+        def __init__(self, content, content_type):
+            self.status_code = 200
+            self.content = content
+            self.headers = {"Content-Type": content_type}
+
+    class FeedSession:
+        def get(self, url, **_kwargs):
+            if "www.cnbc.com/id/100003114/" in url:
+                return FeedResponse(b"<html><body>blocked</body></html>", "text/html")
+            if "search.cnbc.com" in url and "id=100003114" in url:
+                return FeedResponse(rss, "application/xml")
+            return FeedResponse(b"<html><body>no-feed</body></html>", "text/html")
+
+    WARNINGS.clear()
+    moment_news = datetime(2026, 12, 15, 12, 0, tzinfo=BUDAPEST)
+    pooled, feed_rows = fetch_headline_pool(FeedSession(), moment_news)
+    by_feed = {row["id"]: row for row in feed_rows}
+    assert by_feed["cnbc_top"]["status"] == "ok"
+    assert by_feed["cnbc_top"]["items"] == 1
+    assert by_feed["cnbc_earnings"]["status"] == "unavailable"
+    assert any(row["title"] == "Fed holds rates" for row in pooled)
+    assert not any(row["id"].startswith("cnbc_") and row["status"] == "ok" and row["id"] != "cnbc_top" for row in feed_rows)
+    WARNINGS.clear()
     log("Pontszám önellenőrzés rendben.")
 
 
@@ -2577,48 +2960,90 @@ def build_movers(spx: pd.DataFrame | None, ndx: pd.DataFrame | None, spx_members
     }
 
 
+def feed_payload(content: bytes) -> bytes | None:
+    if not content:
+        return None
+    lowered = content.lower()
+    start = -1
+    for marker in (b"<?xml", b"<rss", b"<feed"):
+        pos = lowered.find(marker)
+        if 0 <= pos <= 4096 and (start < 0 or pos < start):
+            start = pos
+    if start < 0:
+        return None
+    return content[start:]
+
+
+def download_feed(session: requests.Session, url: str) -> bytes:
+    response = session.get(
+        url,
+        headers={
+            "User-Agent": BROWSER_UA,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+        },
+        timeout=(5, 12),
+    )
+    if response.status_code >= 400:
+        raise RuntimeError(f"HTTP {response.status_code}")
+    payload = feed_payload(response.content)
+    if payload is None:
+        ctype = (response.headers.get("Content-Type") or "ismeretlen típus").split(";")[0].strip()
+        raise RuntimeError(f"a válasz nem hírfolyam ({ctype})")
+    try:
+        ET.fromstring(payload)
+    except ET.ParseError as exc:
+        raise RuntimeError("a válasz nem értelmezhető hírfolyam") from exc
+    return payload
+
+
 def fetch_headline_pool(session: requests.Session, now: datetime) -> tuple[list[dict], list[dict]]:
     collected: list[dict] = []
     feeds = []
     for feed in NEWS_FEEDS:
-        try:
-            response = session.get(
-                feed["url"],
-                headers={
-                    "User-Agent": BROWSER_UA,
-                    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
-                },
-                timeout=(8, 20),
-            )
-            response.raise_for_status()
-            sample = response.text.lstrip()[:300].lower()
-            if not (sample.startswith("<?xml") or "<rss" in sample or "<feed" in sample):
-                raise RuntimeError("a válasz nem hírfolyam")
-            parsed = parse_feed_items(response.content, feed["name"], now)
-            collected.extend(parsed)
-            feeds.append(
-                {
-                    "id": feed["id"],
-                    "name": feed["name"],
-                    "status": "ok",
-                    "items": len(parsed),
-                    "error": None,
-                    "note": "Google News, reuters.com szűrő" if feed["id"] == "reuters" else None,
-                }
-            )
-            log(f"  hír {feed['name']} ({feed['id']}): {len(parsed)} friss cím")
-        except Exception as exc:
-            message = str(exc).strip().splitlines()[-1][:240]
-            log(f"  hír {feed['name']} ({feed['id']}) hiba: {message}")
+        urls = [feed["url"]]
+        if feed.get("fallback_url"):
+            urls.append(feed["fallback_url"])
+        payload = None
+        last_error = "ismeretlen hiba"
+        for index, url in enumerate(urls):
+            try:
+                payload = download_feed(session, url)
+                break
+            except Exception as exc:
+                last_error = short_exc(exc)[:240]
+                if index == 0 and len(urls) > 1:
+                    log(f"  hír {feed['name']} ({feed['id']}) első cím sikertelen, tartalék jön: {last_error}")
+        if payload is None:
+            warn(f"Hírfolyam {feed['name']} ({feed['id']}) nem elérhető: {last_error}")
             feeds.append(
                 {
                     "id": feed["id"],
                     "name": feed["name"],
                     "status": "unavailable",
                     "items": 0,
-                    "error": message,
+                    "error": last_error,
                 }
             )
+            continue
+        parsed = parse_feed_items(payload, feed["name"], now)
+        collected.extend(parsed)
+        feeds.append(
+            {
+                "id": feed["id"],
+                "name": feed["name"],
+                "status": "ok",
+                "items": len(parsed),
+                "error": None,
+                "note": "Google News, reuters.com szűrő" if feed["id"] == "reuters" else None,
+            }
+        )
+        log(f"  hír {feed['name']} ({feed['id']}): {len(parsed)} friss cím")
+    cnbc_failed = [row for row in feeds if str(row["id"]).startswith("cnbc_") and row["status"] != "ok"]
+    if len(cnbc_failed) == 3:
+        warn(
+            "A CNBC hírfolyamok nem adtak hírt. A napi elmozdulás ettől még megvan; "
+            "a papír melletti hivatkozás a többi forrásból jöhet."
+        )
     return collected, feeds
 
 
@@ -2654,8 +3079,14 @@ def summary_bytes() -> bytes | None:
     return SUMMARY_PATH.read_bytes()
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    args = list(sys.argv[1:] if argv is None else argv)
     self_check()
+    WARNINGS.clear()
+    global _logged_missing_fred_key
+    _logged_missing_fred_key = False
+    if "--fred-diagnosztika" in args:
+        return fred_diagnose(http_session())
     started = time.time()
     now = datetime.now(BUDAPEST)
     previous = load_previous()
@@ -2835,21 +3266,27 @@ def main() -> int:
         yields = build_yields(session)
         yields["history"] = merge_rows((previous.get("yields") or {}).get("history"), yields["history"], LIMITS["yields"])
     except Exception as exc:
-        log(f"Hozam hiba, Treasury tartalék: {exc}")
-        traceback.print_exc()
+        fred_message = short_exc(exc)
+        log(f"Hozam: a FRED nem adott használható sort ({fred_message}). Treasury tartalék.")
         try:
             yields = build_treasury_yields(session)
             yields["history"] = merge_rows(
                 (previous.get("yields") or {}).get("history"), yields["history"], LIMITS["yields"]
             )
-            yields["fred_error"] = str(exc).strip().splitlines()[-1][:300]
+            yields["fred_error"] = fred_message
+            log("Hozamok: a Treasury tartalék rendben, a FRED kimaradt.")
         except Exception as treasury_exc:
-            log(f"Treasury hozam hiba: {treasury_exc}")
-            traceback.print_exc()
+            treasury_message = short_exc(treasury_exc)
+            log(f"Treasury hozam hiba: {treasury_message}")
             yields = as_stale(
                 previous.get("yields"),
-                f"FRED: {exc}; Treasury: {treasury_exc}",
+                f"FRED: {fred_message}; Treasury: {treasury_message}",
                 {"current": {}, "history": [], "source": "FRED"},
+            )
+            warn(
+                "Az amerikai hozamok nem frissültek "
+                f"(FRED: {fred_message}; Treasury: {treasury_message}). "
+                f"Utolsó ismert adat: {yields.get('as_of') or 'nincs'}."
             )
     try:
         hy_spread = build_hy_spread(session)
@@ -2859,12 +3296,16 @@ def main() -> int:
             LIMITS["yields"],
         )
     except Exception as exc:
-        log(f"Hitelkockázati felár hiba: {exc}")
-        traceback.print_exc()
+        hy_message = short_exc(exc)
         hy_spread = as_stale(
             sentiment_prev.get("hy_spread"),
-            str(exc),
+            hy_message,
             {"value": None, "history": [], "source": "FRED BAMLH0A0HYM2"},
+        )
+        warn(
+            "A bóvli felár (BAMLH0A0HYM2) nem frissült "
+            f"({hy_message}). Utolsó ismert adat: {hy_spread.get('as_of') or 'nincs'}. "
+            f"Ha ez {COMPONENT_MAX_AGE_DAYS} napnál régebbi, a kereskedési pontszám hitelkockázat része kimarad."
         )
 
     market_date = None
@@ -3001,6 +3442,12 @@ def summarize(dashboard: dict) -> None:
             log(f"    hír: {link}")
     for feed in news.get("feeds") or []:
         log(f"  feed {feed.get('id')}: {feed.get('status')} {feed.get('items')} {feed.get('error') or ''}")
+    if WARNINGS:
+        log(f"Összesített figyelmeztetés ({len(WARNINGS)}):")
+        for item in WARNINGS:
+            log(f"  ! {item}")
+    else:
+        log("Nincs forrásfigyelmeztetés.")
 
 
 if __name__ == "__main__":

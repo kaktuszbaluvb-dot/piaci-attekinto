@@ -552,7 +552,7 @@ function methodology() {
     <details class="method">
       <summary>Hogyan számolunk?</summary>
       <div class="method-body">
-        <p>A kereskedési pontszám 0 és 100 között azt méri, mennyire kedvező a környezet a trendkövető, emelkedésre játszó swing kereskedéshez. Nem fordított jelzés: a nagy félelem rontja a pontot, nem javítja. Öt rész súlyozott átlaga. Ha egy résznek nincs friss adata, a súlya a többire oszlik, és ez a felületen látszik. A kijelzett szám az átlag egészre kerekítve. A sávok: 0–39 nem érdemes kereskedni, 40–59 óvatosan, 60–79 kedvező, 80–100 erős piac.</p>
+        <p>A kereskedési pontszám 0 és 100 között azt méri, mennyire kedvező a környezet a trendkövető, emelkedésre játszó swing kereskedéshez. Nem fordított jelzés: a nagy félelem rontja a pontot, nem javítja. Öt rész súlyozott átlaga. Ha egy résznek nincs friss adata, vagy az adat elavult, a súlya a többire oszlik, és a felület kiírja, melyik maradt ki. A kijelzett szám az átlag egészre kerekítve. A sávok: 0–39 nem érdemes kereskedni, 40–59 óvatosan, 60–79 kedvező, 80–100 erős piac.</p>
         <p>A kész végösszeget a Nasdaq záróára még keretezheti. Az 50 napos átlag alatt a pont legfeljebb 39. Az 50 napos felett, de a 20 napos alatt legfeljebb 59; ha közben a 9 napos felett is van, legalább 40. Ha az ár a 9, a 20 és az 50 napos átlag felett van, nincs felső határ, és a pont legalább 40. Ha a 20 napos felett, de a 9 napos alatt van, csak a felső határ érvényes: legfeljebb 59.</p>
         <ul>
           <li><b>Nasdaq-trend, 35%.</b> Mind a négy átlag felett 100 pont. Vegyes helyzetben 50, és ehhez 10 jár, ha a 9 napos átlag az utolsó öt napban alulról a 20 napos fölé fordult. A 20 napos alatt 0 pont.</li>
@@ -694,16 +694,52 @@ function overboughtNote(breadth, sentiment, block) {
   return `<p class="overbought">Túlvett piac. Ha még nem léptél be, ne üldözd az emelkedést.</p>`;
 }
 
+function partIsStaleDrop(part) {
+  if (!part || part.available) return false;
+  if (part.dropped === "stale") return true;
+  return /túl régi/.test(part.reason || "");
+}
+
+function partStaleAsOf(part, sentiment) {
+  const explicit = String(part.stale_as_of || "").slice(0, 10);
+  if (/^\d{4}-\d{2}-\d{2}$/.test(explicit)) return explicit;
+  if (part.id === "credit" && sentiment && sentiment.hy_spread && sentiment.hy_spread.as_of) {
+    const asOf = String(sentiment.hy_spread.as_of).slice(0, 10);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(asOf)) return asOf;
+  }
+  return "";
+}
+
+function renderMissingNote(block, sentiment) {
+  const parts = (block.components || []).filter((part) => !part.available);
+  const names = parts.length ? parts : (block.missing || []).map((label) => ({ label, available: false, dropped: "missing" }));
+  if (!names.length) return "";
+  const stale = names.filter((part) => partIsStaleDrop(part));
+  const other = names.filter((part) => !partIsStaleDrop(part));
+  const bits = [];
+  if (stale.length) {
+    const listed = stale.map((part) => {
+      const when = partStaleAsOf(part, sentiment);
+      const label = part.label || part.id || "rész";
+      return when ? `${label} (utolsó adat: ${formatDay(when)})` : label;
+    });
+    bits.push(`Elavult adat miatt kimaradt a pontszámból: ${listed.join(", ")}.`);
+  }
+  if (other.length) {
+    const listed = other.map((part) => part.label || part.id || part).join(", ");
+    bits.push(`Hiányzó rész: ${listed}.`);
+  }
+  bits.push("A súlyok a rendelkezésre álló részekre vannak elosztva.");
+  return `<p class="missing-note">${esc(bits.join(" "))}</p>`;
+}
+
 function renderTradingScore(block, breadth, sentiment) {
   if (!block || block.score === null || block.score === undefined) {
     return `<section id="pontszam">${unavailable("Kereskedési pontszám", block)}</section>`;
   }
   const tone = block.tone || "good";
   const parts = block.components || [];
-  const missing = block.missing || [];
-  const missingLine = missing.length
-    ? `<p class="missing-note">Hiányzó rész: ${esc(missing.join(", "))}. A súlyok a rendelkezésre álló részekre vannak elosztva.</p>`
-    : "";
+  const missingLine = renderMissingNote(block, sentiment);
   return `
     <section id="pontszam" class="score-section">
       <article class="card score-card">
@@ -1261,14 +1297,22 @@ function budapestTodayIso() {
   }).format(new Date());
 }
 
+function isoAgeDays(isoDay) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(isoDay || "")) return null;
+  const day = Date.parse(`${isoDay}T00:00:00Z`);
+  const today = Date.parse(`${budapestTodayIso()}T00:00:00Z`);
+  if (!Number.isFinite(day) || !Number.isFinite(today)) return null;
+  return Math.round((today - day) / 86400000);
+}
+
+function isFreshDay(isoDay) {
+  const age = isoAgeDays(isoDay);
+  return age !== null && age >= 0 && age <= 3;
+}
+
 function summaryIsFresh(summary) {
   if (!summary || !Array.isArray(summary.items) || summary.items.length === 0) return false;
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(summary.date || "")) return false;
-  const summaryDay = Date.parse(`${summary.date}T00:00:00Z`);
-  const today = Date.parse(`${budapestTodayIso()}T00:00:00Z`);
-  if (!Number.isFinite(summaryDay) || !Number.isFinite(today)) return false;
-  const age = Math.round((today - summaryDay) / 86400000);
-  return age >= 0 && age <= 3;
+  return isFreshDay(summary.date);
 }
 
 function impactClass(impact) {
@@ -1333,6 +1377,81 @@ function renderNews(block, summary) {
       <h3 class="subhead">Legnagyobb elmozdulások${movers.as_of ? ` · ${formatDay(movers.as_of)}` : ""}</h3>
       ${moverBlock}
       <p class="source">${esc(data.source || "")}</p>
+    </section>`;
+}
+
+const TICKER_RE = /^[A-Z][A-Z0-9.\-=]{0,12}$/;
+
+function validTicker(raw) {
+  const ticker = String(raw || "").trim().toUpperCase();
+  if (!TICKER_RE.test(ticker) || !/[A-Z]/.test(ticker)) return "";
+  return ticker;
+}
+
+function opinionDay(opinion) {
+  const raw = String((opinion && (opinion.updated_at || opinion.date)) || "").trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return raw;
+  const parsed = new Date(raw);
+  if (!Number.isFinite(parsed.getTime())) return "";
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Budapest",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(parsed);
+}
+
+function opinionIsFresh(opinion) {
+  if (!opinion || typeof opinion !== "object") return false;
+  if (!String(opinion.text || "").trim()) return false;
+  return isFreshDay(opinionDay(opinion));
+}
+
+function opinionWatchlist(opinion) {
+  const rows = Array.isArray(opinion.watchlist) ? opinion.watchlist : [];
+  const kept = [];
+  const seen = new Set();
+  rows.forEach((row) => {
+    if (!row || typeof row !== "object" || kept.length >= 5) return;
+    const ticker = validTicker(row.ticker);
+    if (!ticker || seen.has(ticker)) return;
+    seen.add(ticker);
+    kept.push({ ticker, note: String(row.note || "").trim() });
+  });
+  return kept;
+}
+
+function renderOpinion(summary) {
+  const opinion = summary && summary.opinion;
+  const link = document.getElementById("nav-velemeny");
+  if (!opinionIsFresh(opinion)) {
+    if (link) link.hidden = true;
+    return "";
+  }
+  if (link) link.hidden = false;
+  const items = opinionWatchlist(opinion);
+  const list = items.length
+    ? `<h3 class="subhead">Figyelőlista</h3><ul class="watchlist">${items.map((row) => `
+        <li><span class="watch-ticker num">${esc(row.ticker)}</span><span class="watch-note">${esc(row.note)}</span></li>`).join("")}</ul>`
+    : "";
+  const paragraphs = String(opinion.text).trim().split(/\n+/).filter(Boolean).map((paragraph) => {
+    return `<p class="opinion-text">${esc(paragraph.trim())}</p>`;
+  }).join("");
+  const day = opinionDay(opinion);
+  return `
+    <section id="velemeny">
+      <div class="section-head">
+        <div>
+          <h2>Vélemény</h2>
+          <p>Rövid, heti swing nézet. Csak akkor látszik, ha a szöveg friss.</p>
+        </div>
+      </div>
+      <article class="card opinion-card">
+        ${paragraphs}
+        ${list}
+        <p class="opinion-disclaimer">Az asszisztens véleménye az oldal adatai és a hírek alapján. Nem minősül befektetési tanácsnak.</p>
+        ${day ? `<p class="source">Frissítve: ${esc(formatDay(day))}</p>` : ""}
+      </article>
     </section>`;
 }
 
@@ -1580,12 +1699,13 @@ function render(data, summary) {
   document.getElementById("app").innerHTML = `
     ${banner}
     ${renderTradingScore(data.trading_score, data.breadth, sentiment)}
+    ${renderNews(data.news, summary)}
     ${renderIndices(data.indices || [], data.nasdaq_trend)}
     ${renderBreadth(data.breadth)}
     ${renderSentiment(sentiment)}
     ${renderYields(data.yields, sentiment.hy_spread, data.extras || [])}
     ${renderSectors(data.sectors)}
-    ${renderNews(data.news, summary)}
+    ${renderOpinion(summary)}
   `;
   drawSentiment(sentiment);
   (data.indices || []).forEach(drawSpark);
