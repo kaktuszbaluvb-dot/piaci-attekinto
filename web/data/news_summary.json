@@ -1,73 +1,88 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T05:50:00+01:00",
-  "headline": "Hétfőn a technológiai és bankpapírok esése mintegy 1%-os mínuszba vitte a Wall Street fő indexeit, a dollár 21 havi csúcsra erősödött, az arany 2%-ot esett, este viszont az Oracle vártnál jobb gyorsjelentése emelkedésbe fordította a határidős indexeket a keddi amerikai termelői árindex (PPI) előtt.",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T05:55:00+01:00",
+  "headline": "Kedden mind a 11 S&P 500-szektor esett, és az S&P 500 meg a Dow áprilisi szint óta a legalacsonyabban zárt, mert a vártnál erősebb mag-termelői árindex tovább erősítette a 2027-es Fed-kamatemelésektől való félelmet; az Oracle 10%-os ugrása sem fordított a hangulaton.",
   "items": [
     {
-      "title": "Csökkenéssel zártak az amerikai indexek, a technológia és a bankok húzták le a piacot",
-      "summary": "Hétfőn az S&P 500 1,15%-kal 6984,58 pontra, a Nasdaq Composite 1,18%-kal 23 308,75 pontra, a Dow Jones 494,33 ponttal (1,01%) 48 499,55 pontra esett, miután a délelőtti emelkedés elolvadt. A JPMorgan közel 3%-ot, a Bank of America és a Wells Fargo nagyjából 2-2%-ot veszített, és a technológiai részvények is gyengültek, köztük a Meta, az Nvidia és az Apple.",
+      "title": "Áprilisi mélypont óta a legalacsonyabban zárt az S&P 500 és a Dow",
+      "summary": "Az S&P 500 1,30%-kal 6893,46 pontra, a Nasdaq Composite 0,87%-kal 23 106,43 pontra, a Dow Jones 786,04 ponttal (1,62%) 47 713,51 pontra esett, így a Dow és a Nasdaq idén már mínuszban van. Mind a 11 S&P 500-szektor gyengült, leginkább az energia (−2,4%) és az ipar (−1,8%).",
       "impact": "negatív",
       "tickers": [
         "SPY",
         "QQQ",
         "DIA",
-        "JPM",
-        "BAC",
-        "WFC",
-        "NVDA"
+        "XLE",
+        "XLI"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+      "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
     },
     {
-      "title": "Az Oracle vártnál jobb negyedéve emelte a határidős indexeket",
-      "summary": "Az Oracle második pénzügyi negyedéves bevétele és eredménye is meghaladta a várakozásokat, és a folyó negyedévre is a vártnál jobb előrejelzést adott, így a részvény a zárás utáni kereskedésben emelkedett. A szerződéses megrendelésállomány viszont csökkent az MI-chipekhez való távoli hozzáférést korlátozó új amerikai szabályok miatt; az amerikai határidős indexek hétfő este emelkedtek.",
-      "impact": "pozitív",
-      "tickers": [
-        "ORCL",
-        "ES=F",
-        "NQ=F"
-      ],
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091"
-    },
-    {
-      "title": "21 havi csúcson a dollár, 2%-kal esett az arany a további Fed-emelések várakozásán",
-      "summary": "A dollár 21 havi csúcsra erősödött, a spot arany 1,8%-kal 3663,18 dollárra, az ezüst 4,1%-kal 41,99 dollárra esett unciánként. A CME FedWatch szerint a piac 85% esélyt áraz egy januári Fed-kamatemelésre, kedden az amerikai termelői árindex (PPI) jön.",
+      "title": "A vártnál jobban emelkedtek a maginfláció-jellegű termelői árak",
+      "summary": "Az amerikai termelői árindex (PPI) novemberben 0,1%-kal csökkent a benzin 15,6%-os esése miatt, ez megfelelt a várakozásnak, az élelmiszer és energia nélküli mag-PPI viszont 0,4%-kal nőtt a várt 0,2% helyett (éves alapon 4,9%). Az adat a Fed mült heti 25 bázispontos emelése után tovább erősítette a több 2027-es kamatemeléstől való félelmet.",
       "impact": "negatív",
       "tickers": [
-        "GC=F",
-        "GLD",
-        "SLV",
-        "DX-Y.NYB"
+        "SPY",
+        "TLT"
       ],
-      "source": "Reuters",
-      "url": "https://www.reuters.com/5f374b32b07b/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
     },
     {
-      "title": "Enyhén gyengültek az európai részvények, a Puma 14,5%-ot zuhant",
-      "summary": "A STOXX 600 0,2%-kal 642,16 pontra esett; a nyersanyagszektor 2,7%-kal, a védelmi ipar 1,2%-kal gyengült, a távközlés 1,6%-kal emelkedett. A Puma 14,5%-ot esett a nagyobb működési veszteségre vonatkozó figyelmeztetés után, a Stellantis 6%-ot, mert az első negyedévben kilenc gyárában csökkenti a termelést; az EKB-tól csütörtökön 25 bázispontos emelést várnak.",
+      "title": "Az Nvidia felfüggesztette több, exportszabályoknak megfelelő MI-chipje kínai szállítását",
+      "summary": "A Reuters forrásai szerint az Nvidia négy, Kínába legálisan eladható termék (köztük az L20, az RTX Pro 5000 és az RTX Pro 6000D) szállítását állította le, az ok és az időtartam nem ismert. A részvény 9,9%-kal emelkedett, bár idén még így is 44%-os mínuszban van. A le nem könyvelt szerződéses állomány (RPO) 664 milliárdról 638 milliárd dollárra csökkent, a szabad cash flow negatív, az adósság közel 135 milliárd dollár.",
+      "impact": "negatív",
+      "tickers": [
+        "NVDA",
+        "SMH"
+      ],
+      "source": "CNBC / Reuters",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+    },
+    {
+      "title": "9,9%-ot ugrott az Oracle az erős negyedéves jelentés után",
+      "summary": "Az elemzők kedvezően fogadták az Oracle eredményeit és előrejelzését, a részvény 9,9%-kal emelkedett, bár idén még így is 44%-os mínuszban van. A le nem könyvelt szerződéses állomány (RPO) 664 milliárdról 638 milliárd dollárra csökkent, a szabad cash flow negatív, az adósság közel 135 milliárd dollár.",
+      "impact": "pozitív",
+      "tickers": [
+        "ORCL"
+      ],
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+    },
+    {
+      "title": "Egy százalék feletti esés Európában, négyhavi mélyponton az olaj",
+      "summary": "A STOXX 600 1,2%-kal 634,71 pontra esett, a bankszektor 2,6%-ot veszített, a német ZEW-hangulatindex a vártnál jobban, 24,0 pontra romlott. A Brent 1,90%-kal 83,17 dollárra esett hordónként, ez augusztus 6. óta a legalacsonyab elsámolóár.",
       "impact": "negatív",
       "tickers": [
         "^STOXX",
-        "PUM.DE",
-        "STLA"
+        "EXSA.DE",
+        "BZ=F",
+        "CL=F"
       ],
       "source": "Reuters",
-      "url": "https://www.streetinsider.com/Reuters/European+shares+edge+lower+as+miners%2C+defence+stocks+drag%3B+Puma+tumbles/27469067.html"
-    },
-    {
-      "title": "Enyhén esett az olaj a túlkínálati várakozások miatt a szaúdi termeléscsökkentés ellenére",
-      "summary": "Kedd reggel (01:05 GMT) a Brent 0,81%-kal 84,09 dollárra, a WTI 0,71%-kal 76,97 dollárra csökkent hordónként. Az OPEC hétfői jelentése szerint Szaúd-Arábia novemberben több mint 10%-kal csökkentette a kitermelését, a piacot azonban a 2027-re várt túlkínálat nyomja.",
-      "impact": "semleges",
-      "tickers": [
-        "BZ=F",
-        "CL=F",
-        "USO",
-        "XLE"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html"
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-open-lower-as-tech-banks-weigh-5086689"
     }
-  ]
+  ],
+  "opinion": {
+    "text": "A Nasdaq Composite kedden 23 106 ponton zárt, a 9 ós a 20 napos EMA alatt, és 8,4'-kal az 50 napos átlaga alatt is, íyy a szabályrendszerem szerint ezen a héten nem nyitok úz swing pozíticót, kint maradok. A kép széles körben gyenge: a kereskedési pontszám 23/100, a Nasdaq-100 papírjainak csak 30,7%-a van az 50 napos átlaga felett, a VIX 25,4, a Fear & Greed 22,1 (extrém félelem), a bõvlikötvény-felár pedig 20 nap alatt 0,51 százalékponttal nőtt. A vɡrtnal er\u015asebb mag-PPI tovább táplálja a Fed-emelészek félelmét, ezért az egyedi hírekre jött ugrásokat, mint az Oracle 10%-a, nem tekintem trendfordulónak. Akkor gondolnám újra, ha a Nasdaq visszaszerezné az 50 napos átlagát (most 25 219,5), és a szélesség is érdemben javulna; addig a 9 vagy 20 napos EMA fölötti zárás csak jelzés, nem belépési ok. Addig figyelőlistát építek azokból a papírokból, amelyek ebben a gyengeségben is relatív erőt mutatnak.",
+    "watchlist": [
+      {
+        "ticker": "ORCL",
+        "note": "Erős negyedéves jelentésre 9,9%-ot ugrott, hírkatalizátoros relatív erő."
+      },
+      {
+        "ticker": "DDOG",
+        "note": "Hétfőn 6,44%-kal az S&P 500 és a Nasdaq-100 egyik legjobban emelkedő papírja volt."
+      },
+      {
+        "ticker": "XLC",
+        "note": "Az elmúlt héten a legkevésbé esett szektor-ETF (−0,96%)."
+      },
+      {
+        "ticker": "NVDA",
+        "note": "A kínai szállítások leállítása és a vizsgálatok miat 50%-kal a csúcsa alatt, a hírek irányt adhatnak az egész chipszektornak."
+      }
+    ],
+    "updated_at": "2026-12-16T05:55:00+01:00"
+  }
 }
