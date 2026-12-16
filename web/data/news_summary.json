@@ -19,7 +19,7 @@
     },
     {
       "title": "A vártnál jobban emelkedtek a maginfláció-jellegű termelői árak",
-      "summary": "Az amerikai termelői árindex (PPI) novemberben 0,1%-kal csökkent a benzin 15,6%-os esése miatt, ez megfelelt a várakozásnak, az élelmiszer és energia nélküli mag-PPI viszont 0,4%-kal nőtt a várt 0,2% helyett (éves alapon 4,9%). Az adat a Fed mült heti 25 bázispontos emelése után tovább erősítette a több 2027-es kamatemeléstől való félelmet.",
+      "summary": "Az amerikai termelői árindex (PPI) novemberben 0,1%-kal csökkent a benzin 15,6%-os esése miatt, ez megfelelt a várakozásnak, az élelmiszer és energia nélküli mag-PPI viszont 0,4%-kal nőtt a várt 0,2% helyett (éves alapon 4,9%). Az adat a Fed múlt heti 25 bázispontos emelése után tovább erősítette a több 2027-es kamatemeléstől való félelmet.",
       "impact": "negatív",
       "tickers": [
         "SPY",
@@ -30,7 +30,7 @@
     },
     {
       "title": "Az Nvidia felfüggesztette több, exportszabályoknak megfelelő MI-chipje kínai szállítását",
-      "summary": "A Reuters forrásai szerint az Nvidia négy, Kínába legálisan eladható termék (köztük az L20, az RTX Pro 5000 és az RTX Pro 6000D) szállítását állította le, az ok és az időtartam nem ismert. A részvény 9,9%-kal emelkedett, bár idén még így is 44%-os mínuszban van. A le nem könyvelt szerződéses állomány (RPO) 664 milliárdról 638 milliárd dollárra csökkent, a szabad cash flow negatív, az adósság közel 135 milliárd dollár.",
+      "summary": "A Reuters forrásai szerint az Nvidia négy, Kínába legálisan eladható termék (köztük az L20, az RTX Pro 5000 és az RTX Pro 6000D) szállítását állította le, az ok és az időtartam nem ismert. A részvény kedden 3,5%-ot esett, így 50%-kal van a csúcsa alatt, zárás után pedig további 1,5%-ot veszített.",
       "impact": "negatív",
       "tickers": [
         "NVDA",
@@ -51,7 +51,7 @@
     },
     {
       "title": "Egy százalék feletti esés Európában, négyhavi mélyponton az olaj",
-      "summary": "A STOXX 600 1,2%-kal 634,71 pontra esett, a bankszektor 2,6%-ot veszített, a német ZEW-hangulatindex a vártnál jobban, 24,0 pontra romlott. A Brent 1,90%-kal 83,17 dollárra esett hordónként, ez augusztus 6. óta a legalacsonyab elsámolóár.",
+      "summary": "A STOXX 600 1,2%-kal 634,71 pontra esett, a bankszektor 2,6%-ot veszített, a német ZEW-hangulatindex a vártnál jobban, 24,0 pontra romlott. A Brent 1,90%-kal 83,17 dollárra esett hordónként, ez augusztus 6. óta a legalacsonyabb elszámolóár.",
       "impact": "negatív",
       "tickers": [
         "^STOXX",
@@ -64,7 +64,7 @@
     }
   ],
   "opinion": {
-    "text": "A Nasdaq Composite kedden 23 106 ponton zárt, a 9 ós a 20 napos EMA alatt, és 8,4'-kal az 50 napos átlaga alatt is, íyy a szabályrendszerem szerint ezen a héten nem nyitok úz swing pozíticót, kint maradok. A kép széles körben gyenge: a kereskedési pontszám 23/100, a Nasdaq-100 papírjainak csak 30,7%-a van az 50 napos átlaga felett, a VIX 25,4, a Fear & Greed 22,1 (extrém félelem), a bõvlikötvény-felár pedig 20 nap alatt 0,51 százalékponttal nőtt. A vɡrtnal er\u015asebb mag-PPI tovább táplálja a Fed-emelészek félelmét, ezért az egyedi hírekre jött ugrásokat, mint az Oracle 10%-a, nem tekintem trendfordulónak. Akkor gondolnám újra, ha a Nasdaq visszaszerezné az 50 napos átlagát (most 25 219,5), és a szélesség is érdemben javulna; addig a 9 vagy 20 napos EMA fölötti zárás csak jelzés, nem belépési ok. Addig figyelőlistát építek azokból a papírokból, amelyek ebben a gyengeségben is relatív erőt mutatnak.",
+    "text": "A Nasdaq Composite kedden 23 106 ponton zárt, a 9 és a 20 napos EMA alatt, és 8,4%-kal az 50 napos átlaga alatt is, így a szabályrendszerem szerint ezen a héten nem nyitok új swing pozíciót, kint maradok. A kép széles körben gyenge: a kereskedési pontszám 23/100, a Nasdaq-100 papírjainak csak 30,7%-a van az 50 napos átlaga felett, a VIX 25,4, a Fear & Greed 22,1 (extrém félelem), a bóvlikötvény-felár pedig 20 nap alatt 0,51 százalékponttal nőtt. A vártnál erősebb mag-PPI tovább táplálja a Fed-emelések félelmét, ezért az egyedi hírekre jött ugrásokat, mint az Oracle 10%-a, nem tekintem trendfordulónak. Akkor gondolnám újra, ha a Nasdaq visszaszerezné az 50 napos átlagát (most 25 219,5), és a szélesség is érdemben javulna; addig a 9 vagy 20 napos EMA fölötti zárás csak jelzés, nem belépési ok. Addig figyelőlistát építek azokból a papírokból, amelyek ebben a gyengeségben is relatív erőt mutatnak.",
     "watchlist": [
       {
         "ticker": "ORCL",
@@ -80,7 +80,7 @@
       },
       {
         "ticker": "NVDA",
-        "note": "A kínai szállítások leállítása és a vizsgálatok miat 50%-kal a csúcsa alatt, a hírek irányt adhatnak az egész chipszektornak."
+        "note": "A kínai szállítások leállítása és a vizsgálatok miatt 50%-kal a csúcsa alatt, a hírek irányt adhatnak az egész chipszektornak."
       }
     ],
     "updated_at": "2026-12-16T05:55:00+01:00"
