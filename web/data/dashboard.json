@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-16T06:06:48+01:00",
-    "generated_at_budapest": "2026. december 16., 06:06",
+    "generated_at": "2026-12-16T11:15:47+01:00",
+    "generated_at_budapest": "2026. december 16., 11:15",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-14",
     "price_period": "3y"
@@ -4853,10 +4853,10 @@
     "vix": {
       "status": "ok",
       "source": "Yahoo Finance (^VIX)",
-      "as_of": "2026-12-15",
-      "value": 25.4,
-      "change": 0.79,
-      "change_pct": 3.21,
+      "as_of": "2026-12-16",
+      "value": 24.41,
+      "change": -0.2,
+      "change_pct": -0.81,
       "history": [
         {
           "date": "2023-10-30",
@@ -8009,6 +8009,10 @@
         {
           "date": "2026-12-15",
           "value": 25.4
+        },
+        {
+          "date": "2026-12-16",
+          "value": 24.41
         }
       ]
     },
@@ -12741,6 +12745,10 @@
           "vix9d": 26.04,
           "vix": 25.4,
           "vix3m": 25.83
+        },
+        {
+          "date": "2026-12-16",
+          "vix": 24.41
         }
       ]
     },
@@ -38973,14 +38981,14 @@
       "unit": "",
       "group": "eu",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-14",
-      "price": 25358.32,
-      "change": 42.72,
-      "change_pct": 0.17,
-      "dma50": 25650.8,
-      "dma200": 25045.08,
-      "dist50_pct": -1.14,
-      "dist200_pct": 1.25,
+      "as_of": "2026-12-16",
+      "price": 24931.87,
+      "change": -426.45,
+      "change_pct": -1.68,
+      "dma50": 25640.46,
+      "dma200": 25050.66,
+      "dist50_pct": -2.76,
+      "dist200_pct": -0.47,
       "history": [
         {
           "date": "2023-10-30",
@@ -42161,6 +42169,10 @@
         {
           "date": "2026-12-15",
           "close": 25141.77
+        },
+        {
+          "date": "2026-12-16",
+          "close": 24931.87
         }
       ]
     },
@@ -42173,19 +42185,15 @@
       "unit": "HUF",
       "group": "eu",
       "source": "Budapesti Értéktőzsde",
-      "as_of": "2026-12-14",
-      "price": 143228.93,
-      "change": -181.54,
-      "change_pct": -0.13,
-      "dma50": 143129.77,
-      "dma200": 139432.93,
-      "dist50_pct": 0.07,
-      "dist200_pct": 2.72,
+      "as_of": "2026-12-15",
+      "price": 141634.92,
+      "change": -1594.01,
+      "change_pct": -1.11,
+      "dma50": 143125.02,
+      "dma200": 139508.43,
+      "dist50_pct": -1.04,
+      "dist200_pct": 1.52,
       "history": [
-        {
-          "date": "2023-05-05",
-          "close": 46330.72
-        },
         {
           "date": "2023-05-08",
           "close": 46638.6
@@ -45781,6 +45789,10 @@
         {
           "date": "2026-12-14",
           "close": 143228.93
+        },
+        {
+          "date": "2026-12-15",
+          "close": 141634.92
         }
       ]
     }
@@ -56045,14 +56057,14 @@
       "unit": "index",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-14",
-      "price": 105.92,
-      "change": 0.41,
-      "change_pct": 0.39,
-      "dma50": 103.06,
-      "dma200": 100.56,
-      "dist50_pct": 2.78,
-      "dist200_pct": 5.33,
+      "as_of": "2026-12-16",
+      "price": 106.2,
+      "change": 0.28,
+      "change_pct": 0.26,
+      "dma50": 103.14,
+      "dma200": 100.6,
+      "dist50_pct": 2.97,
+      "dist200_pct": 5.57,
       "history": [
         {
           "date": "2023-11-01",
@@ -59221,6 +59233,10 @@
         {
           "date": "2026-12-15",
           "close": 105.81
+        },
+        {
+          "date": "2026-12-16",
+          "close": 106.2
         }
       ]
     },
@@ -59233,14 +59249,14 @@
       "unit": "USD/uncia",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-15",
-      "price": 3738.1,
-      "change": 48.5,
-      "change_pct": 1.31,
-      "dma50": 3922.18,
-      "dma200": 4332.97,
-      "dist50_pct": -4.69,
-      "dist200_pct": -13.73,
+      "as_of": "2026-12-16",
+      "price": 3685.7,
+      "change": -52.4,
+      "change_pct": -1.4,
+      "dma50": 3912.15,
+      "dma200": 4325.78,
+      "dist50_pct": -5.79,
+      "dist200_pct": -14.8,
       "history": [
         {
           "date": "2023-11-01",
@@ -62413,6 +62429,10 @@
         {
           "date": "2026-12-15",
           "close": 3738.1
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3685.7
         }
       ]
     },
@@ -62425,14 +62445,14 @@
       "unit": "USD/hordó",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-15",
-      "price": 76.08,
-      "change": -1.44,
-      "change_pct": -1.86,
-      "dma50": 89.82,
-      "dma200": 89.63,
-      "dist50_pct": -15.3,
-      "dist200_pct": -15.12,
+      "as_of": "2026-12-16",
+      "price": 76.42,
+      "change": 0.34,
+      "change_pct": 0.45,
+      "dma50": 89.56,
+      "dma200": 89.64,
+      "dist50_pct": -14.67,
+      "dist200_pct": -14.75,
       "history": [
         {
           "date": "2023-11-01",
@@ -65601,6 +65621,10 @@
         {
           "date": "2026-12-15",
           "close": 76.08
+        },
+        {
+          "date": "2026-12-16",
+          "close": 76.42
         }
       ]
     },
@@ -65614,13 +65638,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-16",
-      "price": 45079.0,
-      "change": -618.0,
-      "change_pct": -1.35,
-      "dma50": 62945.0,
-      "dma200": 69421.0,
-      "dist50_pct": -28.38,
-      "dist200_pct": -35.07,
+      "price": 44002.0,
+      "change": -232.0,
+      "change_pct": -0.52,
+      "dma50": 62192.0,
+      "dma200": 69268.0,
+      "dist50_pct": -29.25,
+      "dist200_pct": -36.48,
       "history": [
         {
           "date": "2024-06-30",
@@ -69216,11 +69240,11 @@
         },
         {
           "date": "2026-12-15",
-          "close": 45012.0
+          "close": 44234.0
         },
         {
           "date": "2026-12-16",
-          "close": 45079.0
+          "close": 44002.0
         }
       ]
     }
@@ -69452,74 +69476,19 @@
   "news": {
     "status": "ok",
     "source": "Yahoo Finance záróár, S&P 500 és Nasdaq-100; hivatkozás: CNBC, MarketWatch, Bloomberg, Reuters",
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "movers": {
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "universe": "S&P 500 és Nasdaq-100",
       "gainers": [
         {
-          "ticker": "SKYD",
-          "name": "Skydance",
-          "change_pct": 9.63,
-          "headline": null
-        },
-        {
-          "ticker": "DDOG",
-          "name": "Datadog",
-          "change_pct": 6.44,
-          "headline": null
-        },
-        {
-          "ticker": "PCG",
-          "name": "PG&E Corporation",
-          "change_pct": 6.18,
-          "headline": null
-        },
-        {
-          "ticker": "INCY",
-          "name": "Incyte",
-          "change_pct": 5.9,
-          "headline": null
-        },
-        {
-          "ticker": "PFG",
-          "name": "Principal Financial Group",
-          "change_pct": 5.0,
+          "ticker": "HUBB",
+          "name": "Hubbell Incorporated",
+          "change_pct": -2.79,
           "headline": null
         }
       ],
-      "losers": [
-        {
-          "ticker": "TTWO",
-          "name": "Take-Two Interactive",
-          "change_pct": -9.4,
-          "headline": null
-        },
-        {
-          "ticker": "BMY",
-          "name": "Bristol Myers Squibb",
-          "change_pct": -8.4,
-          "headline": null
-        },
-        {
-          "ticker": "EXPE",
-          "name": "Expedia Group",
-          "change_pct": -6.02,
-          "headline": null
-        },
-        {
-          "ticker": "PDD",
-          "name": "PDD Holdings",
-          "change_pct": -5.94,
-          "headline": null
-        },
-        {
-          "ticker": "CMG",
-          "name": "Chipotle Mexican Grill",
-          "change_pct": -5.8,
-          "headline": null
-        }
-      ]
+      "losers": []
     },
     "feeds": [
       {
@@ -69574,7 +69543,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 69,
+        "items": 62,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
