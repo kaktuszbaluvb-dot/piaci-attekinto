@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-17T05:50:54+01:00",
-    "generated_at_budapest": "2026. december 17., 05:50",
+    "generated_at": "2026-12-17T12:50:19+01:00",
+    "generated_at_budapest": "2026. december 17., 12:50",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-16",
     "price_period": "3y"
@@ -4860,10 +4860,10 @@
     "vix": {
       "status": "ok",
       "source": "Yahoo Finance (^VIX)",
-      "as_of": "2026-12-16",
-      "value": 23.77,
-      "change": -1.63,
-      "change_pct": -6.42,
+      "as_of": "2026-12-17",
+      "value": 22.13,
+      "change": -1.64,
+      "change_pct": -6.9,
       "history": [
         {
           "date": "2023-10-30",
@@ -8020,6 +8020,10 @@
         {
           "date": "2026-12-16",
           "value": 23.77
+        },
+        {
+          "date": "2026-12-17",
+          "value": 22.13
         }
       ]
     },
@@ -12758,20 +12762,24 @@
           "vix": 23.77,
           "vix9d": 23.25,
           "vix3m": 24.51
+        },
+        {
+          "date": "2026-12-17",
+          "vix": 22.13
         }
       ]
     },
     "fear_greed": {
       "status": "ok",
       "source": "CNN Fear & Greed",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "score": 22.6,
       "rating": "extreme fear",
       "rating_hu": "extrém félelem",
-      "previous_close": 22.1,
-      "previous_week": 27.9,
-      "previous_month": 31.1,
-      "previous_year": 46.4,
+      "previous_close": 22.6,
+      "previous_week": 24.5,
+      "previous_month": 26.0,
+      "previous_year": 37.7,
       "history": [
         {
           "date": "2023-11-01",
@@ -16692,17 +16700,22 @@
           "date": "2026-12-16",
           "score": 22.6,
           "rating": "extreme fear"
+        },
+        {
+          "date": "2026-12-17",
+          "score": 22.6,
+          "rating": "extreme fear"
         }
       ]
     },
     "aaii": {
-      "status": "stale",
+      "status": "ok",
       "source": "AAII Investor Sentiment Survey, nyilvános heti eredmények",
-      "as_of": "2026-12-09",
-      "bull": 41.5,
-      "neutral": 22.6,
-      "bear": 35.8,
-      "spread": 5.7,
+      "as_of": "2026-12-16",
+      "bull": 39.2,
+      "neutral": 20.6,
+      "bear": 40.2,
+      "spread": -1.0,
       "averages": {
         "bull": 37.5,
         "neutral": 31.0,
@@ -16778,10 +16791,16 @@
           "neutral": 22.6,
           "bear": 35.8,
           "spread": 5.7
+        },
+        {
+          "date": "2026-12-16",
+          "bull": 39.2,
+          "neutral": 20.6,
+          "bear": 40.2,
+          "spread": -1.0
         }
       ],
-      "note": "A teljes, 1987-ig visszanyúló sorozat csak AAII-tagoknak érhető el. Az oldal a nyilvánosan kiírt heteket gyűjti.",
-      "error": "HTTPSConnectionPool(host='www.aaii.com', port=443): Read timed out. (read timeout=40)"
+      "note": "A teljes, 1987-ig visszanyúló sorozat csak AAII-tagoknak érhető el. Az oldal a nyilvánosan kiírt heteket gyűjti."
     },
     "put_call": {
       "status": "ok",
@@ -39019,14 +39038,14 @@
       "unit": "",
       "group": "eu",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-16",
-      "price": 24823.37,
-      "change": -318.4,
-      "change_pct": -1.27,
-      "dma50": 25639.04,
-      "dma200": 25057.87,
-      "dist50_pct": -3.18,
-      "dist200_pct": -0.94,
+      "as_of": "2026-12-17",
+      "price": 25062.54,
+      "change": 239.17,
+      "change_pct": 0.96,
+      "dma50": 25644.15,
+      "dma200": 25066.14,
+      "dist50_pct": -2.27,
+      "dist200_pct": -0.01,
       "history": [
         {
           "date": "2023-10-30",
@@ -42211,6 +42230,10 @@
         {
           "date": "2026-12-16",
           "close": 24823.37
+        },
+        {
+          "date": "2026-12-17",
+          "close": 25062.54
         }
       ]
     },
@@ -42223,19 +42246,15 @@
       "unit": "HUF",
       "group": "eu",
       "source": "Budapesti Értéktőzsde",
-      "as_of": "2026-12-15",
-      "price": 141634.92,
-      "change": -1594.01,
-      "change_pct": -1.11,
-      "dma50": 143125.02,
-      "dma200": 139508.43,
-      "dist50_pct": -1.04,
-      "dist200_pct": 1.52,
+      "as_of": "2026-12-16",
+      "price": 142841.92,
+      "change": 1207.0,
+      "change_pct": 0.85,
+      "dma50": 143108.21,
+      "dma200": 139595.78,
+      "dist50_pct": -0.19,
+      "dist200_pct": 2.33,
       "history": [
-        {
-          "date": "2023-05-08",
-          "close": 46638.6
-        },
         {
           "date": "2023-05-09",
           "close": 46741.15
@@ -45831,6 +45850,10 @@
         {
           "date": "2026-12-15",
           "close": 141634.92
+        },
+        {
+          "date": "2026-12-16",
+          "close": 142841.92
         }
       ]
     }
@@ -56103,14 +56126,14 @@
       "unit": "index",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-16",
-      "price": 106.5,
-      "change": 0.78,
-      "change_pct": 0.74,
-      "dma50": 103.22,
-      "dma200": 100.63,
-      "dist50_pct": 3.17,
-      "dist200_pct": 5.83,
+      "as_of": "2026-12-17",
+      "price": 106.27,
+      "change": -0.35,
+      "change_pct": -0.33,
+      "dma50": 103.3,
+      "dma200": 100.67,
+      "dist50_pct": 2.87,
+      "dist200_pct": 5.56,
       "history": [
         {
           "date": "2023-11-01",
@@ -59282,7 +59305,11 @@
         },
         {
           "date": "2026-12-16",
-          "close": 106.5
+          "close": 106.62
+        },
+        {
+          "date": "2026-12-17",
+          "close": 106.27
         }
       ]
     },
@@ -59295,14 +59322,14 @@
       "unit": "USD/uncia",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-16",
-      "price": 3699.0,
-      "change": -39.1,
-      "change_pct": -1.05,
-      "dma50": 3912.42,
-      "dma200": 4325.85,
-      "dist50_pct": -5.45,
-      "dist200_pct": -14.49,
+      "as_of": "2026-12-17",
+      "price": 3696.3,
+      "change": 57.5,
+      "change_pct": 1.58,
+      "dma50": 3902.33,
+      "dma200": 4318.35,
+      "dist50_pct": -5.28,
+      "dist200_pct": -14.4,
       "history": [
         {
           "date": "2023-11-01",
@@ -62478,7 +62505,11 @@
         },
         {
           "date": "2026-12-16",
-          "close": 3699.0
+          "close": 3638.8
+        },
+        {
+          "date": "2026-12-17",
+          "close": 3696.3
         }
       ]
     },
@@ -62491,14 +62522,14 @@
       "unit": "USD/hordó",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-16",
-      "price": 79.92,
-      "change": 3.84,
-      "change_pct": 5.05,
-      "dma50": 89.63,
-      "dma200": 89.66,
-      "dist50_pct": -10.84,
-      "dist200_pct": -10.86,
+      "as_of": "2026-12-17",
+      "price": 79.91,
+      "change": 1.57,
+      "change_pct": 2.0,
+      "dma50": 89.43,
+      "dma200": 89.68,
+      "dist50_pct": -10.65,
+      "dist200_pct": -10.89,
       "history": [
         {
           "date": "2023-11-01",
@@ -65670,7 +65701,11 @@
         },
         {
           "date": "2026-12-16",
-          "close": 79.92
+          "close": 78.34
+        },
+        {
+          "date": "2026-12-17",
+          "close": 79.91
         }
       ]
     },
@@ -65684,13 +65719,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-17",
-      "price": 45031.0,
-      "change": 797.0,
-      "change_pct": 1.8,
-      "dma50": 62213.0,
-      "dma200": 69274.0,
-      "dist50_pct": -27.62,
-      "dist200_pct": -35.0,
+      "price": 45727.0,
+      "change": 1738.0,
+      "change_pct": 3.95,
+      "dma50": 61481.0,
+      "dma200": 69129.0,
+      "dist50_pct": -25.62,
+      "dist200_pct": -33.85,
       "history": [
         {
           "date": "2024-07-01",
@@ -69286,11 +69321,11 @@
         },
         {
           "date": "2026-12-16",
-          "close": 42751.0
+          "close": 43989.0
         },
         {
           "date": "2026-12-17",
-          "close": 45031.0
+          "close": 45727.0
         }
       ]
     }
@@ -69550,11 +69585,11 @@
           "name": "Everpure",
           "change_pct": 11.88,
           "headline": {
-            "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-            "source": "MarketWatch",
-            "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-            "published_at": "2026-12-16T22:41:00+01:00",
-            "published_budapest": "2026. december 16., 22:41"
+            "title": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
+            "published_at": "2026-12-16T09:42:13+01:00",
+            "published_budapest": "2026. december 16., 09:42"
           }
         },
         {
@@ -69650,7 +69685,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 80,
+        "items": 71,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
