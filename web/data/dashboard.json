@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-17T04:25:38+01:00",
-    "generated_at_budapest": "2026. december 17., 04:25",
+    "generated_at": "2026-12-17T05:50:54+01:00",
+    "generated_at_budapest": "2026. december 17., 05:50",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-16",
     "price_period": "3y"
@@ -1472,7 +1472,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.4,
-        "spx50": 34.9,
+        "spx50": 35.1,
         "ndx200": 62.5,
         "ndx50": 42.3
       },
@@ -16696,7 +16696,7 @@
       ]
     },
     "aaii": {
-      "status": "ok",
+      "status": "stale",
       "source": "AAII Investor Sentiment Survey, nyilvános heti eredmények",
       "as_of": "2026-12-09",
       "bull": 41.5,
@@ -16780,7 +16780,8 @@
           "spread": 5.7
         }
       ],
-      "note": "A teljes, 1987-ig visszanyúló sorozat csak AAII-tagoknak érhető el. Az oldal a nyilvánosan kiírt heteket gyűjti."
+      "note": "A teljes, 1987-ig visszanyúló sorozat csak AAII-tagoknak érhető el. Az oldal a nyilvánosan kiírt heteket gyűjti.",
+      "error": "HTTPSConnectionPool(host='www.aaii.com', port=443): Read timed out. (read timeout=40)"
     },
     "put_call": {
       "status": "ok",
@@ -56103,13 +56104,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-16",
-      "price": 106.48,
-      "change": 0.76,
-      "change_pct": 0.72,
+      "price": 106.5,
+      "change": 0.78,
+      "change_pct": 0.74,
       "dma50": 103.22,
       "dma200": 100.63,
-      "dist50_pct": 3.16,
-      "dist200_pct": 5.81,
+      "dist50_pct": 3.17,
+      "dist200_pct": 5.83,
       "history": [
         {
           "date": "2023-11-01",
@@ -59281,7 +59282,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 106.48
+          "close": 106.5
         }
       ]
     },
@@ -59295,13 +59296,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-16",
-      "price": 3697.8,
-      "change": -40.3,
-      "change_pct": -1.08,
-      "dma50": 3912.39,
-      "dma200": 4325.84,
-      "dist50_pct": -5.48,
-      "dist200_pct": -14.52,
+      "price": 3699.0,
+      "change": -39.1,
+      "change_pct": -1.05,
+      "dma50": 3912.42,
+      "dma200": 4325.85,
+      "dist50_pct": -5.45,
+      "dist200_pct": -14.49,
       "history": [
         {
           "date": "2023-11-01",
@@ -62477,7 +62478,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 3697.8
+          "close": 3699.0
         }
       ]
     },
@@ -62491,13 +62492,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-16",
-      "price": 79.82,
-      "change": 3.74,
-      "change_pct": 4.92,
+      "price": 79.92,
+      "change": 3.84,
+      "change_pct": 5.05,
       "dma50": 89.63,
       "dma200": 89.66,
-      "dist50_pct": -10.94,
-      "dist200_pct": -10.97,
+      "dist50_pct": -10.84,
+      "dist200_pct": -10.86,
       "history": [
         {
           "date": "2023-11-01",
@@ -65669,7 +65670,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 79.82
+          "close": 79.92
         }
       ]
     },
@@ -65683,13 +65684,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-17",
-      "price": 44791.0,
-      "change": 557.0,
-      "change_pct": 1.26,
-      "dma50": 62208.0,
-      "dma200": 69272.0,
-      "dist50_pct": -28.0,
-      "dist200_pct": -35.34,
+      "price": 45031.0,
+      "change": 797.0,
+      "change_pct": 1.8,
+      "dma50": 62213.0,
+      "dma200": 69274.0,
+      "dist50_pct": -27.62,
+      "dist200_pct": -35.0,
       "history": [
         {
           "date": "2024-07-01",
@@ -69289,7 +69290,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 44791.0
+          "close": 45031.0
         }
       ]
     }
@@ -69617,7 +69618,7 @@
         "id": "cnbc_economy",
         "name": "CNBC",
         "status": "ok",
-        "items": 5,
+        "items": 4,
         "error": null,
         "note": null
       },
