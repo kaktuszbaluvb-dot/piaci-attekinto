@@ -1,88 +1,94 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T05:55:00+01:00",
-  "headline": "Kedden mind a 11 S&P 500-szektor esett, és az S&P 500 meg a Dow áprilisi szint óta a legalacsonyabban zárt, mert a vártnál erősebb mag-termelői árindex tovább erősítette a 2027-es Fed-kamatemelésektől való félelmet; az Oracle 10%-os ugrása sem fordított a hangulaton.",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T05:58:00+01:00",
+  "headline": "Szerdán a chipszektor vezetésével megszakadt az amerikai indexek ötnapos esése: a Micron az Apple 8,5 milliárd dolláros megállapodására közel 8%-ot emelkedett, miközben az európai tőzsdék tovább estek, az olaj pedig 3%-kal drágult a Közel-Keleten ért tankertámadások után.",
   "items": [
     {
-      "title": "Áprilisi mélypont óta a legalacsonyabban zárt az S&P 500 és a Dow",
-      "summary": "Az S&P 500 1,30%-kal 6893,46 pontra, a Nasdaq Composite 0,87%-kal 23 106,43 pontra, a Dow Jones 786,04 ponttal (1,62%) 47 713,51 pontra esett, így a Dow és a Nasdaq idén már mínuszban van. Mind a 11 S&P 500-szektor gyengült, leginkább az energia (−2,4%) és az ipar (−1,8%).",
-      "impact": "negatív",
+      "title": "Technológiai papírok vezetésével erősödtek a fő amerikai indexek",
+      "summary": "Az S&P 500 1,17%-kal 6974,08 pontra, a Nasdaq Composite 1,48%-kal 23 448,50 pontra, a Dow Jones 202,91 ponttal (0,43%) 47 916,42 pontra emelkedett, ezzel a Dow megszakította ötnapos esését. A chipcégek vezettek: az AMD 9%-ot, a Qualcomm több mint 7%-ot erősödött, az Nvidia viszont még így is mintegy 34%-kal áll az év eleji szintje alatt.",
+      "impact": "pozitív",
       "tickers": [
         "SPY",
         "QQQ",
         "DIA",
-        "XLE",
-        "XLI"
+        "AMD",
+        "QCOM",
+        "NVDA"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
     },
     {
-      "title": "A vártnál jobban emelkedtek a maginfláció-jellegű termelői árak",
-      "summary": "Az amerikai termelői árindex (PPI) novemberben 0,1%-kal csökkent a benzin 15,6%-os esése miatt, ez megfelelt a várakozásnak, az élelmiszer és energia nélküli mag-PPI viszont 0,4%-kal nőtt a várt 0,2% helyett (éves alapon 4,9%). Az adat a Fed múlt heti 25 bázispontos emelése után tovább erősítette a több 2027-es kamatemeléstől való félelmet.",
-      "impact": "negatív",
-      "tickers": [
-        "SPY",
-        "TLT"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
-    },
-    {
-      "title": "Az Nvidia felfüggesztette több, exportszabályoknak megfelelő MI-chipje kínai szállítását",
-      "summary": "A Reuters forrásai szerint az Nvidia négy, Kínába legálisan eladható termék (köztük az L20, az RTX Pro 5000 és az RTX Pro 6000D) szállítását állította le, az ok és az időtartam nem ismert. A részvény kedden 3,5%-ot esett, így 50%-kal van a csúcsa alatt, zárás után pedig további 1,5%-ot veszített.",
-      "impact": "negatív",
-      "tickers": [
-        "NVDA",
-        "SMH"
-      ],
-      "source": "CNBC / Reuters",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
-    },
-    {
-      "title": "9,9%-ot ugrott az Oracle az erős negyedéves jelentés után",
-      "summary": "Az elemzők kedvezően fogadták az Oracle eredményeit és előrejelzését, a részvény 9,9%-kal emelkedett, bár idén még így is 44%-os mínuszban van. A le nem könyvelt szerződéses állomány (RPO) 664 milliárdról 638 milliárd dollárra csökkent, a szabad cash flow negatív, az adósság közel 135 milliárd dollár.",
+      "title": "8,5 milliárd dolláros memóriachip-megállapodást kötött az Apple a Micronnal",
+      "summary": "A Micron a virginiai Manassas üzemében gyárt LPDDR5X memóriát az Apple saját 5G-modemjeihez, a termelés 2028-ban indul, a bővítésre a Micron több mint 1 milliárd dollárt fordít. A Micron részvénye közel 8%-ot emelkedett, a cég csütörtökön zárás után teszi közzé első negyedéves (2027-es pénzügyi év) eredményét.",
       "impact": "pozitív",
       "tickers": [
-        "ORCL"
+        "MU",
+        "AAPL"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
     },
     {
-      "title": "Egy százalék feletti esés Európában, négyhavi mélyponton az olaj",
-      "summary": "A STOXX 600 1,2%-kal 634,71 pontra esett, a bankszektor 2,6%-ot veszített, a német ZEW-hangulatindex a vártnál jobban, 24,0 pontra romlott. A Brent 1,90%-kal 83,17 dollárra esett hordónként, ez augusztus 6. óta a legalacsonyabb elszámolóár.",
+      "title": "Stagnált a novemberi kiskereskedelmi forgalom, lassult az üzleti aktivitás",
+      "summary": "Az amerikai kiskereskedelmi forgalom novemberben nem változott (748,7 milliárd dollár), mert a benzinkutak forgalma 5,3%-kal esett az alacsonyabb üzemanyagárak miatt, más kategóriákban viszont nőtt a költés. Az S&P Global decemberi előzetes kompozit beszerzésimenedzser-indexe 53,7-ről 51,3-ra, kilenchavi mélypontra csökkent, a feldolgozóipari kibocsátás 49,2-vel zsugorodást jelez.",
+      "impact": "semleges",
+      "tickers": [
+        "SPY",
+        "XRT"
+      ],
+      "source": "AP",
+      "url": "https://apnews.com/article/retail-sales-economy-inflation-0af8eb936993c334f83d380ce24efb1c"
+    },
+    {
+      "title": "3%-kal drágult az olaj tankertámadások és meglepő készletcsökkenés után",
+      "summary": "A Brent 3,6%-kal 86,18 dolláron, a WTI mintegy 3%-kal 78,34 dolláron zárt, miután kedden négyhavi mélypontra estek. Az emelkedést az Öböl-térségben ért tankertámadások és az amerikai nyersolajkészletek váratlan, 1,43 millió hordós csökkenése (API-adat) okozta, de az IEA 2027-re napi 2,5 millió hordós kínálati többletet vár.",
+      "impact": "semleges",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOM",
+        "CVX"
+      ],
+      "source": "CNBC / Reuters",
+      "url": "https://www.cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html"
+    },
+    {
+      "title": "Ötödik napja esnek az európai tőzsdék az EKB-döntés előtt",
+      "summary": "A Stoxx Europe 600 0,9%-kal 629,03 pontra, a német DAX 1,27%-kal 24 823,37 pontra esett, ez sorozatban az ötödik csökkenő nap volt. A befektetők a csütörtöki EKB-kamatdöntésre figyelnek, miközben az erős dollár mellett az euró 21 havi mélypont közelében jár.",
       "impact": "negatív",
       "tickers": [
-        "^STOXX",
-        "EXSA.DE",
-        "BZ=F",
-        "CL=F"
+        "VGK",
+        "EWG"
       ],
-      "source": "Reuters",
-      "url": "https://www.investing.com/news/stock-market-news/european-shares-open-lower-as-tech-banks-weigh-5086689"
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/data-news/european-stocks-continue-losing-streak-decline-for-fifth-session-af717fde-46c25be79728"
     }
   ],
   "opinion": {
-    "text": "A Nasdaq Composite kedden 23 106 ponton zárt, a 9 és a 20 napos EMA alatt, és 8,4%-kal az 50 napos átlaga alatt is, így a szabályrendszerem szerint ezen a héten nem nyitok új swing pozíciót, kint maradok. A kép széles körben gyenge: a kereskedési pontszám 23/100, a Nasdaq-100 papírjainak csak 30,7%-a van az 50 napos átlaga felett, a VIX 25,4, a Fear & Greed 22,1 (extrém félelem), a bóvlikötvény-felár pedig 20 nap alatt 0,51 százalékponttal nőtt. A vártnál erősebb mag-PPI tovább táplálja a Fed-emelések félelmét, ezért az egyedi hírekre jött ugrásokat, mint az Oracle 10%-a, nem tekintem trendfordulónak. Akkor gondolnám újra, ha a Nasdaq visszaszerezné az 50 napos átlagát (most 25 219,5), és a szélesség is érdemben javulna; addig a 9 vagy 20 napos EMA fölötti zárás csak jelzés, nem belépési ok. Addig figyelőlistát építek azokból a papírokból, amelyek ebben a gyengeségben is relatív erőt mutatnak.",
+    "text": "A Nasdaq Composite szerdán 1,48%-kal 23 448,5 pontra emelkedett, de még mindig a 9 napos (23 624) és a 20 napos EMA (24 003) alatt, az 50 napos átlagától (25 136) pedig 6,7%-kal elmarad, így a szabályrendszerem szerint ezen a héten nem nyitok új swing pozíciót, kint maradok. A háttér továbbra is gyenge: a kereskedési pontszám 25/100, a Nasdaq-100 papírjainak csak 25,7%-a, az S&P 500-nak 29,2%-a van az 50 napos átlaga felett, a VIX 23,8, a Fear & Greed 22,6, a bóvlikötvény-felár pedig 20 nap alatt 0,48 százalékponttal nőtt. A chipszektor szerdai ugrását, a Micron Apple-megállapodását és a Jabil 21%-os, jelentésre jött emelkedését egynapos visszapattanásnak tekintem, amíg a trend és a szélesség nem fordul. Akkor gondolnám újra, ha a Nasdaq a 9 és 20 napos EMA fölé zárna, és utána az 50 napos átlagot is visszaszerezné, javuló szélesség mellett; addig legfeljebb figyelőlistát építek. A Micron csütörtöki gyorsjelentése és az EKB döntése a következő napok fő kockázati eseményei.",
     "watchlist": [
       {
-        "ticker": "ORCL",
-        "note": "Erős negyedéves jelentésre 9,9%-ot ugrott, hírkatalizátoros relatív erő."
+        "ticker": "JBL",
+        "note": "Várakozást meghaladó negyedéves eredmény és emelt éves előrejelzés után 20,99%-ot ugrott, az S&P 500 legjobbja volt szerdán."
       },
       {
-        "ticker": "DDOG",
-        "note": "Hétfőn 6,44%-kal az S&P 500 és a Nasdaq-100 egyik legjobban emelkedő papírja volt."
+        "ticker": "MU",
+        "note": "Az Apple 8,5 milliárd dolláros megállapodására közel 8%-ot emelkedett, csütörtökön zárás után jelent."
+      },
+      {
+        "ticker": "CIEN",
+        "note": "Szerdán 13,68%-kal az S&P 500 és a Nasdaq-100 egyik legjobban emelkedő papírja volt."
+      },
+      {
+        "ticker": "AMD",
+        "note": "9%-kal a chipszektor szerdai rallijának egyik vezetője."
       },
       {
         "ticker": "XLC",
-        "note": "Az elmúlt héten a legkevésbé esett szektor-ETF (−0,96%)."
-      },
-      {
-        "ticker": "NVDA",
-        "note": "A kínai szállítások leállítása és a vizsgálatok miatt 50%-kal a csúcsa alatt, a hírek irányt adhatnak az egész chipszektornak."
+        "note": "A havi teljesítményben (+1,85%) az SPY-t 7,8 százalékponttal megelőző vezető szektor-ETF."
       }
     ],
-    "updated_at": "2026-12-16T05:55:00+01:00"
+    "updated_at": "2026-12-17T05:58:00+01:00"
   }
 }
