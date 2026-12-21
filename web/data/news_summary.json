@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-19T05:45:00+01:00",
-  "headline": "Pénteken zsinórban harmadik napja emelkedtek az amerikai tőzsdék, a Nasdaq közel 2%-kal erősödve 2025 áprilisa óta a legjobb háromnapos sorozatát zárta, miközben a New York-i Fed elnöke további kamatemeléseket vetített előre, a Micron pedig több mint 6%-ot esett az óvatos előrejelzésére.",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T05:52:00+01:00",
+  "headline": "Enyhe pluszban indultak a határidős amerikai indexek és erősödött Ázsia a karácsonyi hét elején, miközben a 90 dollár fölé kúszó Brent olaj, az Nvidia-ügyfél Megaspeed körüli szingapúri vizsgálat és a szerdai PCE inflációs adat előtti 83%-os januári Fed-kamatemelési árazás tartja óvatosságban a piacot.",
   "items": [
     {
-      "title": "Háromnapos rali zárta a hetet a Wall Streeten, a Nasdaq közel 2%-ot ugrott",
-      "summary": "Az S&P 500 1,46%-kal 7301,33 pontra, a Nasdaq Composite 1,92%-kal 24 888,18 pontra, a Dow Jones 600,84 ponttal (1,23%) 49 574,63 pontra emelkedett pénteken, mindhárom fő index nyereséggel zárta a hetet (S&P 500 +3,3%, Nasdaq +5,5%, Dow +1,2%). A keddi mélypont óta az S&P 500 5,9%-ot, a Nasdaq 7,7%-ot erősödött, ami 2025 áprilisa óta a legjobb háromnapos teljesítményük, ugyanakkor a Nasdaq még mindig mintegy 10%-kal áll történelmi csúcsa alatt.",
+      "title": "Enyhe pluszban nyitottak az amerikai határidős indexek és erősödött Ázsia a karácsonyi hét elején",
+      "summary": "Vasárnap este és hétfő hajnalban az S&P 500 határidős indexe 0,1%-kal, a Nasdaq-100 futures 0,2%-kal, a Dow futures pedig 44 ponttal (+0,1%) emelkedett a karácsony miatt lerövidített kereskedési hét előtt, miközben Európában az EUROSTOXX 50 futures 0,1%-ot gyengült, a DAX futures pedig érdemben nem mozdult. Ázsiában a japán Nikkei 225 (+0,83%), a hongkongi Hang Seng (+0,93%), az ausztrál ASX 200 (+0,85%) és a dél-koreai Kospi (+0,4%) is nyereséggel indította a hetet.",
       "impact": "pozitív",
       "tickers": [
         "SPY",
@@ -13,81 +13,78 @@
         "DIA"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
     },
     {
-      "title": "A New York-i Fed elnöke szerint az MI-vezérelt infláció további kamatemelést igényelhet",
-      "summary": "John Williams, a New York-i Fed elnöke a CNBC-nek azt mondta, a mesterséges intelligenciához kapcsolódó beruházások és kiadások tartós keresleti nyomást és inflációt okoznak, ami „valamivel magasabb kamatszintet” tehet szükségessé. A Fed múlt heti, 25 bázispontos emelése után a piacok a CME FedWatch adatai szerint 85%-os valószínűséggel áraznak újabb januári kamatemelést, miközben a 10 éves amerikai államkötvényhozam 4,99%-on áll.",
+      "title": "Újabb közel-keleti támadások miatt 90 dollár fölé emelkedett a Brent olaj ára",
+      "summary": "Hétfő kora reggel a Brent nyersolaj határidős jegyzése 0,53%-kal (48 centtel) 90,50 dollárra, a februári WTI pedig 0,62%-kal (50 centtel) 81,19 dollárra erősödött, miután az iráni tankertámadások és a jemeni húszik dél-szaúd-arábiai energetikai célpontok — köztük a napi 400 ezer hordós dzsázáni finomító — elleni akciói növelték az ellátási zavarok kockázatát. A múlt héten a Brent 6%-ot, a WTI több mint 5%-ot ugrott, a Goldman Sachs pedig arra figyelmeztetett, hogy a megemelkedett tengeri szállítási költségek a konfliktus rendeződéséig fennmaradhatnak.",
       "impact": "negatív",
       "tickers": [
-        "SPY",
-        "TLT"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-    },
-    {
-      "title": "A Micron több mint 6%-ot esett, magával húzva a memóriachip-részvényeket",
-      "summary": "Bár a Micron az üzleti első negyedévben felülmúlta az elemzői várakozásokat, a folyó negyedévre adott árbevétel-előrejelzése csak szűken haladta meg a konszenzust, amire a részvény több mint 6%-kal esett pénteken. A memóriachip-szektort követő DRAM ETF több mint 5%-ot veszített, és a szektor többi szereplője (Western Digital, Seagate, Sandisk) is gyengült.",
-      "impact": "negatív",
-      "tickers": [
-        "MU",
-        "WDC",
-        "STX"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
-    },
-    {
-      "title": "Kiberbiztonsági és vendéglátóipari papírok vezették a pénteki nyerteseket",
-      "summary": "A fokozódó kibertámadások és a posztkvantum titkosítási törekvések nyomán a kiberbiztonsági részvények nagyot ugrottak: a CrowdStrike és a Zscaler közel 6%-kal, a Palo Alto Networks több mint 4%-kal zárt feljebb, az IHAK ETF pedig 5%-ot erősödött. Gyorsjelentések után a Carnival mintegy 7%-ot emelkedett (24 centes tisztított EPS a várt 22 centtel szemben és 33%-os osztalékemelés), a Darden Restaurants pedig mintegy 6%-ot ugrott az Olive Garden vártnál erősebb forgalmára és az Uberrel kötött partnerségre.",
-      "impact": "pozitív",
-      "tickers": [
-        "CRWD",
-        "ZS",
-        "PANW",
-        "CCL",
-        "DRI"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
-    },
-    {
-      "title": "Több mint 1%-kal emelkedtek az európai tőzsdék az EKB kamatemelése után",
-      "summary": "A páneurópai STOXX 600 index 1,1%-kal 643,73 pontra emelkedett pénteken, pozitívban zárva a hetet, miután a befektetők megemésztették az EKB csütörtöki, 25 bázispontos kamatemelését és a megemelt 2027-es inflációs előrejelzést. Az emelkedést a technológiai (+1,9%), az energiaszektor (+1,7%, az 5%-os heti olajdrágulás mellett) és a bankrészvények (+1,3%) vezették, miközben a francia jegybank visszavágta növekedési kilátásait.",
-      "impact": "pozitív",
-      "tickers": [
-        "VGK",
+        "USO",
         "XLE"
       ],
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/oil-price-today-wti-brent-hormuz.html"
+    },
+    {
+      "title": "A szerdai PCE inflációs adat és a 83%-os januári Fed-kamatemelési árazás feszültségben tartja a piacokat",
+      "summary": "A 10 éves amerikai államkötvényhozam 4,987%-on, a 2 éves 4,826%-on tartózkodik hétfő hajnalban, miközben a CME FedWatch adatai szerint a piac 83%-os valószínűséggel áraz újabb 25 bázispontos januári Fed-kamatemelést. A hét kulcseseménye a szerdai novemberi PCE inflációs adat: az elemzői konszenzus szerint a mag-PCE havi 0,2%-kal nőhet, ami az éves ütemet 3,4%-ra tolhatja, tovább távolodva a Fed 2%-os céljától.",
+      "impact": "negatív",
+      "tickers": [
+        "TLT",
+        "SPY",
+        "QQQ"
+      ],
       "source": "Reuters",
-      "url": "https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445"
+      "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374"
+    },
+    {
+      "title": "Szingapúri eljárás és amerikai exportkorlátozási tervek növelik a nyomást az Nvidia-ökoszisztémán",
+      "summary": "Szingapúr főügyészsége jogalapot talált arra, hogy további lépéseket tegyen az Nvidia egyik felhőszolgáltató ügyfele, a Megaspeed ellen, amelyet amerikai ügyészek fejlett MI-chipek Kínába irányításával gyanúsítanak, miután az amerikai Kereskedelmi Minisztérium napokkal korábban a cég indonéz egységét is feketelistára tette. Ezzel párhuzamosan az amerikai Képviselőház új, a kínai technológiai hozzáférést tovább szigorító exportkontroll-jogszabályt vesz napirendre, ami az MI- és félvezetőszektor kilátásaira is kockázatot jelent.",
+      "impact": "negatív",
+      "tickers": [
+        "NVDA",
+        "SMH"
+      ],
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Kisebb dollárgyengülés mellett emelkedett az arany, miközben a devizapiac az ünnepi szünetre készül",
+      "summary": "Az azonnali aranyár 0,5%-kal 3673,54 dollár/unciára erősödött hétfő hajnalban a múlt heti közel 2%-os esés után, miután a dollár kissé visszahúzódott nyolc hete tartó erősödéséből (az EUR/USD 0,1%-kal 1,0671-re kapaszkodott 21 havi mélypontjáról, az USD/JPY 161,70-nél járt a Bank of Japan múlt heti kamatemelése után). Bár a dollár enyhülése támaszt ad a nemesfémeknek, a Fed kamatemelési kilátásai továbbra is korlátozzák az arany tartósabb felértékelődését.",
+      "impact": "semleges",
+      "tickers": [
+        "GLD",
+        "UUP"
+      ],
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html"
     }
   ],
   "opinion": {
-    "text": "A Nasdaq Composite pénteken 1,92%-kal 24 888 pontra erősödött, ezzel már mind a 9 napos (24 004), mind a 20 napos EMA (24 123) felett zár, de még 0,56%-kal az 50 napos mozgóátlag (25 028) alatt maradt, így a szabályrendszerem szerint egyelőre továbbra is kint maradok és nem nyitok új swing pozíciót. A felszín alatt ugyanakkor látható a javulás: a VIX 17,39-re esett vissza normál kontangó szerkezet mellett, a Fear & Greed index 40,4-re kapaszkodott, és a kereskedési pontszám nyers értéke már 57, csupán az 50 napos átlag alatti kapu tartja 39/100-on. A piaci szélesség viszont még nem győzött meg teljesen (az S&P 500 papírjainak 36,4%-a, a Nasdaq-100-nak 40,6%-a jár az 50 napos átlaga felett), ráadásul John Williams héja kamatüzenete és a 4,99%-os tízéves hozam is óvatosságra int. Jövő héten akkor váltanék aktívabb módba és kezdenék fokozatosan, fél- vagy kisebb pozíciómérettel beszállni, ha a Nasdaq tartósan az 50 napos átlag (25 028) fölé zárna javuló szélesség mellett, és a piac a karácsony előtti PCE inflációs adatot is esés nélkül megemésztené. Addig szigorúan figyelőlistát építek a relatív erőt mutató technológiai és kiberbiztonsági vezetők köréből, miközben a Micron gyenge előrejelzése miatt a memóriachip-szektortól távol maradok.",
+    "text": "A karácsony miatt lerövidített héten egyelőre továbbra is partvonalon maradok és nem nyitok új long swing pozíciókat, mert bár a Nasdaq Composite (24 888 pont) már a 9 napos (24 004) és a 20 napos EMA (24 123) fölé kapaszkodott, még 0,56%-kal az 50 napos mozgóátlag (25 028) alatt áll, ami a szabályrendszeremben zárva tartja a beszállási kaput (kereskedési pontszám: 39/100, nyers érték: 59). A háttérmutatók ugyanakkor érdemben javultak: a VIX 17,39-re nyugodott normál kontangó mellett (VIX3M: 20,29), a hitelfelár 3,71%-on stabil, a Fear & Greed 40,4-re kúszott fel, és a piaci szélesség is erősödött (az S&P 500 részvényeinek 43,1%-a, a Nasdaq-100-nak 48,5%-a áll az 50 napos átlaga felett). Ennek ellenére a 4,99% körüli tízéves amerikai hozam, a szerdai PCE inflációs adat előtti 83%-os januári Fed-kamatemelési árazás, a 90 dollár fölé emelkedő Brent olaj és az Nvidia-ügyfél Megaspeed körüli exportkontroll-hírek miatt a félvezetőszektorban továbbra is magas a visszaesés kockázata. Akkor változtatnék a véleményemen és kezdenék óvatosan, legfeljebb fél pozíciómérettel beszállni az ünnepi héten, ha a Nasdaq záróáron áttörné és megtartaná az 50 napos SMA-t (25 028) úgy, hogy a piac a szerdai PCE adatot is esés nélkül emészti meg. Addig csak szűk figyelőlistát tartok fenn a relatív erőt mutató technológiai és kommunikációs vezetők, valamint a magas olajár által támogatott energiaszektor köréből, miközben az ünnepi alacsonyabb forgalomban kerülöm a kapkodást.",
     "watchlist": [
       {
-        "ticker": "CRWD",
-        "note": "Pénteken közel 6%-ot emelkedett a kiberbiztonsági szektor élén a fokozódó kibertámadások és a posztkvantum titkosítási igények közepette."
-      },
-      {
-        "ticker": "ZS",
-        "note": "Közel 6%-os pénteki emelkedéssel a kiberbiztonsági rali egyik vezető szereplője volt."
-      },
-      {
         "ticker": "XLK",
-        "note": "Heti 7,32%-os emelkedéssel a legerősebb vezető szektor-ETF, amely 5,1 százalékponttal felülteljesítette az SPY-t."
+        "note": "Heti 7,82%-os emelkedéssel (4,35 százalékponttal az SPY felett) egyértelműen a legerősebb vezető szektor-ETF."
+      },
+      {
+        "ticker": "XLE",
+        "note": "Év eleje óta +36,97%-kal kiemelkedő szektor, amelyet hétfőn a 90,50 dollár fölé emelkedő Brent olajár is támogat."
+      },
+      {
+        "ticker": "APP",
+        "note": "Pénteken 9,25%-os ugrással az S&P 500 és Nasdaq-100 univerzum legerősebb emelkedője volt."
+      },
+      {
+        "ticker": "RDDT",
+        "note": "Pénteken 7,27%-ot erősödött a havi szinten is vezető kommunikációs szektor (XLC: +7,97% 1 hónap alatt) egyik lendületes szereplőjeként."
       },
       {
         "ticker": "CCL",
-        "note": "A vártnál jobb negyedik negyedéves tisztított eredmény (0,24 USD/részvény) és a 33%-os osztalékemelés után mintegy 7%-ot ugrott."
-      },
-      {
-        "ticker": "DRI",
-        "note": "Az Olive Garden várakozást meghaladó (+3,7%) összehasonlítható forgalma és az Uberrel kötött kizárólagos partnerség mintegy 6%-os emelkedést hozott."
+        "note": "Pénteken 6,51%-kal zárt feljebb az S&P 500 élmezőnyében, erős gyorsjelentése és osztalékemelése után."
       }
     ],
-    "updated_at": "2026-12-19T05:45:00+01:00"
+    "updated_at": "2026-12-21T05:52:00+01:00"
   }
 }
