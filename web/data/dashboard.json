@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-22T05:52:35+01:00",
-    "generated_at_budapest": "2026. december 22., 05:52",
+    "generated_at": "2026-12-22T13:53:03+01:00",
+    "generated_at_budapest": "2026. december 22., 13:53",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-21",
     "price_period": "3y"
@@ -12,7 +12,7 @@
     "source": "Saját számítás: Nasdaq Composite, szélesség, VIX, bóvli felár, CNN Fear & Greed",
     "as_of": "2026-12-21",
     "score": 61,
-    "score_exact": 60.6,
+    "score_exact": 60.7,
     "gate": {
       "applied": true,
       "cap": null,
@@ -113,11 +113,11 @@
       {
         "id": "sentiment",
         "available": true,
-        "score": 50.1,
+        "score": 51.0,
         "reason": null,
-        "detail": "Fear & Greed 40,1: alap 30 + 0,5 × az index → 50,1.",
+        "detail": "Fear & Greed 41,9: alap 30 + 0,5 × az index → 51.",
         "inputs": {
-          "fear_greed": 40.1
+          "fear_greed": 41.9
         },
         "label": "Hangulat",
         "weight": 10,
@@ -316,7 +316,7 @@
         "breadth": 68.2,
         "volatility": 77.4,
         "credit": 65.2,
-        "sentiment": 40.5
+        "sentiment": 44.9
       },
       {
         "date": "2026-10-27",
@@ -325,7 +325,7 @@
         "breadth": 69.1,
         "volatility": 83.2,
         "credit": 73.8,
-        "sentiment": 45.6
+        "sentiment": 46.5
       },
       {
         "date": "2026-10-28",
@@ -334,7 +334,7 @@
         "breadth": 69.2,
         "volatility": 87.3,
         "credit": 77.5,
-        "sentiment": 47.1
+        "sentiment": 47.2
       },
       {
         "date": "2026-10-29",
@@ -343,7 +343,7 @@
         "breadth": 73.5,
         "volatility": 85.3,
         "credit": 76.1,
-        "sentiment": 45.2
+        "sentiment": 45.4
       },
       {
         "date": "2026-10-30",
@@ -352,7 +352,7 @@
         "breadth": 65.4,
         "volatility": 70.5,
         "credit": 61.1,
-        "sentiment": 43.9
+        "sentiment": 43.2
       },
       {
         "date": "2026-11-02",
@@ -361,7 +361,7 @@
         "breadth": 70.0,
         "volatility": 59.0,
         "credit": 62.4,
-        "sentiment": 39.8
+        "sentiment": 39.7
       },
       {
         "date": "2026-11-03",
@@ -379,7 +379,7 @@
         "breadth": 76.3,
         "volatility": 89.3,
         "credit": 67.0,
-        "sentiment": 47.2
+        "sentiment": 47.1
       },
       {
         "date": "2026-11-05",
@@ -415,7 +415,7 @@
         "breadth": 72.2,
         "volatility": 70.3,
         "credit": 70.8,
-        "sentiment": 48.8
+        "sentiment": 48.7
       },
       {
         "date": "2026-11-11",
@@ -433,7 +433,7 @@
         "breadth": 74.9,
         "volatility": 75.3,
         "credit": 78.8,
-        "sentiment": 50.3
+        "sentiment": 50.2
       },
       {
         "date": "2026-11-13",
@@ -532,7 +532,7 @@
         "breadth": 64.3,
         "volatility": 53.6,
         "credit": 66.0,
-        "sentiment": 45.1
+        "sentiment": 45.0
       },
       {
         "date": "2026-12-01",
@@ -541,7 +541,7 @@
         "breadth": 65.1,
         "volatility": 71.6,
         "credit": 69.5,
-        "sentiment": 46.2
+        "sentiment": 46.3
       },
       {
         "date": "2026-12-02",
@@ -613,7 +613,7 @@
         "breadth": 46.0,
         "volatility": 45.0,
         "credit": 50.4,
-        "sentiment": 44.0
+        "sentiment": 43.9
       },
       {
         "date": "2026-12-14",
@@ -640,7 +640,7 @@
         "breadth": 33.5,
         "volatility": 41.5,
         "credit": 52.5,
-        "sentiment": 44.2
+        "sentiment": 44.1
       },
       {
         "date": "2026-12-17",
@@ -667,7 +667,7 @@
         "breadth": 52.3,
         "volatility": 86.7,
         "credit": 76.6,
-        "sentiment": 50.1
+        "sentiment": 51.0
       }
     ]
   },
@@ -4881,10 +4881,10 @@
     "vix": {
       "status": "ok",
       "source": "Yahoo Finance (^VIX)",
-      "as_of": "2026-12-21",
-      "value": 17.0,
-      "change": -0.39,
-      "change_pct": -2.24,
+      "as_of": "2026-12-22",
+      "value": 17.68,
+      "change": 0.68,
+      "change_pct": 4.0,
       "history": [
         {
           "date": "2023-10-30",
@@ -8053,6 +8053,10 @@
         {
           "date": "2026-12-21",
           "value": 17.0
+        },
+        {
+          "date": "2026-12-22",
+          "value": 17.68
         }
       ]
     },
@@ -12809,20 +12813,24 @@
           "vix": 17.0,
           "vix9d": 14.83,
           "vix3m": 19.89
+        },
+        {
+          "date": "2026-12-22",
+          "vix": 17.68
         }
       ]
     },
     "fear_greed": {
       "status": "ok",
       "source": "CNN Fear & Greed",
-      "as_of": "2026-12-21",
-      "score": 40.1,
+      "as_of": "2026-12-22",
+      "score": 42.1,
       "rating": "fear",
       "rating_hu": "félelem",
-      "previous_close": 38.6,
-      "previous_week": 25.8,
+      "previous_close": 40.1,
+      "previous_week": 24.0,
       "previous_month": 18.6,
-      "previous_year": 44.2,
+      "previous_year": 54.9,
       "history": [
         {
           "date": "2023-11-01",
@@ -16556,32 +16564,32 @@
         },
         {
           "date": "2026-10-26",
-          "score": 21.0,
-          "rating": "extreme fear"
+          "score": 29.8,
+          "rating": "fear"
         },
         {
           "date": "2026-10-27",
-          "score": 31.2,
+          "score": 32.9,
           "rating": "fear"
         },
         {
           "date": "2026-10-28",
-          "score": 34.1,
+          "score": 34.4,
           "rating": "fear"
         },
         {
           "date": "2026-10-29",
-          "score": 30.3,
+          "score": 30.8,
           "rating": "fear"
         },
         {
           "date": "2026-10-30",
-          "score": 27.7,
+          "score": 26.3,
           "rating": "fear"
         },
         {
           "date": "2026-11-02",
-          "score": 19.5,
+          "score": 19.4,
           "rating": "extreme fear"
         },
         {
@@ -16591,7 +16599,7 @@
         },
         {
           "date": "2026-11-04",
-          "score": 34.3,
+          "score": 34.2,
           "rating": "fear"
         },
         {
@@ -16606,22 +16614,22 @@
         },
         {
           "date": "2026-11-09",
-          "score": 31.6,
+          "score": 31.5,
           "rating": "fear"
         },
         {
           "date": "2026-11-10",
-          "score": 37.5,
+          "score": 37.4,
           "rating": "fear"
         },
         {
           "date": "2026-11-11",
-          "score": 36.0,
+          "score": 35.9,
           "rating": "fear"
         },
         {
           "date": "2026-11-12",
-          "score": 40.5,
+          "score": 40.3,
           "rating": "fear"
         },
         {
@@ -16641,12 +16649,12 @@
         },
         {
           "date": "2026-11-18",
-          "score": 30.0,
+          "score": 29.9,
           "rating": "fear"
         },
         {
           "date": "2026-11-19",
-          "score": 16.0,
+          "score": 15.9,
           "rating": "extreme fear"
         },
         {
@@ -16681,12 +16689,12 @@
         },
         {
           "date": "2026-11-30",
-          "score": 30.1,
+          "score": 30.0,
           "rating": "fear"
         },
         {
           "date": "2026-12-01",
-          "score": 32.4,
+          "score": 32.5,
           "rating": "fear"
         },
         {
@@ -16696,7 +16704,7 @@
         },
         {
           "date": "2026-12-03",
-          "score": 42.0,
+          "score": 41.9,
           "rating": "fear"
         },
         {
@@ -16706,7 +16714,7 @@
         },
         {
           "date": "2026-12-07",
-          "score": 31.4,
+          "score": 31.3,
           "rating": "fear"
         },
         {
@@ -16721,12 +16729,12 @@
         },
         {
           "date": "2026-12-10",
-          "score": 24.6,
+          "score": 24.5,
           "rating": "extreme fear"
         },
         {
           "date": "2026-12-11",
-          "score": 27.9,
+          "score": 27.8,
           "rating": "fear"
         },
         {
@@ -16741,7 +16749,7 @@
         },
         {
           "date": "2026-12-16",
-          "score": 28.3,
+          "score": 28.2,
           "rating": "fear"
         },
         {
@@ -16756,7 +16764,12 @@
         },
         {
           "date": "2026-12-21",
-          "score": 40.1,
+          "score": 41.9,
+          "rating": "fear"
+        },
+        {
+          "date": "2026-12-22",
+          "score": 42.1,
           "rating": "fear"
         }
       ]
@@ -16858,8 +16871,8 @@
     "put_call": {
       "status": "ok",
       "source": "CNN Fear & Greed put/call komponens (CBOE részvényopció, 5 napos átlag)",
-      "as_of": "2026-12-21",
-      "value": 0.804,
+      "as_of": "2026-12-22",
+      "value": 0.799,
       "history": [
         {
           "date": "2023-11-01",
@@ -19847,23 +19860,23 @@
         },
         {
           "date": "2026-10-26",
-          "value": 0.795
+          "value": 0.782
         },
         {
           "date": "2026-10-27",
-          "value": 0.788
+          "value": 0.775
         },
         {
           "date": "2026-10-28",
-          "value": 0.794
+          "value": 0.781
         },
         {
           "date": "2026-10-29",
-          "value": 0.786
+          "value": 0.773
         },
         {
           "date": "2026-10-30",
-          "value": 0.794
+          "value": 0.781
         },
         {
           "date": "2026-11-02",
@@ -19923,7 +19936,7 @@
         },
         {
           "date": "2026-11-20",
-          "value": 0.946
+          "value": 0.945
         },
         {
           "date": "2026-11-23",
@@ -20004,6 +20017,10 @@
         {
           "date": "2026-12-21",
           "value": 0.804
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0.799
         }
       ]
     },
@@ -39175,14 +39192,14 @@
       "unit": "",
       "group": "eu",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-21",
-      "price": 25786.97,
-      "change": 322.09,
-      "change_pct": 1.26,
-      "dma50": 25664.14,
-      "dma200": 25084.92,
-      "dist50_pct": 0.48,
-      "dist200_pct": 2.8,
+      "as_of": "2026-12-22",
+      "price": 25933.13,
+      "change": 146.16,
+      "change_pct": 0.57,
+      "dma50": 25677.61,
+      "dma200": 25096.64,
+      "dist50_pct": 1.0,
+      "dist200_pct": 3.33,
       "history": [
         {
           "date": "2023-10-30",
@@ -42379,6 +42396,10 @@
         {
           "date": "2026-12-21",
           "close": 25786.97
+        },
+        {
+          "date": "2026-12-22",
+          "close": 25933.13
         }
       ]
     },
@@ -42391,19 +42412,15 @@
       "unit": "HUF",
       "group": "eu",
       "source": "Budapesti Értéktőzsde",
-      "as_of": "2026-12-18",
-      "price": 145478.48,
-      "change": 93.31,
-      "change_pct": 0.06,
-      "dma50": 143356.01,
-      "dma200": 139827.29,
-      "dist50_pct": 1.48,
-      "dist200_pct": 4.04,
+      "as_of": "2026-12-21",
+      "price": 144757.94,
+      "change": -720.54,
+      "change_pct": -0.5,
+      "dma50": 143417.74,
+      "dma200": 139925.3,
+      "dist50_pct": 0.93,
+      "dist200_pct": 3.45,
       "history": [
-        {
-          "date": "2023-05-11",
-          "close": 46073.98
-        },
         {
           "date": "2023-05-12",
           "close": 46044.03
@@ -45999,6 +46016,10 @@
         {
           "date": "2026-12-18",
           "close": 145478.48
+        },
+        {
+          "date": "2026-12-21",
+          "close": 144757.94
         }
       ]
     }
@@ -56295,14 +56316,14 @@
       "unit": "index",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-21",
-      "price": 106.24,
-      "change": -0.05,
-      "change_pct": -0.05,
-      "dma50": 103.46,
-      "dma200": 100.74,
-      "dist50_pct": 2.68,
-      "dist200_pct": 5.46,
+      "as_of": "2026-12-22",
+      "price": 106.18,
+      "change": 0.02,
+      "change_pct": 0.02,
+      "dma50": 103.53,
+      "dma200": 100.77,
+      "dist50_pct": 2.55,
+      "dist200_pct": 5.36,
       "history": [
         {
           "date": "2023-11-01",
@@ -59490,7 +59511,11 @@
         },
         {
           "date": "2026-12-21",
-          "close": 106.24
+          "close": 106.16
+        },
+        {
+          "date": "2026-12-22",
+          "close": 106.18
         }
       ]
     },
@@ -59503,14 +59528,14 @@
       "unit": "USD/uncia",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-21",
-      "price": 3617.2,
-      "change": -60.7,
-      "change_pct": -1.65,
-      "dma50": 3881.53,
-      "dma200": 4303.83,
-      "dist50_pct": -6.81,
-      "dist200_pct": -15.95,
+      "as_of": "2026-12-22",
+      "price": 3599.6,
+      "change": -36.3,
+      "change_pct": -1.0,
+      "dma50": 3870.08,
+      "dma200": 4296.41,
+      "dist50_pct": -6.99,
+      "dist200_pct": -16.22,
       "history": [
         {
           "date": "2023-11-01",
@@ -62702,7 +62727,11 @@
         },
         {
           "date": "2026-12-21",
-          "close": 3617.2
+          "close": 3635.9
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3599.6
         }
       ]
     },
@@ -62715,14 +62744,14 @@
       "unit": "USD/hordó",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-21",
-      "price": 81.49,
-      "change": 0.24,
-      "change_pct": 0.3,
-      "dma50": 89.05,
-      "dma200": 89.64,
-      "dist50_pct": -8.49,
-      "dist200_pct": -9.09,
+      "as_of": "2026-12-22",
+      "price": 83.05,
+      "change": 1.11,
+      "change_pct": 1.35,
+      "dma50": 88.85,
+      "dma200": 89.58,
+      "dist50_pct": -6.53,
+      "dist200_pct": -7.29,
       "history": [
         {
           "date": "2023-11-01",
@@ -65910,7 +65939,11 @@
         },
         {
           "date": "2026-12-21",
-          "close": 81.49
+          "close": 81.94
+        },
+        {
+          "date": "2026-12-22",
+          "close": 83.05
         }
       ]
     },
@@ -65924,13 +65957,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-22",
-      "price": 45594.0,
-      "change": -813.0,
-      "change_pct": -1.75,
-      "dma50": 58944.0,
-      "dma200": 68719.0,
-      "dist50_pct": -22.65,
-      "dist200_pct": -33.65,
+      "price": 45218.0,
+      "change": 234.0,
+      "change_pct": 0.52,
+      "dma50": 58302.0,
+      "dma200": 68637.0,
+      "dist50_pct": -22.44,
+      "dist200_pct": -34.12,
       "history": [
         {
           "date": "2024-07-06",
@@ -69526,11 +69559,11 @@
         },
         {
           "date": "2026-12-21",
-          "close": 44975.0
+          "close": 44984.0
         },
         {
           "date": "2026-12-22",
-          "close": 45594.0
+          "close": 45218.0
         }
       ]
     }
@@ -69833,7 +69866,13 @@
           "ticker": "TGT",
           "name": "Target Corporation",
           "change_pct": -4.58,
-          "headline": null
+          "headline": {
+            "title": "South Korea sees stronger economic growth next year, aims to target inequality",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGh3RTh1M3A4UjJNc1ZWS1M5b3U5eWhEWXVCMHk1T090ckhvZDhVa1pxbHozMTVoX1Jid2hfWkhONU9sbDNOdXh5NWtnZk5QbmRKMnBROEk4Y3Bob25JYjhITkRaNnp6V0V2Y2J6Y3RSNEdhbkY0dzZFWjRRRWotbkRNRS1URW12UkVId2tjNkQza3hCNTBCcU5RbmdQWXluWk8wSDl4b1B2SE4yWDRhZFpNTU9hUEtOM1luYkUyT1ptbEYtMm1yUA?oc=5",
+            "published_at": "2026-12-22T02:43:43+01:00",
+            "published_budapest": "2026. december 22., 02:43"
+          }
         }
       ]
     },
@@ -69890,7 +69929,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 92,
+        "items": 93,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
