@@ -1,82 +1,90 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22T05:54:00+01:00",
-  "headline": "Negyedik egymást követő napja emelkedett a Wall Street és visszakapaszkodott 50 napos átlaga fölé a Nasdaq a technológiai részvények vezetésével, miközben az 5% fölé emelkedő 10 éves amerikai hozam, a szerdai PCE inflációs adat és a 90,71 dollárig dráguló Brent olaj továbbra is óvatosságra inti a piacot.",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T05:45:00+01:00",
+  "headline": "Megszakadt a négynapos Wall Street-i rali és visszacsúszott 50 napos átlaga alá a Nasdaq az amerikai chipexport-szigorítás és az Nvidia S&P-leminősítése nyomán, miközben a 93,90 dollárig ugró Brent olaj és az 5% feletti 10 éves amerikai hozam a mai PCE inflációs adat előtt fokozza a feszültséget.",
   "items": [
     {
-      "title": "Negyedik egymást követő napja emelkedett a Wall Street a technológiai papírok vezetésével",
-      "summary": "Hétfőn az S&P 500 0,66%-kal 7 349,16 pontra, a Nasdaq Composite 0,52%-kal 25 017,28 pontra, a Dow Jones pedig 225,20 ponttal (+0,45%) 49 799,83 pontra erősödött; az S&P 500 ezzel 2025 áprilisa óta a legjobb négynapos sorozatát produkálta. A ralit a nagy technológiai és chipgyártó részvények húzták — az Alphabet és a Broadcom több mint 2%-kal, a Meta, a Microsoft és a Palantir több mint 1%-kal emelkedett —, miközben a Nasdaq 0,15%-kal vissza is kapaszkodott az 50 napos mozgóátlaga fölé.",
-      "impact": "pozitív",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "GOOGL",
-        "AVGO",
-        "META"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
-    },
-    {
-      "title": "Ismét 5% fölé emelkedett a 10 éves amerikai államkötvényhozam a szerdai PCE-adat előtt",
-      "summary": "A 10 éves amerikai állampapírhozam több mint 3 bázisponttal 5,018%-ra, a 30 éves 5,403%-ra, a kamatvárakozásokra érzékeny 2 éves hozam pedig 4,86%-ra nőtt hétfőn, miután a részvénypiaci rali mellett a befektetők a szerdai novemberi PCE inflációs adatra készülnek. A piac már 85%-os valószínűséggel áraz egy újabb, január 27-i Fed-kamatemelést, miután John Williams, a New York-i Fed elnöke is arra figyelmeztetett, hogy az MI-hez kapcsolódó beruházások tartósabb inflációs nyomást okozhatnak.",
+      "title": "Megszakadt a négynapos Wall Street-i rali, 1%-ot esett a Nasdaq a chipexport-szigorítás miatt",
+      "summary": "Kedden az S&P 500 0,42%-kal 7 318,07 pontra, a Nasdaq Composite 1,08%-kal 24 745,98 pontra (visszacsúszva 50 napos mozgóátlaga alá), a Dow Jones pedig 0,04%-kal 49 781,23 pontra gyengült. Az eladási hullámot a félvezető-részvények vezették, miután az amerikai Kongresszus elfogadta a Kínába irányuló fejlett MI-chipek exportját szigorító törvénycsomagot: a VanEck Semiconductor ETF (SMH) 4%-ot, az AMD több mint 5%-ot, az Intel közel 4%-ot, a Micron mintegy 3%-ot, a Broadcom pedig több mint 2%-ot esett.",
       "impact": "negatív",
       "tickers": [
-        "TLT",
-        "IEF",
-        "SPY"
+        "QQQ",
+        "SPY",
+        "SMH",
+        "AMD",
+        "AVGO"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
     },
     {
-      "title": "A védelmi szektor és az EU–brit elektromosautó-vámhalasztás húzta fel az európai tőzsdéket",
-      "summary": "A páneurópai STOXX 600 index 0,5%-kal 647,1 pontra emelkedett hétfőn (a német DAX 1,26%-kal 25 786,97 pontra erősödött), elsősorban a 3,5%-ot ugró repülőgépipari és védelmi szektor — köztük a közel 7%-ot dráguló MTU Aero Engines — vezetésével. Az autóipari részvények 2,3%-kal erősödtek, miután az Európai Unió és az Egyesült Királyság két évvel elhalasztotta az elektromos autókra és akkumulátorokra vonatkozó, 2027 elejétől esedékes 10%-os vámok bevezetését.",
+      "title": "Az S&P Global AA- szintre rontotta az Nvidia hitelminősítését negatív kilátással",
+      "summary": "Az S&P Global Ratings kedden AA-ról egy fokozattal AA- szintre vágta az Nvidia hosszú távú adósbesorolását, negatív kilátást adva a vállalatnak az esetleges exportkorlátozási szabálysértések, a folyamatban lévő vizsgálatok és a vezetői felügyelet hiányosságai miatt. Bár a hitelminősítő szerint a cég üzleti és pénzügyi fundamentumai továbbra is erősek, a részvény 4,6%-os eséssel zárta a napot, és a szektor más szereplőit — köztük a napközben 13,2%-ot zuhanó Cadence Design Systemst — is nyomás alá helyezte.",
+      "impact": "negatív",
+      "tickers": [
+        "NVDA",
+        "CDNS"
+      ],
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+    },
+    {
+      "title": "Több mint 3%-ot ugrott az olajár a fokozódó közel-keleti támadások nyomán",
+      "summary": "A Brent nyersolaj 3,6%-kal 93,90 dollárra, az amerikai WTI pedig 3,3%-kal 84,34 dollárra emelkedett kedden (közel háromhetes csúcsra), miután a jemeni húszik szaúdi energetikai létesítményeket támadtak, a Hormuzi-szorosban négy tartályhajót ért találat, az iraki Bászra kikötőjében pedig egy olajszállítót talált el egy lövedék. Az olajár-emelkedés az energiaszektor részvényeit felfelé húzta — az ExxonMobil, a Chevron és a ConocoPhillips egyaránt erősödött —, miközben a magasabb energiaárak és az 5% felett ragadó 10 éves amerikai államkötvényhozam a mai novemberi PCE inflációs adat előtt tovább fűtik a kamataggodalmakat.",
+      "impact": "negatív",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOM",
+        "CVX",
+        "COP"
+      ],
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html"
+    },
+    {
+      "title": "Negyedik napja emelkedtek az európai tőzsdék, az autóipar és a pénzügy ellensúlyozta a technológiai esést",
+      "summary": "A páneurópai STOXX 600 index 0,5%-kal 650,54 pontra erősödött kedden, közel kéthetes csúcsra, miközben az autóipari részvények 1,8%-kal emelkedtek a novemberi európai elektromosautó-eladások bővülésére, a biztosítók 1,5%-kal, a bankok pedig 0,8%-kal erősödtek. A technológiai alindex ezzel szemben 1,6%-ot esett az amerikai chipexport-korlátozások hírére, a befektetők pedig a mai amerikai PCE inflációs adat mellett az EKB múlt heti kamatemelése utáni további, jövő júniusig várt 25 bázispontos szigorításra is figyelnek.",
       "impact": "pozitív",
       "tickers": [
         "VGK",
         "EWG"
       ],
       "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/european-shares-rise-buoyed-defence-auto-firms"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-rise-banks-defence-082229086.html"
     },
     {
-      "title": "Közel-keleti támadások miatt 90,71 dollárra drágult a Brent olaj, az arany 1%-ot esett",
-      "summary": "A Brent nyersolaj 0,77%-kal hordónként 90,71 dollárra, az amerikai WTI pedig 0,95%-kal 81,94 dollárra emelkedett hétfőn, miután a szaúdi olaj- és gázlétesítményeket ért húszi támadások és a gyakoribb közel-keleti tankertámadások tovább fokozták az ellátási kockázatokat. Ezzel párhuzamosan az 5% fölé szökő amerikai kötvényhozamok és a szigorú Fed-kilátások nyomást gyakoroltak a nemesfémekre: az arany 1%-kal unciánként 3 619 dollárra gyengült.",
-      "impact": "negatív",
+      "title": "Gyenge kilátások miatt zárás után 5%-ot esett a KB Home, vegyes vállalati mozgások a Wall Streeten",
+      "summary": "A KB Home részvényei mintegy 5%-kal gyengültek a keddi zárás utáni kereskedésben, miután a lakásépítő a negyedik negyedévben elmaradt a bevételi és eredményvárakozásoktól, az első negyedévre pedig a konszenzusnál (1,05 milliárd dollár) gyengébb, 900–950 millió dolláros árbevételt és 11,2–12,8%-os bruttó árrést vetített előre. A nap egyéb nagyobb egyedi mozgásai között a SharkNinja közel 7%-ot esett az FDA LED-arcmaszkokkal kapcsolatos biztonsági vizsgálata miatt, míg az Amrize erősödött, miután az aktivista Elliott Management közel 3,3%-os részesedést jelentett be.",
+      "impact": "semleges",
       "tickers": [
-        "USO",
-        "XLE",
-        "GLD"
+        "KBH",
+        "SN"
       ],
-      "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/wall-street-and-oil-gain-investors-eye-ai-inflation-risks"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html"
     }
   ],
   "opinion": {
-    "text": "Hétfőn megnyílt a beszállási kapu, így a korábbi partvonalon maradás után ezen a karácsony miatt lerövidített héten már óvatosan, fél pozíciómérettel elkezdek szelektív long swing belépőket keresni, mivel a Nasdaq Composite (25 017 pont) a 9 napos (24 207) és 20 napos EMA (24 209) mellett hajszállal, 0,15%-kal az 50 napos SMA (24 981) fölé is visszakapaszkodott, a kereskedési pontszám pedig 61/100-ra („Kedvező”, fél kockázat rezsim) ugrott. A háttérkép több ponton is támogatja az óvatos aktivizálódást: a VIX 17,00-ra süllyedt egészséges kontangó mellett (VIX3M: 19,89), a hitelfelár 3,65%-on nyugodt, a Fear & Greed 40,1-en áll, a piaci szélesség pedig 49,0%-os átlagot mutat (az S&P 500 komponenseinek 42,5%-a, a Nasdaq-100-nak 44,0%-a tartózkodik az 50 napos átlaga felett). Teljes pozícióméretre és agresszív kereskedésre azonban még korai átállni, mert a Nasdaq továbbra is 1,06%-kal a 200 napos SMA (25 286) alatt van, a 10 éves amerikai államkötvényhozam ismét 5,02% fölé emelkedett, a Brent olaj 90,71 dollárnál jár, és a szerdai novemberi PCE inflációs adat könnyen megtörheti a négynapos ralit. Azonnal visszalépnék a partvonalra és szűkre húznám a stopokat, ha a Nasdaq ismét az 50 napos SMA (24 981) alá zárna, vagy ha a szerdai PCE-adat hatására a hozamok tovább ugranának; ezzel szemben akkor növelném a kitettséget, ha a PCE-t követően az index megtartja az 50 napos átlagát és elindul a 200 napos SMA felé. Addig kizárólag szűk, szigorúan menedzselt pozíciókkal a legerősebb relatív erőt mutató technológiai, kommunikációs és energia/nukleáris katalizátorral rendelkező vezetők kitöréseit figyelem az ünnepi alacsonyabb forgalomban.",
+    "text": "Kedden sajnos gyorsan bezárult a hétfőn megnyílt beszállási kapu, így ezen a héten ismét a partvonalon maradok és nem nyitok új pozíciókat: a Nasdaq Composite (24 745,98 pont) 1,08%-os eséssel 0,74%-kal visszacsúszott az 50 napos SMA (24 931,02) alá, ami a kereskedési pontszámot a 64 pontos nyers érték ellenére is 39/100-ra („Nem érdemes kereskedni”) vágta vissza. A piac mélyebb szerkezete ugyan egyáltalán nem mutat pánikot — a Nasdaq még a 9 napos (24 314,69) és a 20 napos EMA (24 259,75) felett tartózkodik, a VIX 17,35-ön egészséges kontangóban van (VIX3M: 20,13), a hitelfelár 3,57%-on nyugodt, a Fear & Greed 44,1-en áll, a piaci szélesség pedig 49,2%-os átlagot mutat —, de az 50 napos átlag alatti szabályt szigorúan tartom. Az ünnepi alacsonyabb forgalomban különösen nagy a csapkodás kockázata, hiszen a kongresszusi chipexport-szigorítás és az Nvidia S&P-leminősítése megtörte a technológiai lendületet, a Brent olaj 93,90 dollárig ugrott, a 10 éves amerikai hozam 5% felett ragadt, ma pedig érkezik a novemberi PCE inflációs adat is. Akkor váltanék vissza óvatos, legfeljebb fél pozícióméretű swing belépőkre, ha a PCE-adatot követően a Nasdaq meggyőzően visszazárna az 50 napos SMA (24 931) fölé anélkül, hogy a kötvényhozamok tovább ugranának; agresszívebb méretezést pedig csak tartós 50 napos feletti trend és erősödő piaci szélesség mellett tartanék indokoltnak. Addig a figyelőlistámat kizárólag megfigyelésre használom, elsősorban a geopolitikai hátszéllel erősödő energiaszektorra és a chipexport-kockázatnak kevésbé kitett relatív erős vezetőkre fókuszálva.",
     "watchlist": [
       {
-        "ticker": "XLK",
-        "note": "Heti +10,22%-os teljesítménnyel (5,00 százalékponttal az SPY felett) messze a legerősebb vezető szektor-ETF."
+        "ticker": "XLE",
+        "note": "Év eleje óta +39,03%-kal kiemelkedő vezető szektor-ETF, amelyet kedden a közel-keleti támadások miatti, több mint 3%-os olajár-ugrás (Brent 93,90 USD, WTI 84,34 USD) is támogatott."
+      },
+      {
+        "ticker": "XOM",
+        "note": "A nagy amerikai olajtársaságok egyikeként kedden a szélesebb piac esésével szemben erősödött a háromhetes csúcsra emelkedő nyersolajár nyomán."
+      },
+      {
+        "ticker": "CVX",
+        "note": "Az energiaszektor erősödésével párhuzamosan kedden szintén emelkedni tudott a technológiai eladási hullám közepette."
       },
       {
         "ticker": "XLC",
-        "note": "Heti +6,21%-os és egyhavi +12,50%-os emelkedéssel a kommunikációs szektor mutatja a legstabilabb középtávú relatív erőt."
-      },
-      {
-        "ticker": "XLE",
-        "note": "Év eleje óta +39,03%-kal kiemelkedő vezető szektor, amelyet hétfőn a 90,71 dollárig emelkedő Brent olajár is támogatott."
-      },
-      {
-        "ticker": "VST",
-        "note": "Hétfőn +6,46%-ot ugrott a Nasdaq-100 és S&P 500 élmezőnyében, miután megállapodást kötött az Amazon által támogatott X-energyvel egy amerikai nukleáris projektről."
-      },
-      {
-        "ticker": "AVGO",
-        "note": "Több mint 2%-kal erősödött hétfőn a félvezető- és technológiai szektor vezérei között a négynapos Wall Street-i rali során."
+        "note": "Az elmúlt egy hónapban +12,50%-kal (9,99 százalékponttal az SPY felett) a legstabilabb középtávú relatív erőt mutató szektor-ETF, amely kevésbé kitett közvetlenül a félvezető-exportkorlátozásoknak."
       }
     ],
-    "updated_at": "2026-12-22T05:54:00+01:00"
+    "updated_at": "2026-12-23T05:45:00+01:00"
   }
 }
