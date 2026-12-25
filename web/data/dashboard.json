@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-25T04:18:01+01:00",
-    "generated_at_budapest": "2026. december 25., 04:18",
+    "generated_at": "2026-12-25T05:44:32+01:00",
+    "generated_at_budapest": "2026. december 25., 05:44",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-24",
     "price_period": "3y"
@@ -1472,7 +1472,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.6,
-        "spx50": 34.9,
+        "spx50": 35.1,
         "ndx200": 64.2,
         "ndx50": 40.6
       },
@@ -32965,8 +32965,8 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-24",
-      "price": 50539.15,
-      "change": 432.69,
+      "price": 50539.1,
+      "change": 432.64,
       "change_pct": 0.86,
       "dma50": 50957.09,
       "dma200": 50877.97,
@@ -36135,7 +36135,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 50539.15
+          "close": 50539.1
         }
       ]
     },
@@ -66146,13 +66146,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-25",
-      "price": 49262.0,
-      "change": 2264.0,
-      "change_pct": 4.82,
-      "dma50": 57128.0,
+      "price": 49313.0,
+      "change": 2314.0,
+      "change_pct": 4.92,
+      "dma50": 57129.0,
       "dma200": 68512.0,
-      "dist50_pct": -13.77,
-      "dist200_pct": -28.1,
+      "dist50_pct": -13.68,
+      "dist200_pct": -28.02,
       "history": [
         {
           "date": "2024-07-09",
@@ -69752,7 +69752,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 49262.0
+          "close": 49313.0
         }
       ]
     }
@@ -70058,7 +70058,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 20,
+        "items": 19,
         "error": null,
         "note": null
       },
