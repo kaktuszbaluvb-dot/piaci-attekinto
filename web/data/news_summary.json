@@ -1,102 +1,84 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T05:45:00+01:00",
-  "headline": "Második hete emelkedve, a karácsonyi „Santa Claus rally” időszakát erősödéssel indítva zárt a Wall Street a rövidített csütörtöki kereskedésben, miközben az 5% feletti amerikai hozamok, Trump Kínát célzó MI-chip törvényének bejelentett aláírása és az enyhülő olajár alakította a hangulatot.",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T05:45:00+01:00",
+  "headline": "A karácsonyi zárás miatt szünetelő amerikai és európai tőzsdék mellett az ázsiai piacokon a szigorodó amerikai MI-chip exportkorlátozások nyomták le a kínai és japán részvényeket, miközben a 3,1%-ra gyorsuló tokiói maginfláció, Japán rekordméretű 2027-es költségvetése és Peking jövő évi élénkítési ígérete határozta meg a makrohíreket.",
   "items": [
     {
-      "title": "Emelkedéssel zárta a rövidített karácsonyi kereskedést a Wall Street, elindult a „Santa Claus rally” időszaka",
-      "summary": "Csütörtökön a 13 óráig (ET) tartó kereskedésben a Dow Jones 0,86%-kal 50 539,15 pontra, az S&P 500 0,71%-kal 7 430,93 pontra (visszatérve a 40 hetes mozgóátlaga fölé), a Nasdaq Composite pedig 0,63%-kal 25 187,15 pontra erősödött. Ezzel az irányadó amerikai indexek sorozatban a második nyereséges hetüket zárták (a Dow és az S&P 500 közel 2%-kal, a Nasdaq több mint 1%-kal emelkedett a héten), miközben az Nvidia, a Microsoft, az Oracle és a kiberbiztonsági papírok is húzták a piacot; pénteken az amerikai tőzsdék karácsony miatt zárva tartanak.",
-      "impact": "pozitív",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA",
-        "MSFT",
-        "ORCL"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
-    },
-    {
-      "title": "Trump aláírja a Kína MI-chip hozzáférését szigorító törvényt, de elnöki mérlegelést ígér",
-      "summary": "Donald Trump csütörtökön bejelentette, hogy aláírja a Kongresszus által elfogadott, Kína fejlett számítási chipekhez való hozzáférését tovább korlátozó törvénycsomagot. Az elnök ugyanakkor hangsúlyozta, hogy élni kíván a jogszabály adta elnöki mérlegelési jogkörrel: a legfejlettebb chipeket meg akarják védeni, míg más chipek globális értékesítését támogatják.",
+      "title": "Két hónapja a legrosszabb hetüket zárták a kínai részvények, és a Nikkei is esett az amerikai chipkorlátozások miatt",
+      "summary": "Az amerikai és az európai tőzsdék pénteken karácsony miatt zárva tartottak, a nyitva lévő ázsiai piacokon viszont a Kínát célzó, fejlett MI-chipekre és gyártóberendezésekre kiterjesztett amerikai exportkorlátozások, valamint a pekingi ellenintézkedések kilátása rontotta a hangulatot. A kínai CSI 300 0,7%-kal esve heti 2,2%-os mínusszal két hónapja a leggyengébb hetét zárta (a Shenzhen Composite 1,6%-kal, a kínai félvezető-berendezés index 4%-kal gyengült), míg Tokióban a Nikkei 225 index 0,61%-kal 60 245,04 pontra csökkent.",
       "impact": "negatív",
       "tickers": [
-        "NVDA",
-        "AVGO",
-        "MRVL",
-        "TER",
-        "SMH"
+        "FXI",
+        "KWEB",
+        "EWJ",
+        "SMH",
+        "NVDA"
       ],
-      "source": "AP News",
-      "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
     },
     {
-      "title": "Januári Fed-kamatemelést és EKB-szünetet áraz a piac, 2022 óta legjobb évére készül a dollár",
-      "summary": "A ragadós amerikai infláció miatt a határidős piac 85%-os valószínűséggel áraz januári Fed-kamatemelést és két 25 bázispontos szigorítást 2027-re, míg az euróövezetben Yannis Stournaras EKB-kormányzótanácsi tag csütörtökön közölte, hogy a jegybank várhatóan szünetet tart a kamatemelésekkel a következő ülésén. A dollárindex csütörtökön 0,21%-kal 106,13 pontra korrigált (az euró 0,26%-kal 1,0702 dollárra erősödött), de éves szinten így is 8%-os emelkedéssel 2022 óta a legjobb évére tart.",
+      "title": "Másfél éves csúcsra, 3,1%-ra gyorsult a tokiói maginfláció, erősítve a további BoJ-kamatemelések esélyét",
+      "summary": "A japán országos folyamatok előrejelzőjének tekintett tokiói maginfláció (friss élelmiszerek nélkül) decemberben éves alapon 3,1%-ra gyorsult a novemberi 2,9%-ról, ami másfél éves csúcsot jelent (kissé elmaradva a 3,2%-os várakozástól), míg a friss élelmiszereket és energiát sem tartalmazó mutató 2,6%-on alakult. A tartósan a 2%-os jegybanki cél felett maradó áremelkedés megerősíti annak esélyét, hogy a Bank of Japan a januári új negyedéves előrejelzéseit követően tovább szigorítsa a kamatokat.",
+      "impact": "negatív",
+      "tickers": [
+        "EWJ",
+        "FXY",
+        "DXJ"
+      ],
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+    },
+    {
+      "title": "Rekordméretű, 937 milliárd dolláros költségvetést hagyott jóvá a japán kormány a 2027-es pénzügyi évre",
+      "summary": "Takaicsi Szanae miniszterelnök kabinetje pénteken jóváhagyta a 2027-es pénzügyi évre szóló, 151,66 billió jenes (937 milliárd dolláros) rekordméretű költségvetési tervezetet, amelyet a növekvő szociális, védelmi és adósságszolgálati kiadások hajtanak. A terv az erős adóbevételekre támaszkodva igyekszik korlátozni az új állampapír-kibocsátást, miközben a hosszú távú fiskális fenntarthatóság és a kötvényhozamok továbbra is kiemelt piaci figyelem alatt állnak.",
       "impact": "semleges",
       "tickers": [
-        "DXY",
-        "UUP",
-        "FXE",
+        "EWJ",
+        "FXY",
         "TLT"
       ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/us-china-trade-truce-lends-christmas-lift-to-stocks.html"
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/"
     },
     {
-      "title": "Tovább enyhült az olajár a közel-keleti feszültség oldódásával, de éves szinten 40% feletti a drágulás",
-      "summary": "A Brent nyersolaj 0,1%-kal 90,53 dollárra, az amerikai WTI pedig 0,5%-kal 80,88 dollárra mérséklődött csütörtökön a szerdai több mint 3%-os esés után, miután Donald Trump kizárta az azonnali Irán elleni katonai akciót. A geopolitikai kockázati prémium részleges leépülése ellenére a Hormuzi-szoros környéki hajózási és szaúdi energetikai létesítmények elleni támadások miatt fennmaradnak a kínálati kockázatok; éves alapon a Brent 48%-os, a WTI 40%-os emelkedés felé tart.",
-      "impact": "semleges",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOM",
-        "CVX"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
-    },
-    {
-      "title": "Nagy egyedi elmozdulások: ugrott a Generac, közel duplázott az XPLR Infrastructure, erősödtek a kriptorészvények",
-      "summary": "A Generac részvényei közel 7%-kal (+6,41% záróban) ugrottak meg az amerikai keleti parti téli vihar és a TD Cowen adatközponti energiaigényt kiemelő ajánlása nyomán, míg az XPLR Infrastructure 94%-kal szárnyalt az Ares Management 11 dolláros felvásárlási ajánlatának elfogadására. A 48 000 dollár fölé emelkedő bitcoin a kriptokitettségű papírokat is húzta: a Coinbase, a Robinhood és a Strategy (MSTR) egyaránt erősödött.",
+      "title": "Fokozottabb fiskális költekezést és belső keresletélénkítést ígért 2027-re a kínai pénzügyminisztérium",
+      "summary": "A kétnapos fiskális munkakonferencia után kiadott pénteki közleményben a kínai pénzügyminisztérium „proaktívabb és hatékonyabb” költségvetési politikát, valamint magasabb 2027-es kiadásokat ígért a gazdasági növekedés támogatására. Peking a lakossági fogyasztás és a magánberuházások élénkítésére, a fiskális és monetáris politika szorosabb összehangolására, illetve a helyi önkormányzatok forrásainak bővítésére helyezi a hangsúlyt, miközben folytatja a rejtett önkormányzati adósságok rendezését.",
       "impact": "pozitív",
       "tickers": [
-        "GNRC",
-        "MSTR",
-        "COIN",
-        "HOOD",
-        "ARES"
+        "FXI",
+        "MCHI",
+        "KWEB",
+        "CQQQ"
       ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/asia/china-plans-boost-spending-next-year-prop-up-economy-2026-12-25/"
     }
   ],
   "opinion": {
-    "text": "A kereskedési pontszám 71 pontra („Kedvező”) erősödött, miután a Nasdaq Composite a 9, a 20 és az 50 napos mozgóátlaga (24 857 pont) fölött megerősítette a pozícióját, és már csak 0,52%-ra van a 200 napos átlagától (25 320 pont). Különösen biztató, hogy a piaci szélesség mindkét nagy indexben 50% fölé fordult (S&P 500 50 napos: 54,9%, Nasdaq-100 50 napos: 51,0%), miközben a 14,82-re eső VIX (normál contango szerkezettel), a 3,55%-os bóvli hitelfelár és az 54,3-as semleges Fear & Greed is támogató hátteret ad. Mivel a Nasdaq a 9 és a 20 napos EMA felett áll friss felkeresztezéssel, az ünnepi zárás utáni héten aktívabb, long irányú swing hozzáállással indulnék, de a még nem áttört 200 napos átlag, az 5% feletti 10 éves hozam és az ünnepi alacsony forgalom miatt kezdetben közepes (fél–háromnegyed) pozíciómérettel, szigorú kockázatkezeléssel dolgoznék. Heten belüli horizonton a legerősebb relatív erőt mutató területekről — elsősorban kommunikációból (XLC), energiából (XLE) és iparból (XLI) —, illetve erős katalizátorral mozgó momentum-vezetőkből keresnék szűk stoppal kezelhető kitöréseket, miközben a chiprészvényeknél óvatosabb lennék Trump exportkorlátozási törvényének aláírása miatt. Ha a Nasdaq a jövő héten lendülettel áttöri és megtartja a 200 napos átlagot, fokozatosan teljes méret felé növelném a kitettséget; ha viszont visszacsúszna az 50 napos mozgóátlag alá vagy elromlana a 9/20-as szerkezet, azonnal partvonalra lépnék.",
+    "text": "A karácsonyi zárás miatt az amerikai adatok még a csütörtöki zárást tükrözik: a kereskedési pontszám 71 ponton („Kedvező”) áll, a Nasdaq Composite (25 187 pont) pedig a 9, a 20 és az 50 napos mozgóátlaga felett, friss 9/20-as felkeresztezéssel várja a hétfői nyitást, mindössze 0,52%-ra a 200 napos átlagától (25 320 pont). Az 50% fölé javuló piaci szélesség (S&P 500 50 napos: 54,9%, Nasdaq-100 50 napos: 51,0%), a 14,82-es VIX (normál contango szerkezettel), a 3,55%-os bóvli hitelfelár és az 54,3-as semleges Fear & Greed támogató hátteret ad a heten belüli long swingekhez. A következő, év végi csonka héten ezért aktívabb, de fegyelmezett hozzáállással, kezdetben fél–háromnegyed pozíciómérettel dolgoznék, mert a 200 napos Nasdaq-átlag még ellenállás, az 5,02%-os amerikai 10 éves hozam és a tokiói 3,1%-os maginfláció miatti BoJ-szigorítási kockázat pedig óvatosságra int a kötvénypiac felől. A pénteki ázsiai esés is jelezte, hogy a kínai exportkorlátozások érzékenyen érintik a félvezetőket, így inkább a legerősebb relatív erejű szektorok — kommunikáció (XLC), energia (XLE), ipar (XLI) — és a friss lendületű egyedi vezetők konszolidációiból keresnék szűk stoppal kezelhető kitöréseket. Ha a Nasdaq hétfőtől stabil forgalommal áttöri és megtartja a 200 napos mozgóátlagot, fokozatosan teljes méret felé növelném a kitettséget; ha viszont visszazuhanna az 50 napos átlag (24 857 pont) alá vagy elromlana a 9/20-as trend, azonnal kivárásra váltanék.",
     "watchlist": [
       {
-        "ticker": "GNRC",
-        "note": "Csütörtökön +6,41%-kal a nap második legnagyobb emelkedője volt az S&P 500 és a Nasdaq-100 körében a keleti parti téli vihar és a TD Cowen adatközponti energiaigényt kiemelő ajánlása nyomán."
-      },
-      {
-        "ticker": "MSTR",
-        "note": "A 48 000 dollár fölé emelkedő bitcoin nyomán +7,31%-kal vezette csütörtökön a legnagyobb amerikai emelkedők listáját."
-      },
-      {
-        "ticker": "TPR",
-        "note": "Csütörtökön +5,79%-os emelkedéssel a harmadik legnagyobb napi nyertes volt a ciklikus fogyasztási szektor erősödésében."
-      },
-      {
         "ticker": "XLC",
-        "note": "Egy hét alatt +6,56%-kal, egy hónap alatt pedig +13,37%-kal (10,05 százalékponttal az SPY felett) továbbra is a legerősebb relatív erejű amerikai szektor-ETF."
+        "note": "A legerősebb relatív erejű amerikai szektor-ETF: heti +6,56%-os és havi +13,37%-os teljesítménnyel (+10,05 százalékponttal az SPY felett) vezeti a piacot."
+      },
+      {
+        "ticker": "XLE",
+        "note": "Heti +6,48%-kal és éves +42,55%-os felülteljesítéssel a második legerősebb szektorvezető az energiaraliban."
       },
       {
         "ticker": "XLI",
-        "note": "Heti +4,02%-os és havi +5,33%-os teljesítménnyel (+2,01 százalékponttal az SPY felett) stabilan felülteljesítő ipari szektor-ETF."
+        "note": "Heti +4,02%-os és havi +5,33%-os emelkedéssel (+2,01 százalékponttal az SPY felett) stabilan felülteljesítő ipari szektor-ETF."
+      },
+      {
+        "ticker": "GNRC",
+        "note": "Csütörtökön +6,41%-kal a második legnagyobb emelkedő volt az S&P 500 és Nasdaq-100 körében, erőteljes lendülettel."
+      },
+      {
+        "ticker": "AXON",
+        "note": "Csütörtökön +3,92%-kal az ötödik legnagyobb napi nyertesként zárt az S&P 500 és Nasdaq-100 mezőnyében, az ipari szektor erejével összhangban."
       }
     ],
-    "updated_at": "2026-12-25T05:45:00+01:00"
+    "updated_at": "2026-12-26T05:45:00+01:00"
   }
 }
