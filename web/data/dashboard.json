@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-25T13:28:51+01:00",
-    "generated_at_budapest": "2026. december 25., 13:28",
+    "generated_at": "2026-12-26T04:15:03+01:00",
+    "generated_at_budapest": "2026. december 26., 04:15",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-24",
     "price_period": "3y"
@@ -1472,7 +1472,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.6,
-        "spx50": 35.1,
+        "spx50": 34.9,
         "ndx200": 64.2,
         "ndx50": 40.6
       },
@@ -42548,7 +42548,7 @@
       ]
     },
     {
-      "status": "stale",
+      "status": "ok",
       "id": "bux",
       "name": "BUX",
       "ticker": "BUX",
@@ -46165,8 +46165,7 @@
           "date": "2026-12-22",
           "close": 144580.82
         }
-      ],
-      "error": "HTTPSConnectionPool(host='bse.hu', port=443): Read timed out. (read timeout=40)"
+      ]
     }
   ],
   "yields": {
@@ -66145,19 +66144,15 @@
       "unit": "USD",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-25",
-      "price": 50346.0,
-      "change": 1158.0,
-      "change_pct": 2.35,
-      "dma50": 56614.0,
-      "dma200": 68448.0,
-      "dist50_pct": -11.07,
-      "dist200_pct": -26.45,
+      "as_of": "2026-12-26",
+      "price": 49321.0,
+      "change": 133.0,
+      "change_pct": 0.27,
+      "dma50": 56594.0,
+      "dma200": 68443.0,
+      "dist50_pct": -12.85,
+      "dist200_pct": -27.94,
       "history": [
-        {
-          "date": "2024-07-09",
-          "close": 58009.0
-        },
         {
           "date": "2024-07-10",
           "close": 57742.0
@@ -69753,6 +69748,10 @@
         {
           "date": "2026-12-25",
           "close": 50346.0
+        },
+        {
+          "date": "2026-12-26",
+          "close": 49321.0
         }
       ]
     }
@@ -70058,7 +70057,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 12,
+        "items": 7,
         "error": null,
         "note": null
       },
@@ -70074,7 +70073,7 @@
         "id": "cnbc_economy",
         "name": "CNBC",
         "status": "ok",
-        "items": 1,
+        "items": 0,
         "error": null,
         "note": null
       },
@@ -70090,7 +70089,7 @@
         "id": "bloomberg_markets",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 17,
+        "items": 14,
         "error": null,
         "note": null
       },
@@ -70098,7 +70097,7 @@
         "id": "bloomberg_econ",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 6,
+        "items": 3,
         "error": null,
         "note": null
       },
@@ -70106,7 +70105,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 48,
+        "items": 56,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
