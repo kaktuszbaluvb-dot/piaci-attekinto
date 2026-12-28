@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-26T05:45:41+01:00",
-    "generated_at_budapest": "2026. december 26., 05:45",
+    "generated_at": "2026-12-28T05:48:29+01:00",
+    "generated_at_budapest": "2026. december 28., 05:48",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-24",
     "price_period": "3y"
@@ -56480,14 +56480,14 @@
       "unit": "index",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-24",
-      "price": 106.06,
-      "change": -0.31,
-      "change_pct": -0.29,
-      "dma50": 103.69,
-      "dma200": 100.85,
-      "dist50_pct": 2.29,
-      "dist200_pct": 5.17,
+      "as_of": "2026-12-27",
+      "price": 106.29,
+      "change": 0.24,
+      "change_pct": 0.22,
+      "dma50": 103.77,
+      "dma200": 100.88,
+      "dist50_pct": 2.43,
+      "dist200_pct": 5.37,
       "history": [
         {
           "date": "2023-11-01",
@@ -59688,6 +59688,10 @@
         {
           "date": "2026-12-24",
           "close": 106.06
+        },
+        {
+          "date": "2026-12-27",
+          "close": 106.29
         }
       ]
     },
@@ -59700,14 +59704,14 @@
       "unit": "USD/uncia",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-24",
-      "price": 3646.7,
-      "change": 28.1,
-      "change_pct": 0.78,
-      "dma50": 3849.84,
-      "dma200": 4280.67,
-      "dist50_pct": -5.28,
-      "dist200_pct": -14.81,
+      "as_of": "2026-12-27",
+      "price": 3616.5,
+      "change": -30.2,
+      "change_pct": -0.83,
+      "dma50": 3838.77,
+      "dma200": 4273.12,
+      "dist50_pct": -5.79,
+      "dist200_pct": -15.37,
       "history": [
         {
           "date": "2023-11-01",
@@ -62912,6 +62916,10 @@
         {
           "date": "2026-12-24",
           "close": 3646.7
+        },
+        {
+          "date": "2026-12-27",
+          "close": 3616.5
         }
       ]
     },
@@ -62924,14 +62932,14 @@
       "unit": "USD/hordó",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-24",
-      "price": 80.93,
-      "change": -0.36,
-      "change_pct": -0.44,
-      "dma50": 88.33,
-      "dma200": 89.55,
-      "dist50_pct": -8.38,
-      "dist200_pct": -9.62,
+      "as_of": "2026-12-27",
+      "price": 80.95,
+      "change": 0.02,
+      "change_pct": 0.02,
+      "dma50": 87.99,
+      "dma200": 89.47,
+      "dist50_pct": -8.0,
+      "dist200_pct": -9.52,
       "history": [
         {
           "date": "2023-11-01",
@@ -66132,6 +66140,10 @@
         {
           "date": "2026-12-24",
           "close": 80.93
+        },
+        {
+          "date": "2026-12-27",
+          "close": 80.95
         }
       ]
     },
@@ -66144,19 +66156,15 @@
       "unit": "USD",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2026-12-26",
-      "price": 48887.0,
-      "change": -300.0,
-      "change_pct": -0.61,
-      "dma50": 56585.0,
-      "dma200": 68441.0,
-      "dist50_pct": -13.6,
-      "dist200_pct": -28.57,
+      "as_of": "2026-12-28",
+      "price": 48277.0,
+      "change": -1021.0,
+      "change_pct": -2.07,
+      "dma50": 55526.0,
+      "dma200": 68318.0,
+      "dist50_pct": -13.06,
+      "dist200_pct": -29.33,
       "history": [
-        {
-          "date": "2024-07-10",
-          "close": 57742.0
-        },
         {
           "date": "2024-07-11",
           "close": 57345.0
@@ -69747,11 +69755,15 @@
         },
         {
           "date": "2026-12-25",
-          "close": 50346.0
+          "close": 49856.0
         },
         {
           "date": "2026-12-26",
-          "close": 48887.0
+          "close": 49298.0
+        },
+        {
+          "date": "2026-12-28",
+          "close": 48277.0
         }
       ]
     }
@@ -70057,7 +70069,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 4,
+        "items": 11,
         "error": null,
         "note": null
       },
@@ -70073,7 +70085,7 @@
         "id": "cnbc_economy",
         "name": "CNBC",
         "status": "ok",
-        "items": 0,
+        "items": 2,
         "error": null,
         "note": null
       },
@@ -70089,7 +70101,7 @@
         "id": "bloomberg_markets",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 15,
+        "items": 19,
         "error": null,
         "note": null
       },
@@ -70097,7 +70109,7 @@
         "id": "bloomberg_econ",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 1,
+        "items": 4,
         "error": null,
         "note": null
       },
@@ -70105,7 +70117,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 51,
+        "items": 78,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
