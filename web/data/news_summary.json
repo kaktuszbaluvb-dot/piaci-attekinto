@@ -1,100 +1,98 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T06:05:00+01:00",
-  "headline": "A Kuba elleni amerikai csapás és a hatályba lépő chipexport-törvény enyhe eséssel indította a Wall Street utolsó idei hetét, miközben az európai tőzsdék emelkedtek, a befektetők pedig a szerdai Fed-jegyzőkönyvre várnak.",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T05:55:00+01:00",
+  "headline": "A technológiai és chipes részvények gyengülése, valamint az 5% fölé emelkedett tízéves amerikai hozam miatt a Wall Street második napja esett, a befektetők a ma este megjelenő Fed-jegyzőkönyvre várnak.",
   "items": [
     {
-      "title": "Enyhe eséssel indult az év utolsó hete a Wall Streeten a Kuba elleni csapás után",
-      "summary": "Hétfőn az S&P 500 0,2%-kal, a Nasdaq Composite 0,4%-kal, a Dow Jones 57 ponttal (0,1%) gyengült, miután az USA Trump szerint „precíziós csapást” mért Kuba drón- és rakétaprogramjára; az Apple, az IBM, az Alphabet és a Meta is esett. A szerdai Fed-jegyzőkönyv előtt a határidős indexek késő este lényegében nem mozdultak, a tőzsde pénteken újév miatt zárva lesz.",
+      "title": "Második napja esik a Wall Street, a technológiai papírok húzták lefelé a Nasdaqot",
+      "summary": "Kedden az S&P 500 0,34%-kal 7393,40 pontra, a Nasdaq Composite 0,61%-kal 24 936,33 pontra, a Dow Jones 0,05%-kal esett; a Nasdaq ezzel a múlt szerdai zárás óta elért teljes emelkedését feladta. A chipgyártók folytatták a lejtmenetet, a Micron 4,5%-ot, a Broadcom 1,5%-ot, az Nvidia 1,2%-ot, az Alphabet 1,6%-ot esett.",
       "impact": "negatív",
       "tickers": [
         "SPY",
         "QQQ",
-        "DIA",
-        "AAPL",
-        "GOOGL",
-        "META"
+        "MU",
+        "AVGO",
+        "NVDA",
+        "GOOGL"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
     },
     {
-      "title": "Estek a kínai technológiai részvények a hatályba lépő chipexport-törvény miatt, az MP Materials emelkedett",
-      "summary": "Miután Trump vasárnap jelezte, hogy aláírás nélkül hagyja törvényerőre emelkedni a fejlett chipek exportját szigorító jogszabályt, a KWEB ETF több mint 2%-ot, a Baidu 4%-ot, a Pony AI 7%-ot esett. A ritkaföldfém-bányász MP Materials közel 4%-kal emelkedett, mivel a Reuters korábbi értesülése szerint Peking válaszul szélesebb ritkaföldfém-exportkorlátozást fontolgat.",
+      "title": "5,06% fölé emelkedett a tízéves amerikai hozam a Fed-jegyzőkönyv előtt",
+      "summary": "A tízéves Treasury-hozam 5,064%-ra, a harmincéves 5,459%-ra nőtt, a 44 milliárd dolláros hétéves aukción gyenge volt a kereslet; a novemberi PCE-infláció 3,8%-ot, a maginfláció 3,4%-ot mutatott. A CME FedWatch szerint 85% az esélye egy újabb 25 bázispontos januári kamatemelésnek, a Fed decemberi ülésének jegyzőkönyve szerdán budapesti idő szerint 20 órakor jelenik meg.",
       "impact": "negatív",
       "tickers": [
-        "KWEB",
-        "BIDU",
-        "PONY",
-        "MP"
+        "TLT",
+        "IEF",
+        "SPY"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html"
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
     },
     {
-      "title": "Védekező papírokba menekültek a befektetők, a hajóutazási és spekulatív részvények estek",
-      "summary": "A Dollar Tree és a Hershey 3%-kal, a Dollar General és a Target 2%-kal emelkedett, miközben a Royal Caribbean, a Carnival és a Norwegian Cruise Line a kubai csapás miatt esett, a kvantum- és űripari részvények (IonQ, Rigetti, Rocket Lab) pedig 4–5% feletti veszteséget szenvedtek. A Super Micro mintegy 6%-ot esett, miután Szingapúrban vádat emeltek a Megaspeed ellen Nvidia-chipes szerverek illegális továbbítása miatt.",
+      "title": "Közel 7%-ot ugrott a Moderna a megnyert szabadalmi per után",
+      "summary": "A szövetségi fellebbviteli bíróság szerint a Moderna nem felel 1,3 milliárd dollárért az amerikai kormánynak eladott Covid-vakcinák miatt indított szabadalmi perben, mert a kormányzati beszállítókat a törvény védi. A Moderna-részvény 6,89%-kal emelkedett, a felperes Arbutus Biopharma közel 23%-ot esett.",
+      "impact": "pozitív",
+      "tickers": [
+        "MRNA",
+        "ABUS"
+      ],
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+    },
+    {
+      "title": "Kiberbiztonsági részvények emelkedtek a Gemini-kódlopás után, az IonQ az S&P MidCap 400-ba kerül",
+      "summary": "A Google közölte, hogy egy támadó karácsonykor kódot lopott két Gemini MI-modelljéből, erre a kiberbiztonsági BUG ETF 2%-ot, a Fortinet 2,7%-ot, a Palo Alto és a CrowdStrike több mint 1%-ot emelkedett, az Alphabet enyhén esett. Az IonQ közel 6%-kal emelkedett, mert január 4-től bekerül az S&P MidCap 400 indexbe.",
       "impact": "semleges",
       "tickers": [
-        "DLTR",
-        "HSY",
-        "RCL",
-        "CCL",
-        "NCLH",
-        "SMCI"
+        "FTNT",
+        "PANW",
+        "CRWD",
+        "BUG",
+        "GOOGL",
+        "IONQ"
       ],
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html"
+      "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
     },
     {
-      "title": "Az olajár csak átmenetileg ugrott meg a kubai csapásra, végül alacsonyabban zárt",
-      "summary": "A Brent és a WTI határidős ára Trump bejelentése után nagyjából 1 dollárral emelkedett, majd visszaesett, mert az elemzők szerint Kuba nettó olajimportőrként a kínálatot nem befolyásolja; hétfőn mindkét referencia-olajfajta alacsonyabban zárt. A hormuzi szorosnál a tankerek elleni támadások ugyanakkor kockázati prémiumot tartanak az árban.",
+      "title": "Esett az olajár a hormuzi tankertámadások ellenére",
+      "summary": "A Brent 0,87%-kal 89,37 dollárra, a WTI 1,2%-kal 78,93 dollárra csökkent vékony ünnepi forgalomban, miután a hormuzi-szorosi és iraki partok közeli tankertámadások hírére napközben még több mint 1%-kal emelkedtek. Irán közölte, hogy csak a szankciók feloldása és az amerikai tengeri blokád megszüntetése esetén tárgyal az USA-val.",
       "impact": "semleges",
       "tickers": [
         "USO",
         "BNO",
         "XLE"
       ],
-      "source": "CNBC / Reuters",
-      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
-    },
-    {
-      "title": "Emelkedéssel folytatódott az európai tőzsdék sorozata",
-      "summary": "A páneurópai Stoxx 600 0,44%-kal, a német DAX 0,57%-kal, a francia CAC 40 0,23%-kal emelkedett hétfőn vékony ünnepi forgalomban, a londoni tőzsde zárva volt; a Rheinmetall 3,7%-ot erősödött. Az autóipari részvények (Volkswagen, BMW, Mercedes-Benz) 0,6–1,3%-kal, a Stellantis 2,5%-kal estek.",
-      "impact": "pozitív",
-      "tickers": [
-        "VGK",
-        "EWG",
-        "EWQ"
-      ],
-      "source": "dpa",
-      "url": "https://dpa-international.com/economics/urn:newsml:dpa.com:20090101:261228-930-211280"
+      "source": "Reuters (The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
     }
   ],
   "opinion": {
-    "text": "A műszerfal hétfő délutáni (15:41-es, a New York-i nyitás utáni) állapota szerint a kereskedési pontszám 68 („Kedvező”), a Nasdaq Composite a 9 és 20 napos EMA, valamint az 50 napos átlag felett, de 1,6%-kal a 200 napos átlag alatt áll, a nap végén pedig 0,4%-os eséssel zárt. A háttér továbbra is támogató – 16,88-as VIX contango szerkezettel (VIX3M 18,71), 3,55%-os bóvli hitelfelár, 50,3-as semleges Fear & Greed, átlagosan 54,7%-os szélesség –, ezért a csonka héten heten belüli long swingekben aktív maradnék, de legfeljebb fél–háromnegyed pozíciómérettel, mert a Nasdaq-100 papírjainak csak 46%-a van az 50 napos átlaga felett. A technológiai szektor heti alapon a leggyengébb, a chipexport-törvény és a szingapúri Nvidia-ügy pedig tovább nyomja a félvezetőket, így ezeket most kerülném, és az erős szektorok (energia, kommunikáció, ipar) szűk konszolidációiból keresnék kitöréseket szoros stoppal. A szerdai Fed-jegyzőkönyv és a vékony ünnepi forgalom kockázati tényező, ezért a hét közepén nem építenék nagy új pozíciókat. Ha a Nasdaq forgalommal visszaveszi a 200 napos átlagot, növelném a méretet; ha az 50 napos átlag alá zárna, kivárásra váltanék.",
+    "text": "A műszerfal keddi záró adatai szerint a kereskedési pontszám 69 („Kedvező”), a Nasdaq Composite a 9 és 20 napos EMA, valamint az 50 napos átlag felett (+0,55%), de 1,62%-kal a 200 napos átlag alatt áll, miközben a VIX 15,55, a bóvli hitelfelár 3,52%, a Fear & Greed 49,2, a szélesség átlaga 55,1%. A szabályaim szerint ez aktívabb kereskedést engedne, de mivel a Nasdaq két nap alatt feladta a múlt szerdai zárás óta elért emelkedést, a tízéves hozam 5,06% fölött van, és ma este jön a Fed-jegyzőkönyv, a csonka héten legfeljebb fél pozíciómérettel, csak szoros stoppal vállalnék új heten belüli long swingeket. A technológia (XLK) heti –1,36%-kal a leggyengébb szektor, a chipesek (Micron –4,5%) pedig tovább gyengülnek, ezért őket most kerülném, és az erős szektorokban (energia, alapanyag) meg a hírkatalizátoros nevekben keresnék szűk konszolidációból induló kitöréseket. Ha a Nasdaq forgalommal visszaveszi a 200 napos átlagot és a hozamok megfordulnak, növelném a méretet; ha az 50 napos átlag (24 800 körül) alá zárna, kiszállnék és kivárnék. Az újévi szünet és a vékony forgalom miatt péntek előtt nem tartanék túlméretezett pozíciót.",
     "watchlist": [
       {
         "ticker": "XLE",
-        "note": "A hét vezető szektora: heti +4,44%, idén +43,05% (+34 százalékpont az SPY felett)."
+        "note": "A hét vezető szektora: heti +4,23%, idén +44,91%, 35,7 százalékponttal az SPY felett."
       },
       {
-        "ticker": "XLC",
-        "note": "Havi +11,08%-kal (+8,17 százalékpont az SPY felett) a legerősebb szektor egyhavi távon."
+        "ticker": "XLB",
+        "note": "Heti +2,31%-kal a második legerősebb szektor ezen a héten."
       },
       {
-        "ticker": "XLI",
-        "note": "Heti +2,44%, havi +4,34% – stabilan az SPY felett teljesítő ipari szektor."
+        "ticker": "FTNT",
+        "note": "Kedden +2,7% a kiberbiztonsági rotációban; a CNBC szerint decemberben mintegy 44%-os emelkedés felé tart."
       },
       {
-        "ticker": "MP",
-        "note": "Hétfőn közel 4%-kal emelkedett a lehetséges kínai ritkaföldfém-exportkorlátozás hírére; hírkatalizátoros jelölt."
+        "ticker": "MRNA",
+        "note": "Kedden +6,89% a megnyert 1,3 milliárd dolláros szabadalmi per után; hírkatalizátoros jelölt."
       },
       {
-        "ticker": "DLTR",
-        "note": "Hétfőn +4,72%-kal a legnagyobb emelkedő volt az S&P 500 és a Nasdaq-100 körében, a védekező rotáció egyik nyertese."
+        "ticker": "IONQ",
+        "note": "Közel +6% kedden, január 4-től bekerül az S&P MidCap 400 indexbe."
       }
     ],
-    "updated_at": "2026-12-29T06:05:00+01:00"
+    "updated_at": "2026-12-30T05:55:00+01:00"
   }
 }
