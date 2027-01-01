@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2027-01-01T05:46:51+01:00",
-    "generated_at_budapest": "2027. január 1., 05:46",
+    "generated_at": "2027-01-01T14:51:28+01:00",
+    "generated_at_budapest": "2027. január 1., 14:51",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-31",
     "price_period": "3y"
@@ -115,9 +115,9 @@
         "available": true,
         "score": 50.4,
         "reason": null,
-        "detail": "Fear & Greed 40,8: alap 30 + 0,5 × az index → 50,4.",
+        "detail": "Fear & Greed 40,7: alap 30 + 0,5 × az index → 50,4.",
         "inputs": {
-          "fear_greed": 40.8
+          "fear_greed": 40.7
         },
         "label": "Hangulat",
         "weight": 10,
@@ -1472,7 +1472,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.6,
-        "spx50": 34.9,
+        "spx50": 35.1,
         "ndx200": 64.2,
         "ndx50": 40.6
       },
@@ -12934,13 +12934,13 @@
     "fear_greed": {
       "status": "ok",
       "source": "CNN Fear & Greed",
-      "as_of": "2026-12-31",
-      "score": 40.8,
+      "as_of": "2027-01-01",
+      "score": 40.7,
       "rating": "fear",
       "rating_hu": "félelem",
-      "previous_close": 44.4,
+      "previous_close": 40.8,
       "previous_week": 52.4,
-      "previous_month": 30.0,
+      "previous_month": 32.5,
       "previous_year": 43.3,
       "history": [
         {
@@ -16910,7 +16910,12 @@
         },
         {
           "date": "2026-12-31",
-          "score": 40.8,
+          "score": 40.7,
+          "rating": "fear"
+        },
+        {
+          "date": "2027-01-01",
+          "score": 40.7,
           "rating": "fear"
         }
       ]
@@ -29943,7 +29948,7 @@
       "price": 24493.17,
       "change": -236.65,
       "change_pct": -0.96,
-      "dma50": 24728.22,
+      "dma50": 24728.23,
       "dma200": 25369.68,
       "dist50_pct": -0.95,
       "dist200_pct": -3.45,
@@ -33140,8 +33145,8 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-31",
-      "price": 49520.8,
-      "change": -441.71,
+      "price": 49520.78,
+      "change": -441.73,
       "change_pct": -0.88,
       "dma50": 50792.67,
       "dma200": 50944.2,
@@ -36326,7 +36331,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 49520.8
+          "close": 49520.78
         }
       ]
     },
@@ -56736,13 +56741,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-31",
-      "price": 107.45,
-      "change": 0.45,
-      "change_pct": 0.42,
+      "price": 107.44,
+      "change": 0.44,
+      "change_pct": 0.41,
       "dma50": 104.09,
       "dma200": 100.99,
-      "dist50_pct": 3.23,
-      "dist200_pct": 6.4,
+      "dist50_pct": 3.22,
+      "dist200_pct": 6.39,
       "history": [
         {
           "date": "2023-11-01",
@@ -59962,7 +59967,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 107.45
+          "close": 107.44
         }
       ]
     },
@@ -59976,13 +59981,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-31",
-      "price": 3588.9,
-      "change": 55.3,
-      "change_pct": 1.56,
-      "dma50": 3802.56,
-      "dma200": 4251.12,
-      "dist50_pct": -5.62,
-      "dist200_pct": -15.58,
+      "price": 3596.7,
+      "change": 63.1,
+      "change_pct": 1.79,
+      "dma50": 3802.71,
+      "dma200": 4251.16,
+      "dist50_pct": -5.42,
+      "dist200_pct": -15.39,
       "history": [
         {
           "date": "2023-11-01",
@@ -63206,7 +63211,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 3588.9
+          "close": 3596.7
         }
       ]
     },
@@ -63220,13 +63225,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2026-12-31",
-      "price": 80.64,
-      "change": 4.28,
-      "change_pct": 5.61,
-      "dma50": 86.55,
-      "dma200": 89.2,
-      "dist50_pct": -6.83,
-      "dist200_pct": -9.6,
+      "price": 80.87,
+      "change": 4.51,
+      "change_pct": 5.91,
+      "dma50": 86.56,
+      "dma200": 89.21,
+      "dist50_pct": -6.57,
+      "dist200_pct": -9.34,
       "history": [
         {
           "date": "2023-11-01",
@@ -66446,7 +66451,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 80.64
+          "close": 80.87
         }
       ]
     },
@@ -66460,13 +66465,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2027-01-01",
-      "price": 49056.0,
-      "change": -883.0,
-      "change_pct": -1.77,
-      "dma50": 53515.0,
-      "dma200": 68016.0,
-      "dist50_pct": -8.33,
-      "dist200_pct": -27.88,
+      "price": 49504.0,
+      "change": 181.0,
+      "change_pct": 0.37,
+      "dma50": 53084.0,
+      "dma200": 67934.0,
+      "dist50_pct": -6.74,
+      "dist200_pct": -27.13,
       "history": [
         {
           "date": "2024-07-16",
@@ -70062,11 +70067,11 @@
         },
         {
           "date": "2026-12-31",
-          "close": 50902.0
+          "close": 49323.0
         },
         {
           "date": "2027-01-01",
-          "close": 49056.0
+          "close": 49504.0
         }
       ]
     }
@@ -70340,11 +70345,11 @@
           "name": "Anthropic",
           "change_pct": -5.65,
           "headline": {
-            "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-            "published_at": "2026-12-30T19:34:00+01:00",
-            "published_budapest": "2026. december 30., 19:34"
+            "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+            "source": "CNBC",
+            "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+            "published_at": "2027-01-01T12:00:01+01:00",
+            "published_budapest": "2027. január 1., 12:00"
           }
         },
         {
@@ -70378,7 +70383,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 23,
+        "items": 20,
         "error": null,
         "note": null
       },
@@ -70410,7 +70415,7 @@
         "id": "bloomberg_markets",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 15,
+        "items": 14,
         "error": null,
         "note": null
       },
@@ -70418,7 +70423,7 @@
         "id": "bloomberg_econ",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 12,
+        "items": 11,
         "error": null,
         "note": null
       },
@@ -70426,7 +70431,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 77,
+        "items": 68,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
