@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2027-01-01T04:55:13+01:00",
-    "generated_at_budapest": "2027. január 1., 04:55",
+    "generated_at": "2027-01-01T05:46:51+01:00",
+    "generated_at_budapest": "2027. január 1., 05:46",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-31",
     "price_period": "3y"
@@ -33140,8 +33140,8 @@
       "group": "usa",
       "source": "Yahoo Finance",
       "as_of": "2026-12-31",
-      "price": 49520.78,
-      "change": -441.73,
+      "price": 49520.8,
+      "change": -441.71,
       "change_pct": -0.88,
       "dma50": 50792.67,
       "dma200": 50944.2,
@@ -36326,7 +36326,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 49520.78
+          "close": 49520.8
         }
       ]
     },
@@ -66460,13 +66460,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2027-01-01",
-      "price": 49154.0,
-      "change": -785.0,
-      "change_pct": -1.57,
-      "dma50": 53517.0,
-      "dma200": 68017.0,
-      "dist50_pct": -8.15,
-      "dist200_pct": -27.73,
+      "price": 49056.0,
+      "change": -883.0,
+      "change_pct": -1.77,
+      "dma50": 53515.0,
+      "dma200": 68016.0,
+      "dist50_pct": -8.33,
+      "dist200_pct": -27.88,
       "history": [
         {
           "date": "2024-07-16",
@@ -70066,7 +70066,7 @@
         },
         {
           "date": "2027-01-01",
-          "close": 49154.0
+          "close": 49056.0
         }
       ]
     }
@@ -70378,7 +70378,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 25,
+        "items": 23,
         "error": null,
         "note": null
       },
@@ -70418,7 +70418,7 @@
         "id": "bloomberg_econ",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 13,
+        "items": 12,
         "error": null,
         "note": null
       },
