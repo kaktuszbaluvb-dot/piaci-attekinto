@@ -1,97 +1,75 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T05:50:00+01:00",
-  "headline": "Az év utolsó kereskedési napján zsinórban negyedszer esett a Wall Street, mert az olaj az újabb iráni csapásokról szóló hírekre 6–7%-ot drágult, a rézvámok pedig a bányászokat repítették; az S&P 500 így 6,1%-os éves emelkedéssel zárta 2026-ot.",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T05:55:00+01:00",
+  "headline": "Újév miatt pénteken zárva voltak a világ főbb tőzsdéi; a hírfolyamot Trump „nem küszöbön álló” iráni csapásokról tett kijelentése, a kanadai autókra kivetett 35%-os vám és a január 8-i munkaerő-piaci jelentés előtti kamatemelési várakozások uralták.",
   "items": [
     {
-      "title": "Negyedik napja esett a Wall Street, de az indexek éves pluszban zárták 2026-ot",
-      "summary": "Csütörtökön a Dow Jones 0,88%-kal 49 520,78 pontra, az S&P 500 0,90%-kal 7265,61 pontra, a Nasdaq Composite 0,96%-kal 24 493,17 pontra esett, a 10 éves amerikai hozam több mint 14 bázisponttal emelkedett. A rövidített héten az S&P 500 és a Dow több mint 2%-ot, a Nasdaq 2,8%-ot veszített, az év egészében viszont az S&P 500 6,1%-kal, a Nasdaq 5,4%-kal, a Dow 3%-kal emelkedett; pénteken újév miatt zárva van a tőzsde.",
-      "impact": "negatív",
+      "title": "Újév miatt szünetelt a kereskedés, a piacok hétfőn nyitnak újra",
+      "summary": "Pénteken a világ főbb tőzsdéi, köztük a francia, német, brit, japán, kínai és dél-koreai piacok is zárva voltak; az ázsiai és európai börzék hétfőn nyitnak újra. A hét során a WTI 5,91%-kal 80,87 dollárra, a Brent 7,13%-kal 90,33 dollárra drágult, a dollár 162,55 jenre gyengült, az euró 1,0552 dollárra erősödött.",
+      "impact": "semleges",
       "tickers": [
         "SPY",
         "QQQ",
-        "DIA"
+        "USO"
       ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      "source": "AP",
+      "url": "https://apnews.com/article/stock-markets-holiday-trump-dollar-inflation-336451e25b4884a601ec0e85366b7543"
     },
     {
-      "title": "Ugrott az olaj, miután a Fehér Ház újabb iráni csapásokat mérlegel",
-      "summary": "A The New York Times értesülése szerint Trump elnök komolyan fontolgatja az Irán elleni katonai akciók újraindítását; a Brent 7%-kal 90,33 dolláron, a WTI 5,9%-kal 80,87 dolláron zárt. Az olaj 2026-ban öt éve a legnagyobb éves emelkedést érte el (WTI közel +41%, Brent +48%), az energiapapírok erősödtek, a légitársaságok és a hajós utazási cégek estek.",
-      "impact": "negatív",
-      "tickers": [
-        "XLE",
-        "USO",
-        "UAL",
-        "CCL"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-    },
-    {
-      "title": "15%-os vám a finomított rézre, szárnyaltak a rézbányászok",
-      "summary": "Trump elnök nemzetbiztonsági okokra hivatkozva 15%-os vámot vetett ki a finomított réz importjára, amely január 1-jén lép életbe és 2028. január 1-jétől 30%-ra duplázódik. A réz határidős ára 10%-kal ugrott, a Freeport-McMoRan több mint 12%-kal, a Southern Copper 7,29%-kal, a Teck Resources több mint 5,5%-kal erősödött.",
-      "impact": "pozitív",
-      "tickers": [
-        "FCX",
-        "SCCO",
-        "TECK",
-        "BHP"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
-    },
-    {
-      "title": "Kockázatkerülés a mesterséges intelligencia papírjaiban, a kiberbiztonsági rali megpihent",
-      "summary": "Az Anthropic több mint 6%-kal, a CoreWeave 4%-kal, a Bloom Energy 3%-kal, a Micron 2%-kal esett, a Datadog pedig 4%-ot veszített, miután a The Information szerint illetéktelenek fértek hozzá a rendszeréhez. A szerdán 52 hetes csúcsra jutó kiberbiztonsági papírok profitrealizálás miatt gyengültek: a BUG ETF 2%-ot, a Palo Alto 2%-ot, az Okta 3%-ot esett.",
-      "impact": "negatív",
-      "tickers": [
-        "ANT",
-        "CRWV",
-        "MU",
-        "DDOG",
-        "PANW",
-        "OKTA"
-      ],
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
-    },
-    {
-      "title": "Továbbra is alacsony a munkanélküli-segély iránti kérelmek száma",
-      "summary": "Az amerikai munkaügyi minisztérium szerint a december 26-ával zárult héten 6 ezerrel 188 ezerre nőtt az első igénylések száma, a várt 190 ezer alatt maradva; a négyhetes átlag 186 250. A folyamatos igénylések száma ezerrel 1,637 millióra csökkent, vagyis a munkaerőpiac feszes maradt, ami a Fed további szigorítását támaszthatja alá.",
+      "title": "Trump: nincs küszöbön újabb csapás Irán ellen",
+      "summary": "A Reuters szerint Trump elnök csütörtökön azt mondta, hogy „semmi sem küszöbön álló” Irán ellen, miközben biztonsági vezetői a következő lépéseket mérlegelik, Teherán pedig regionális hatalmakkal folytatandó diplomáciai tárgyalásokat jelzett. A kijelentés azután hangzott el, hogy az olaj csütörtökön az újabb csapásokról szóló értesülésekre 6–7%-ot drágult.",
       "impact": "semleges",
+      "tickers": [
+        "USO",
+        "XLE"
+      ],
+      "source": "Reuters",
+      "url": "https://www.detroitnews.com/story/news/nation/2026/12/31/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/93445032007/"
+    },
+    {
+      "title": "35%-ra emelte Trump a kanadai autók és alkatrészek vámját",
+      "summary": "A Fehér Ház közlése szerint a Kanadából importált személyautókra és autóalkatrészekre kivetett vám 25%-ról 35%-ra emelkedik, miután a decemberi kereskedelmi tárgyalások alig haladtak előre. Trump augusztusban még 50%-os vámmal fenyegetett január 1-jétől, ha nem születik átfogóbb megállapodás.",
+      "impact": "negatív",
+      "tickers": [
+        "GM",
+        "F",
+        "STLA"
+      ],
+      "source": "AP",
+      "url": "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b"
+    },
+    {
+      "title": "A január 8-i munkaerő-piaci jelentés és a Fed-kamatemelések kerülnek fókuszba",
+      "summary": "A decemberi foglalkoztatási jelentés január 8-án érkezik; novemberben meglepetésre 6 ezerrel csökkent a foglalkoztatottak száma, miközben a munkanélküliségi ráta közel kétéves mélypontra, 4,0%-ra esett. A CME FedWatch szerint a piac januári és márciusi vagy áprilisi kamatemelést áraz, a decemberi Fed-jegyzőkönyv szerint szinte minden döntéshozó további emelést lát szükségesnek 2027-ben.",
+      "impact": "negatív",
       "tickers": [
         "SPY",
         "TLT"
       ],
-      "source": "Bloomberg",
-      "url": "https://news.bloomberglaw.com/daily-labor-report/us-weekly-jobless-claims-rise-6k-to-188k-est-190k"
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/"
     }
   ],
   "opinion": {
-    "text": "A műszerfal csütörtöki záró adatai szerint a kereskedési pontszám 39 („Nem érdemes kereskedni”): a Nasdaq Composite 24 493,17 ponton zárt, ami 0,81%-kal a 9 napos EMA, 0,18%-kal a 20 napos EMA, 0,95%-kal az 50 napos és 3,45%-kal a 200 napos átlag alatt van. A szabályom szerint az 50 napos átlag alatt nem kereskedem, így a január 4-én induló héten sem nyitnék új heten belüli swing pozíciót, pénzben maradnék. A háttér is óvatosságra int: az olaj 6–7%-os ugrása és a 10 éves hozam 14 bázispontos emelkedése inflációs félelmeket élesztett, a szélesség átlaga 45,3% (az S&P 500 papírjainak csak 37,6%-a van az 50 napos átlaga felett), a Fear & Greed 40,8, a VIX 17,69. Figyelni közben a relatív erőt mutató témákat figyelném: az energiát (XLE heti +1,95%, idén +44,06%) és a rézvámok nyerteseit. Akkor gondolnám újra, ha a Nasdaq forgalommal visszazár a 9 és 20 napos EMA, majd az 50 napos átlag (kb. 24 730) fölé; addig csak megfigyelek, és ha az 50 napos átlag fölé kerül, is először fél mérettel kezdenék.",
+    "text": "A műszerfal adatai a csütörtöki zárásra vonatkoznak (pénteken újév miatt nem volt kereskedés): a kereskedési pontszám 39 („Nem érdemes kereskedni”), a Nasdaq Composite 24 493,17 ponton a 9 napos EMA (24 694) és a 20 napos EMA (24 537) mellett az 50 napos átlag (24 728) alatt is zárt. A szabályom szerint az 50 napos átlag alatt nem kereskedem, ezért a január 4-én induló hétre nem nyitnék új heten belüli swing pozíciót, pénzben maradnék. A háttér sem sürget: a szélesség átlaga 45,3% (az S&P 500 papírjainak csak 37,6%-a van az 50 napos átlaga felett), a Fear & Greed 40,7 („félelem”), a VIX 17,69, a bóvli felár 3,56%, a héten ráadásul a január 8-i munkaerő-piaci jelentés és a Fed-kamatemelési várakozások is kockázatot jelentenek. Közben a relatív erőt mutató témákat figyelném: az energiát (XLE heti +1,95%, idén +44,06%), a rézvám nyerteseit és az egészségügyet (XLV heti −0,06%, a legjobban tartó szektorok egyike). Akkor gondolnám újra, ha a Nasdaq visszazár a 9 és 20 napos EMA, majd az 50 napos átlag fölé; ekkor is csak fél mérettel kezdenék, és csak a 9 és 20 napos átlag feletti stabil tartás után lennék aktívabb.",
     "watchlist": [
       {
         "ticker": "FCX",
-        "note": "A finomított rézre kivetett 15%-os vám után csütörtökön +12,53%, a nap legnagyobb nyertese az S&P 500-ban és a Nasdaq-100-ban."
+        "note": "A január 1-jén életbe lépett 15%-os rézvám fő nyertese: csütörtökön +12,53%, a nap legnagyobb emelkedője az S&P 500 és a Nasdaq-100 papírjai között."
       },
       {
         "ticker": "SCCO",
-        "note": "Szintén a rézvám nyertese: a CNBC szerint csütörtökön 7,29%-kal emelkedett."
+        "note": "Szintén a rézvám kedvezményezettje, a CNBC szerint csütörtökön 7,29%-kal emelkedett."
       },
       {
         "ticker": "XLE",
-        "note": "A hét és az év vezető szektora (heti +1,95%, idén +44,06%), az olaj 6–7%-os ugrása friss katalizátor."
+        "note": "A hét és az év vezető szektora (heti +1,95%, idén +44,06%); az olaj a héten 6–7%-ot drágult az iráni feszültség miatt."
       },
       {
-        "ticker": "EOG",
-        "note": "Az olajár-ugrás egyik kedvezményezettje, a CNBC szerint csütörtökön tőzsdenyitás előtt több mint 3%-kal emelkedett."
-      },
-      {
-        "ticker": "XEL",
-        "note": "20 éves áramszolgáltatási szerződést kötött egy meg nem nevezett hyperscalerrel MI-adatközpontokra (8 milliárd dolláros többletberuházás); csütörtökön +2% felett."
+        "ticker": "XLV",
+        "note": "Az egészségügy heti −0,06%-kal a piacnál (SPY heti −1,5%) jóval jobban tartotta magát, idén +17,97%."
       }
     ],
-    "updated_at": "2027-01-01T05:50:00+01:00"
+    "updated_at": "2027-01-02T05:55:00+01:00"
   }
 }
