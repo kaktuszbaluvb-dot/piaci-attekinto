@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2027-01-02T04:36:52+01:00",
-    "generated_at_budapest": "2027. január 2., 04:36",
+    "generated_at": "2027-01-02T05:48:47+01:00",
+    "generated_at_budapest": "2027. január 2., 05:48",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-31",
     "price_period": "3y"
@@ -1472,7 +1472,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.6,
-        "spx50": 34.9,
+        "spx50": 35.1,
         "ndx200": 64.2,
         "ndx50": 40.6
       },
@@ -66465,13 +66465,13 @@
       "group": "",
       "source": "Yahoo Finance",
       "as_of": "2027-01-02",
-      "price": 47265.0,
-      "change": -2059.0,
-      "change_pct": -4.17,
-      "dma50": 53039.0,
-      "dma200": 67923.0,
-      "dist50_pct": -10.89,
-      "dist200_pct": -30.41,
+      "price": 46996.0,
+      "change": -2327.0,
+      "change_pct": -4.72,
+      "dma50": 53034.0,
+      "dma200": 67921.0,
+      "dist50_pct": -11.38,
+      "dist200_pct": -30.81,
       "history": [
         {
           "date": "2024-07-17",
@@ -70071,7 +70071,7 @@
         },
         {
           "date": "2027-01-02",
-          "close": 47265.0
+          "close": 46996.0
         }
       ]
     }
@@ -70383,7 +70383,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 13,
+        "items": 12,
         "error": null,
         "note": null
       },
@@ -70415,7 +70415,7 @@
         "id": "bloomberg_markets",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 11,
+        "items": 10,
         "error": null,
         "note": null
       },
@@ -70423,7 +70423,7 @@
         "id": "bloomberg_econ",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 5,
+        "items": 4,
         "error": null,
         "note": null
       },
@@ -70431,7 +70431,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 53,
+        "items": 52,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
