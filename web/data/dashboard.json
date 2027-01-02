@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2027-01-01T14:51:28+01:00",
-    "generated_at_budapest": "2027. január 1., 14:51",
+    "generated_at": "2027-01-02T04:36:52+01:00",
+    "generated_at_budapest": "2027. január 2., 04:36",
     "timezone": "Europe/Budapest",
     "market_date": "2026-12-31",
     "price_period": "3y"
@@ -1472,7 +1472,7 @@
       {
         "date": "2025-01-15",
         "spx200": 61.6,
-        "spx50": 35.1,
+        "spx50": 34.9,
         "ndx200": 64.2,
         "ndx50": 40.6
       },
@@ -66464,19 +66464,15 @@
       "unit": "USD",
       "group": "",
       "source": "Yahoo Finance",
-      "as_of": "2027-01-01",
-      "price": 49504.0,
-      "change": 181.0,
-      "change_pct": 0.37,
-      "dma50": 53084.0,
-      "dma200": 67934.0,
-      "dist50_pct": -6.74,
-      "dist200_pct": -27.13,
+      "as_of": "2027-01-02",
+      "price": 47265.0,
+      "change": -2059.0,
+      "change_pct": -4.17,
+      "dma50": 53039.0,
+      "dma200": 67923.0,
+      "dist50_pct": -10.89,
+      "dist200_pct": -30.41,
       "history": [
-        {
-          "date": "2024-07-16",
-          "close": 65097.0
-        },
         {
           "date": "2024-07-17",
           "close": 64119.0
@@ -70072,6 +70068,10 @@
         {
           "date": "2027-01-01",
           "close": 49504.0
+        },
+        {
+          "date": "2027-01-02",
+          "close": 47265.0
         }
       ]
     }
@@ -70348,8 +70348,8 @@
             "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
             "source": "CNBC",
             "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-            "published_at": "2027-01-01T12:00:01+01:00",
-            "published_budapest": "2027. január 1., 12:00"
+            "published_at": "2027-01-01T18:22:10+01:00",
+            "published_budapest": "2027. január 1., 18:22"
           }
         },
         {
@@ -70383,7 +70383,7 @@
         "id": "cnbc_top",
         "name": "CNBC",
         "status": "ok",
-        "items": 20,
+        "items": 13,
         "error": null,
         "note": null
       },
@@ -70399,7 +70399,7 @@
         "id": "cnbc_economy",
         "name": "CNBC",
         "status": "ok",
-        "items": 1,
+        "items": 0,
         "error": null,
         "note": null
       },
@@ -70415,7 +70415,7 @@
         "id": "bloomberg_markets",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 14,
+        "items": 11,
         "error": null,
         "note": null
       },
@@ -70423,7 +70423,7 @@
         "id": "bloomberg_econ",
         "name": "Bloomberg",
         "status": "ok",
-        "items": 11,
+        "items": 5,
         "error": null,
         "note": null
       },
@@ -70431,7 +70431,7 @@
         "id": "reuters",
         "name": "Reuters",
         "status": "ok",
-        "items": 68,
+        "items": 53,
         "error": null,
         "note": "Google News, reuters.com szűrő"
       }
